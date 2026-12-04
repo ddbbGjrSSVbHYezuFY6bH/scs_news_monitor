@@ -1,0 +1,2346 @@
+{
+  "schemaVersion": 3,
+  "requestId": "47334462014-1",
+  "mode": "active",
+  "status": "partial",
+  "startedAt": "2026-12-04T12:27:58.704Z",
+  "completedAt": "2026-12-04T12:31:05.422Z",
+  "lookbackHours": 24,
+  "uniqueArticles": 100,
+  "newResolutions": 66,
+  "httpRequests": 149,
+  "circuit": {
+    "code": "RateLimited",
+    "httpStatus": 429,
+    "retryAfter": null
+  },
+  "results": [
+    {
+      "queryId": "un",
+      "query": "(\"United Nations\" OR \"UN Security Council\" OR \"UN Secretary-General\" OR \"UN General Assembly\") when:1d",
+      "label": "UN",
+      "queryRevision": 3,
+      "configHash": "0ee07d0c81637cd60fb6875055c8830f848b587b0fc8423ecd0b7b9d6bb00550",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:27:59.186Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 9,
+        "resolved": 6,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Read the latest edition of the 'UN Innovation Update' 2026 - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-04T09:36:54.000Z",
+          "rssDescription": "Read the latest edition of the 'UN Innovation Update' 2026 Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlA2N3lCc1pYbVgwTVBCZTFUVi1uZzZMdlJfQTdlZkFHZFBMQnlQN0VGaEQ4Y2VEMnhNUVZQYzQzelVhQ2l1YVVPQ0lkQ2otQUd2NEpCeGs1OHpWd0lCMjhLSmd0TXZLTUd3SUpLQTlXa1BZUVVOUzViQzZ1TGJGS2dB?oc=5",
+          "googleArticleId": "CBMiggFBVV95cUxQRlA2N3lCc1pYbVgwTVBCZTFUVi1uZzZMdlJfQTdlZkFHZFBMQnlQN0VGaEQ4Y2VEMnhNUVZQYzQzelVhQ2l1YVVPQ0lkQ2otQUd2NEpCeGs1OHpWd0lCMjhLSmd0TXZLTUd3SUpLQTlXa1BZUVVOUzViQzZ1TGJGS2dB",
+          "publisherUrl": "https://www.un.org/nl/delegate/read-latest-edition-un-innovation-update-2026",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:23.542Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un",
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "UN Security Council: Protecting civilian seafarers affected by armed conflict - ICRC",
+          "publisher": "ICRC",
+          "publishedAt": "2026-12-03T22:34:38.000Z",
+          "rssDescription": "UN Security Council: Protecting civilian seafarers affected by armed conflict ICRC",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0dfRWpqdEEtdk1YSEJJUERFeVExXzR5a2h6dC1rRHZjb1ZqZmt0VzNUblhXZEdyQzRHX21SdFJnamVzMTVzRWx0cGJtWk44QldsUkRfNDgtbFltbHc4MXZqWUp3cEFDMkItcTAtdFdiUjM4RTA4UVNKSHFuU3VaWlFidlBRZ1VBT084VW1QRXlZUjVkS0JPV0tYUXVLSGNCbXVhOHVkM2p2akE?oc=5",
+          "googleArticleId": "CBMiqwFBVV95cUxQX0dfRWpqdEEtdk1YSEJJUERFeVExXzR5a2h6dC1rRHZjb1ZqZmt0VzNUblhXZEdyQzRHX21SdFJnamVzMTVzRWx0cGJtWk44QldsUkRfNDgtbFltbHc4MXZqWUp3cEFDMkItcTAtdFdiUjM4RTA4UVNKSHFuU3VaWlFidlBRZ1VBT084VW1QRXlZUjVkS0JPV0tYUXVLSGNCbXVhOHVkM2p2akE",
+          "publisherUrl": "https://www.icrc.org/en/statement/un-security-council-protecting-civilian-seafarers-affected-armed-conflict",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:55.566Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response - ReliefWeb",
+          "publisher": "ReliefWeb",
+          "publishedAt": "2026-12-04T01:37:46.000Z",
+          "rssDescription": "United Nations launches champion initiative to put persons with disabilities at heart of humanitarian response ReliefWeb",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVdMM2pZMGFWYnhwNXVmZld0b2pfT3ZjM1dkcmg0aW9aMnQydUJ5ekdhU0lZUTRnT2tJcEtpNmIyYXdkM3dXSDVVTDE3Y2ZRUTd5cUtQR1dZcmNycjVzMVp5blcwbWFtVFJ0TzVuNk5DbUZwZE5kZTVWU1ZtN29FZTljeE9SN2VFWmJHcnlOajFubklLcU5uMDVMWHNxdXJfZ2VzT0RPbHJJWlJYQklNX25WVHEzTXZWVlFnNElIRmZ4dkF5LW1DTXlyNA?oc=5",
+          "googleArticleId": "CBMiywFBVV95cUxNcVdMM2pZMGFWYnhwNXVmZld0b2pfT3ZjM1dkcmg0aW9aMnQydUJ5ekdhU0lZUTRnT2tJcEtpNmIyYXdkM3dXSDVVTDE3Y2ZRUTd5cUtQR1dZcmNycjVzMVp5blcwbWFtVFJ0TzVuNk5DbUZwZE5kZTVWU1ZtN29FZTljeE9SN2VFWmJHcnlOajFubklLcU5uMDVMWHNxdXJfZ2VzT0RPbHJJWlJYQklNX25WVHEzTXZWVlFnNElIRmZ4dkF5LW1DTXlyNA",
+          "publisherUrl": "https://reliefweb.int/report/world/united-nations-launches-champion-initiative-put-persons-disabilities-heart-humanitarian-response",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:30.066Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "UNITED NATIONS: ‘A Woman Candidate Who Serves as a Proxy for an Oppressive State Will Inevitably Undermine Women’s Rights’ - Inter Press Service",
+          "publisher": "Inter Press Service",
+          "publishedAt": "2026-12-04T12:03:36.000Z",
+          "rssDescription": "UNITED NATIONS: ‘A Woman Candidate Who Serves as a Proxy for an Oppressive State Will Inevitably Undermine Women’s Rights’ Inter Press Service",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd1FkWEVSdGN4UW9ENVFwREpubGR1cHByWTVYRnF2ZmtNbnFSOFR0RFFWTjFMWU56RThmLTNJSnFOZkRCQkVselVuS0FEQWFzOGNRb0dBYnlfUFZJNFpWdHBnOEZNWlBiWEFselotQlBmNTdSV0ttMkNGT0JodHU1TWhrMUxyNzZmaFBFYWJTZXlTZXhjTmc4a1NyWHo1Smkza25WMzJsWDd2R0xDbDBTYnlOQWptU252X1NBcmNIZW9CczdZRnhpOS04LVpod0NKWldwNHpJSHQ3ejZ4VlVrSmR3OFZ0UQ?oc=5",
+          "googleArticleId": "CBMi5gFBVV95cUxPd1FkWEVSdGN4UW9ENVFwREpubGR1cHByWTVYRnF2ZmtNbnFSOFR0RFFWTjFMWU56RThmLTNJSnFOZkRCQkVselVuS0FEQWFzOGNRb0dBYnlfUFZJNFpWdHBnOEZNWlBiWEFselotQlBmNTdSV0ttMkNGT0JodHU1TWhrMUxyNzZmaFBFYWJTZXlTZXhjTmc4a1NyWHo1Smkza25WMzJsWDd2R0xDbDBTYnlOQWptU252X1NBcmNIZW9CczdZRnhpOS04LVpod0NKWldwNHpJSHQ3ejZ4VlVrSmR3OFZ0UQ",
+          "publisherUrl": "https://www.ipsnews.net/2026/12/united-nations-a-woman-candidate-who-serves-as-a-proxy-for-an-oppressive-state-will-inevitably-undermine-womens-rights/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:59.683Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "IMO Secretary-General seeks UN Security Council support to protect seafarers and shipping lanes - American Journal of Transportation",
+          "publisher": "American Journal of Transportation",
+          "publishedAt": "2026-12-04T11:58:00.000Z",
+          "rssDescription": "IMO Secretary-General seeks UN Security Council support to protect seafarers and shipping lanes American Journal of Transportation",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU3ZzQVRHNUpGU3BuSGxtcHBfZTdqSC1DTU1MN1FnSDV3bllqM09GQkRpVjFLRlplNmphbEl0Um5xOXNKdFlhbGF2aUFXMmctWFBwSlRBanlEWVo3bHZrckhxZ01iT25wMHpxb29URzJLcmZRbENDQ0JqMXk3Y3Bkb2sxQ3pOZnlwR1hTV28tY20wOXdzNE9uU2hjVGtJZEFyMFBJUW1Yc2pPSm5QdEo4VDJKX1hoVmdkaEN3UFRn?oc=5",
+          "googleArticleId": "CBMivgFBVV95cUxOU3ZzQVRHNUpGU3BuSGxtcHBfZTdqSC1DTU1MN1FnSDV3bllqM09GQkRpVjFLRlplNmphbEl0Um5xOXNKdFlhbGF2aUFXMmctWFBwSlRBanlEWVo3bHZrckhxZ01iT25wMHpxb29URzJLcmZRbENDQ0JqMXk3Y3Bkb2sxQ3pOZnlwR1hTV28tY20wOXdzNE9uU2hjVGtJZEFyMFBJUW1Yc2pPSm5QdEo4VDJKX1hoVmdkaEN3UFRn",
+          "publisherUrl": "https://www.ajot.com/news/imo-secretary-general-seeks-un-security-council-support-to-protect-seafarers-and-shipping-lanes",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:29.269Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "UMass Dartmouth Model United Nations earns a Distinguished Delegation Award at national conference - UMass Dartmouth",
+          "publisher": "UMass Dartmouth",
+          "publishedAt": "2026-12-03T18:28:48.000Z",
+          "rssDescription": "UMass Dartmouth Model United Nations earns a Distinguished Delegation Award at national conference UMass Dartmouth",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5faDNDbkJGZWZnWTNpWGxyMnZDenBoX3JCT1RGVWtSWi1RQTQ1MlBOV2NJMWtUZU9rQ0J1X0czeXhHWndxaGFtbE1Qa2kwd0NsT2Q1UU9JS0FEdw?oc=5",
+          "googleArticleId": "CBMiWkFVX3lxTE5faDNDbkJGZWZnWTNpWGxyMnZDenBoX3JCT1RGVWtSWi1RQTQ1MlBOV2NJMWtUZU9rQ0J1X0czeXhHWndxaGFtbE1Qa2kwd0NsT2Q1UU9JS0FEdw",
+          "publisherUrl": "https://www.umassd.edu/news/2026/model-un.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:53.907Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "IMO Seeks UN Security Council Support to Address Rising Threats to Shipping - Ship & Bunker",
+          "publisher": "Ship & Bunker",
+          "publishedAt": "2026-12-04T06:38:18.000Z",
+          "rssDescription": "IMO Seeks UN Security Council Support to Address Rising Threats to Shipping Ship & Bunker",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTJuWnlyNWtJX1hRVWF1Tl9DSnMwRTFTRnpNdWw3eUlHeFBXRjlwTUtVR3pnMnQyWTlDVzZWcnJXazFZWDJtUDJRZ0FyenZhNkgtZnEtUXN5b0lkcjYtb0FaeDFmSGF5X25DdFU0SW1jb3AxeE9Lcndod1hFMHctb19LZEV0aWdjU2JTV2RWWGotN3JiRlZtV2FIZHM3YjZRSzBuMTlSaGRTTDBTY0c0TFV0dTVBdkNGVEU4?oc=5",
+          "googleArticleId": "CBMiuwFBVV95cUxPVTJuWnlyNWtJX1hRVWF1Tl9DSnMwRTFTRnpNdWw3eUlHeFBXRjlwTUtVR3pnMnQyWTlDVzZWcnJXazFZWDJtUDJRZ0FyenZhNkgtZnEtUXN5b0lkcjYtb0FaeDFmSGF5X25DdFU0SW1jb3AxeE9Lcndod1hFMHctb19LZEV0aWdjU2JTV2RWWGotN3JiRlZtV2FIZHM3YjZRSzBuMTlSaGRTTDBTY0c0TFV0dTVBdkNGVEU4",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Uzbek ruling party elects president's powerful daughter as new leader - Reuters",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-04T11:40:00.000Z",
+          "rssDescription": "Uzbek ruling party elects president's powerful daughter as new leader Reuters",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw?oc=5",
+          "googleArticleId": "CBMivwFBVV95cUxPWHU1cG95MGsyVVFGYS1FbXFpUV9NblJaWVJpdTRTdDFzMURMSXZ1WHRNb0dwSVVkaVY4TXN0aC1ITlczQmVtTzJMcTMyaUJhUzhJd1dOc0JGbUlTRERWdGxzRkkzNW9heTlKTzhta3ktRVN6ekpZSmxmOFRGSEtDS0tLa2JnZHVRZzhTRWVlbTNGblk5SWcwcVJyNC1fX3JidW1yVVNjRnNIOUMxM1hSaGNCaXVmT0Jjb3NNWDVMYw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears - ABC News - Breaking News, Latest News and Videos",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "publishedAt": "2026-12-04T07:20:29.000Z",
+          "rssDescription": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears ABC News - Breaking News, Latest News and Videos",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSV9ndkRFN1R6azV5TERLUllQNTlaMWIzSEdGNEFIQUxXSHE5azM2V2RuSzdUWFFLaVdfU0xyNTFQYTNQOVZRLThiV2tpb3hMX083VURwYm44Rjl0RTNZOUZydU00TVBZZDJjWUQ1MDFkTU00QXItSndtM2taSTFvblVtRnFuZUNSZEh2TUpQVF91TUHSAZgBQVVfeXFMUG0wbW5oY3czS3BLa2d2YzVVV1JLdFlVMnU2QWFrZk1qc0RYcUpVSTN0QVdUdzBRY2Y1VnBSOHRrd2E0dmJKaTJYRlVmaVZPdDBrczVfNzNJd1NoZVN2WjNONF9QX2RuMGdjVmtkMVQ2TjV3TjVSNDhscE9nNGp1MTQyODFYc1BkZ1hfeTVFbzBzbmFTY0I5Z1c?oc=5",
+          "googleArticleId": "CBMikwFBVV95cUxOSV9ndkRFN1R6azV5TERLUllQNTlaMWIzSEdGNEFIQUxXSHE5azM2V2RuSzdUWFFLaVdfU0xyNTFQYTNQOVZRLThiV2tpb3hMX083VURwYm44Rjl0RTNZOUZydU00TVBZZDJjWUQ1MDFkTU00QXItSndtM2taSTFvblVtRnFuZUNSZEh2TUpQVF91TUHSAZgBQVVfeXFMUG0wbW5oY3czS3BLa2d2YzVVV1JLdFlVMnU2QWFrZk1qc0RYcUpVSTN0QVdUdzBRY2Y1VnBSOHRrd2E0dmJKaTJYRlVmaVZPdDBrczVfNzNJd1NoZVN2WjNONF9QX2RuMGdjVmtkMVQ2TjV3TjVSNDhscE9nNGp1MTQyODFYc1BkZ1hfeTVFbzBzbmFTY0I5Z1c",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "usg-dpo",
+      "query": "(\"Jean-Pierre Lacroix\" OR \"DPO USG\" OR \"United Nations Under-Secretary-General for Peace Operations\" OR \"USG for Peace Operations\" OR \"Under-Secretary-General for Peace Operations\") when:1d",
+      "label": "USG for DPO",
+      "queryRevision": 3,
+      "configHash": "e14602fe841eea9632ed6a782a49788534eb1ce505a49a13781a601a731b8d12",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:00.542Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "completed",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 2,
+        "resolved": 2,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Algeria secures seat on WFP Executive Board for 2027-2029 term - وكالة الأنباء الجزائرية",
+          "publisher": "وكالة الأنباء الجزائرية",
+          "publishedAt": "2026-12-03T19:05:00.000Z",
+          "rssDescription": "Algeria secures seat on WFP Executive Board for 2027-2029 term وكالة الأنباء الجزائرية",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObVNlUHZYbWtYSXl0WEdnOGlZaFI1UklUcVBSY0dXaDFIaU0xcG43SE1Na2FBN0pyZTVfaXJSeVIyWmQxMEE1U0l5ZkkzWkEwa3FDeklVY1g5eHlxMTNRTFYyMGFWdjRCX1hQS1ZLbDkwbWpmWW9ybWF5NDBjelBNT1V5SkhDU0lQaHBYQzVoYk93UnJWUDFLdjFOcFkxUWVfUXc5V3Y3eVIxV2trSjc3VlNQRm1LZw?oc=5",
+          "googleArticleId": "CBMitgFBVV95cUxObVNlUHZYbWtYSXl0WEdnOGlZaFI1UklUcVBSY0dXaDFIaU0xcG43SE1Na2FBN0pyZTVfaXJSeVIyWmQxMEE1U0l5ZkkzWkEwa3FDeklVY1g5eHlxMTNRTFYyMGFWdjRCX1hQS1ZLbDkwbWpmWW9ybWF5NDBjelBNT1V5SkhDU0lQaHBYQzVoYk93UnJWUDFLdjFOcFkxUWVfUXc5V3Y3eVIxV2trSjc3VlNQRm1LZw",
+          "publisherUrl": "https://www.aps.dz/en/algeria/national-news/mx7xdewi-algeria-secures-seat-on-wfp-executive-board-for-2027-2029-term",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:26.006Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "usg-dpo"
+          ]
+        },
+        {
+          "title": "Lacroix: “Algeria ‘a Key Player’ in Resolving Global Crises” - www.horizons.dz",
+          "publisher": "www.horizons.dz",
+          "publishedAt": "2026-12-03T15:13:36.000Z",
+          "rssDescription": "Lacroix: “Algeria ‘a Key Player’ in Resolving Global Crises” www.horizons.dz",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUJOVzd5eWZIanN6dlVLLTJsNVN2Z0tFazlGUG1XcWZrRklDY2dwMUtOSXpfQmtPQVJOQXpOYzRkMnA4eEpmUVM0YWVQbTE5aVJVMTRFbXpIa2tjOWdYTURNZkxTajhZcXBTR2tKRnEySkQ0a2J6LUNQbTBpUS1xLVF3RHQ5dXlBMWx1NW5QalBjcG5Bb0lPdVY0SzFVNXV2UXc?oc=5",
+          "googleArticleId": "CBMiogFBVV95cUxNLUJOVzd5eWZIanN6dlVLLTJsNVN2Z0tFazlGUG1XcWZrRklDY2dwMUtOSXpfQmtPQVJOQXpOYzRkMnA4eEpmUVM0YWVQbTE5aVJVMTRFbXpIa2tjOWdYTURNZkxTajhZcXBTR2tKRnEySkQ0a2J6LUNQbTBpUS1xLVF3RHQ5dXlBMWx1NW5QalBjcG5Bb0lPdVY0SzFVNXV2UXc",
+          "publisherUrl": "https://www.horizons.dz/language/en/2026/12/lacroix-algeria-a-key-player-in-resolving-global-crises/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:58.016Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "usg-dpo"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "peacekeeping",
+      "query": "(\"UN peacekeeping\" OR peacekeepers OR \"peace operations\" OR \"blue helmets\" OR \"maintien de la paix\" OR \"Casques bleus\" OR \"opérations de paix\") when:1d",
+      "label": "Peacekeeping",
+      "queryRevision": 5,
+      "configHash": "3209dd40818d08949d54081f3bfba72e62a86e1f2fc27347005b77c7e8af699e",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:02.019Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 10,
+        "resolved": 7,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Read the latest edition of the 'UN Innovation Update' 2026 - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-04T09:36:54.000Z",
+          "rssDescription": "Read the latest edition of the 'UN Innovation Update' 2026 Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlA2N3lCc1pYbVgwTVBCZTFUVi1uZzZMdlJfQTdlZkFHZFBMQnlQN0VGaEQ4Y2VEMnhNUVZQYzQzelVhQ2l1YVVPQ0lkQ2otQUd2NEpCeGs1OHpWd0lCMjhLSmd0TXZLTUd3SUpLQTlXa1BZUVVOUzViQzZ1TGJGS2dB?oc=5",
+          "googleArticleId": "CBMiggFBVV95cUxQRlA2N3lCc1pYbVgwTVBCZTFUVi1uZzZMdlJfQTdlZkFHZFBMQnlQN0VGaEQ4Y2VEMnhNUVZQYzQzelVhQ2l1YVVPQ0lkQ2otQUd2NEpCeGs1OHpWd0lCMjhLSmd0TXZLTUd3SUpLQTlXa1BZUVVOUzViQzZ1TGJGS2dB",
+          "publisherUrl": "https://www.un.org/nl/delegate/read-latest-edition-un-innovation-update-2026",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:23.542Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un",
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians - Human Rights Watch",
+          "publisher": "Human Rights Watch",
+          "publishedAt": "2026-12-04T06:00:00.000Z",
+          "rssDescription": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians Human Rights Watch",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSW1pUWtoNGZaMVdoeUVPa19UQnNndFk3S1Y2OTQ4WGVqdDBkRmJxMjl2SVVJT1NiVDAzZU1Qb295R0FVdGc5Vkhpc2djQ21DTTkxMk1SeXRNc1ZvUzZKaHVRRExJQWhUdEhydWxUWGhrUDdWeVlYNTVKbzBQNmdGUk9Scl9zdTEtX21uT1diS2czR2M?oc=5",
+          "googleArticleId": "CBMikwFBVV95cUxQSW1pUWtoNGZaMVdoeUVPa19UQnNndFk3S1Y2OTQ4WGVqdDBkRmJxMjl2SVVJT1NiVDAzZU1Qb295R0FVdGc5Vkhpc2djQ21DTTkxMk1SeXRNc1ZvUzZKaHVRRExJQWhUdEhydWxUWGhrUDdWeVlYNTVKbzBQNmdGUk9Scl9zdTEtX21uT1diS2czR2M",
+          "publisherUrl": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:00.470Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says - Reuters",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-03T20:24:44.000Z",
+          "rssDescription": "US-backed peacekeeping force to enter Gaza within 60 days, commander says Reuters",
+          "rssUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkRGQUFwSFJNS0t2Z3poUy1MVmx6ZjdlaUlxUFBkdzRCX2owSFZ4SUlpVTBNcERNUi1JUHFWaU5oTkNzT0lFT1RRQXEwZkNTcmR1LUtmeXZZb1JVUkZnb3hTNkIzYTBFekZnTlNXODZDZklQcldpQ0NoeE9USWEzM3RpTjMwajM2Z2FXTFJxRi0yZW1aZm1GRGJvd2EtZ3VRbDlQd2hvTWhyMnZVSmQ2RQ?oc=5",
+          "googleArticleId": "CBMisAFBVV95cUxPQkRGQUFwSFJNS0t2Z3poUy1MVmx6ZjdlaUlxUFBkdzRCX2owSFZ4SUlpVTBNcERNUi1JUHFWaU5oTkNzT0lFT1RRQXEwZkNTcmR1LUtmeXZZb1JVUkZnb3hTNkIzYTBFekZnTlNXODZDZklQcldpQ0NoeE9USWEzM3RpTjMwajM2Z2FXTFJxRi0yZW1aZm1GRGJvd2EtZ3VRbDlQd2hvTWhyMnZVSmQ2RQ",
+          "publisherUrl": "https://www.reuters.com/world/europe/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says-2026-12-03/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:32.533Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "Liberia Once Asked UN Peacekeepers to Stay. Now It Says It Was the Right Ask. - PassBlue",
+          "publisher": "PassBlue",
+          "publishedAt": "2026-12-03T18:49:32.000Z",
+          "rssDescription": "Liberia Once Asked UN Peacekeepers to Stay. Now It Says It Was the Right Ask. PassBlue",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1JRR0ppYjZ6ckhUbXZlS0UxY1Voall1dzd2ODA2NlNma0VhZGRrTmtkc0x2UDNfckxiOVNheDRaeEZTbEY5d0JxVHozU0NoVVdJMlQ2dkwxSW1TZWlCY1c1cmlVWXl0Umc0R2JEVFFxdjNXMV9WTjU5bXhPSnBFUEhVRTBZM2pDZjJ2WWNNQ2tRRG1LeUJYYUY1MDl6ZzNUV2NUVEgyN2VlMTVP?oc=5",
+          "googleArticleId": "CBMirAFBVV95cUxNd1JRR0ppYjZ6ckhUbXZlS0UxY1Voall1dzd2ODA2NlNma0VhZGRrTmtkc0x2UDNfckxiOVNheDRaeEZTbEY5d0JxVHozU0NoVVdJMlQ2dkwxSW1TZWlCY1c1cmlVWXl0Umc0R2JEVFFxdjNXMV9WTjU5bXhPSnBFUEhVRTBZM2pDZjJ2WWNNQ2tRRG1LeUJYYUY1MDl6ZzNUV2NUVEgyN2VlMTVP",
+          "publisherUrl": "https://passblue.com/2026/12/03/liberia-once-asked-un-peacekeepers-to-stay-now-it-says-it-was-the-right-ask/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:02.144Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "Foreign peacekeepers to deploy to Gaza within 60 days - VOV World",
+          "publisher": "VOV World",
+          "publishedAt": "2026-12-04T01:59:00.000Z",
+          "rssDescription": "Foreign peacekeepers to deploy to Gaza within 60 days VOV World",
+          "rssUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2IwNEpjSWV3M1J3V2ZFLUZ0Y19WUEJCamRkVmVXTDR3alRCOHdMU2tsYXg3Q3lTQTVUdnBoQ01qQTB4N0NaZE9fUThVd0hfYzZFakZaY2pVUWpDeHNkRFNyVURrZ0dtMEhHWm1lcXlxVUF6VlY3UEJiajdfUGMyMkVfMjdGRVpMbzM3T3Y2Ry1ZVnFOUkE?oc=5",
+          "googleArticleId": "CBMilgFBVV95cUxQM2IwNEpjSWV3M1J3V2ZFLUZ0Y19WUEJCamRkVmVXTDR3alRCOHdMU2tsYXg3Q3lTQTVUdnBoQ01qQTB4N0NaZE9fUThVd0hfYzZFakZaY2pVUWpDeHNkRFNyVURrZ0dtMEhHWm1lcXlxVUF6VlY3UEJiajdfUGMyMkVfMjdGRVpMbzM3T3Y2Ry1ZVnFOUkE",
+          "publisherUrl": "https://vovworld.vn/news/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-2485215.vov5",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:31.736Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "Foreign peacekeepers to deploy to Gaza within 60 days, commander says - Al-Monitor",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2026-12-03T15:43:42.000Z",
+          "rssDescription": "Foreign peacekeepers to deploy to Gaza within 60 days, commander says Al-Monitor",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUgwWUR6c1FFWUZMUDBJaXlmOUZKXzRmd3lqMXVKSWZyVFNKb242YUlyTmFFaEpHa3FSVGR3RlZ0SUZCeTJPbmRiLS1VZGpuTk5IX3VnRTZfZmFLWllhcERpVnQtSGJZR0RMVmFPbTZHRUtmbHRsMEV5aVlteFpUdUVremN5UVBjUEpOS1BJaXZYcGlWVnBaUU4tTm9CWU9SZWpXam5LZm9HTm8?oc=5",
+          "googleArticleId": "CBMiqwFBVV95cUxOLUgwWUR6c1FFWUZMUDBJaXlmOUZKXzRmd3lqMXVKSWZyVFNKb242YUlyTmFFaEpHa3FSVGR3RlZ0SUZCeTJPbmRiLS1VZGpuTk5IX3VnRTZfZmFLWllhcERpVnQtSGJZR0RMVmFPbTZHRUtmbHRsMEV5aVlteFpUdUVremN5UVBjUEpOS1BJaXZYcGlWVnBaUU4tTm9CWU9SZWpXam5LZm9HTm8",
+          "publisherUrl": "https://www.al-monitor.com/originals/2026/12/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:56.414Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "Trump peacekeepers could be deployed to Gaza in next 60 days - The New Arab",
+          "publisher": "The New Arab",
+          "publishedAt": "2026-12-03T17:43:01.000Z",
+          "rssDescription": "Trump peacekeepers could be deployed to Gaza in next 60 days The New Arab",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR19EajNuTnd6bXgyNkU3QnpMR3RETGt5Yl9ZWGRKY0hybGpoTTRaelFBb0FQd3h4LWp4Zno5QWpzVDlBSmN4UjFxeFlKaWg5S29NaTI0czl1V0hQWlh3TlZtcHlkbjVHa3VCZk9yeU51d2g4eldBTE4zZTRablhYbzRzcEFxa01ZMXFV0gGQAUFVX3lxTE5yQVg0TEhBSXRUOHh5azhyWjc1M0o3THgxN0VmOUR6aU5VdmVFaEJBZjlHblQydHpuYkQ3STdUaTFtTG9wdEZFR091b0RtclJwTGhnLXlVSDVDU003R0NLTHVqVlhGVmpGNW1nOXZ5YnVKRkdTSFcxOWtQa1BBb3FwbXNoT1RIeE5GMUJwa19MUQ?oc=5",
+          "googleArticleId": "CBMiiwFBVV95cUxQR19EajNuTnd6bXgyNkU3QnpMR3RETGt5Yl9ZWGRKY0hybGpoTTRaelFBb0FQd3h4LWp4Zno5QWpzVDlBSmN4UjFxeFlKaWg5S29NaTI0czl1V0hQWlh3TlZtcHlkbjVHa3VCZk9yeU51d2g4eldBTE4zZTRablhYbzRzcEFxa01ZMXFV0gGQAUFVX3lxTE5yQVg0TEhBSXRUOHh5azhyWjc1M0o3THgxN0VmOUR6aU5VdmVFaEJBZjlHblQydHpuYkQ3STdUaTFtTG9wdEZFR091b0RtclJwTGhnLXlVSDVDU003R0NLTHVqVlhGVmpGNW1nOXZ5YnVKRkdTSFcxOWtQa1BBb3FwbXNoT1RIeE5GMUJwa19MUQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "532 Rwandan peacekeepers serving in South Sudan awarded UN medals - Umunota.com",
+          "publisher": "Umunota.com",
+          "publishedAt": "2026-12-04T06:44:11.000Z",
+          "rssDescription": "532 Rwandan peacekeepers serving in South Sudan awarded UN medals Umunota.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFlTeWxSejNQUWR2Wm9zWGx3dHVxZWd4THk3Vk5MaGJyRUo0M0ZvMkRRQXplVkd6WVo4QTdjOUs0SWUwaVJnX1RBSG8tV0p3enp1cm5VY21YZE5STHY3azBKV0NzamFCYUE4aDloeEpuSk5rNjB2ZlU1LVhZRzh4QkJsNkVSbE1tUldycTFEZEtPT1E?oc=5",
+          "googleArticleId": "CBMikwFBVV95cUxPNFlTeWxSejNQUWR2Wm9zWGx3dHVxZWd4THk3Vk5MaGJyRUo0M0ZvMkRRQXplVkd6WVo4QTdjOUs0SWUwaVJnX1RBSG8tV0p3enp1cm5VY21YZE5STHY3azBKV0NzamFCYUE4aDloeEpuSk5rNjB2ZlU1LVhZRzh4QkJsNkVSbE1tUldycTFEZEtPT1E",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping",
+            "unmiss"
+          ]
+        },
+        {
+          "title": "Armed Forces host 2nd int’l conf on women in UN peacekeeping operations - Egyptian Gazette",
+          "publisher": "Egyptian Gazette",
+          "publishedAt": "2026-12-03T16:01:14.000Z",
+          "rssDescription": "Armed Forces host 2nd int’l conf on women in UN peacekeeping operations Egyptian Gazette",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDlHOGN0T09waV9UUWRXQUpQbnBLMC1CWkdETlJZMmZRbHRCVDB6YVZxYkM5VWt3Q2NRVEFpOWF5STk4RG50bDZVTEtBOUd2dHlLM21kUmVPN081cjlKcmU1Uk9oQXFsazh2dUxRRmFXa2s4bWM4dmh3a0NzMTdfTEZYZm84UldJN1ZieGh4RTJMMlVKei1uWnZMcVRoUjN0aVRDdjJkNXVlUQ?oc=5",
+          "googleArticleId": "CBMiqgFBVV95cUxPaDlHOGN0T09waV9UUWRXQUpQbnBLMC1CWkdETlJZMmZRbHRCVDB6YVZxYkM5VWt3Q2NRVEFpOWF5STk4RG50bDZVTEtBOUd2dHlLM21kUmVPN081cjlKcmU1Uk9oQXFsazh2dUxRRmFXa2s4bWM4dmh3a0NzMTdfTEZYZm84UldJN1ZieGh4RTJMMlVKei1uWnZMcVRoUjN0aVRDdjJkNXVlUQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping"
+          ]
+        },
+        {
+          "title": "Rwandan peacekeepers provide free medical care to 450 people in Central African Republic - Umunota.com",
+          "publisher": "Umunota.com",
+          "publishedAt": "2026-12-04T07:15:51.000Z",
+          "rssDescription": "Rwandan peacekeepers provide free medical care to 450 people in Central African Republic Umunota.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUp2TlNGeDNIUVlXejZoVGR0bDFqVTByYXpCd01rTjJWM0ZvNUJVazB6Um91YWhKWHdLX0hrU1IwVEpfc2ZjV1N1UURKWnNMNnR5dG5za3BIdlhaQS1lV2JoMlRFVUpfVEdUSm1wVnFVZEQwSmdQTzM0UHNJSEc4WlduWDZhSGc0cnpLV0h1dnNFOXVJS2owMFNKaWJoQ2hRUXdNUmJGZzVKTFBQUzVWNXhB?oc=5",
+          "googleArticleId": "CBMisgFBVV95cUxPTUp2TlNGeDNIUVlXejZoVGR0bDFqVTByYXpCd01rTjJWM0ZvNUJVazB6Um91YWhKWHdLX0hrU1IwVEpfc2ZjV1N1UURKWnNMNnR5dG5za3BIdlhaQS1lV2JoMlRFVUpfVEdUSm1wVnFVZEQwSmdQTzM0UHNJSEc4WlduWDZhSGc0cnpLV0h1dnNFOXVJS2owMFNKaWJoQ2hRUXdNUmJGZzVKTFBQUzVWNXhB",
+          "publisherUrl": "https://umunota.com/en/rwandan-peacekeepers-provide-free-medical-care-to-450-people-in-central-african-republic/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:44.048Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping",
+            "minusca"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "wps",
+      "query": "(\"women peace and security\" OR \"resolution 1325\" OR \"women in peacekeeping\") when:1d",
+      "label": "WPS",
+      "queryRevision": 3,
+      "configHash": "1975b9b6edb01bac4771dce86434b71a7479cde3085f51e4ba017b0fe7c87459",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:03.474Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "completed",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 4,
+        "resolved": 4,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "UK Statement on Women, Peace and Security at OSCE Council - Mirage News",
+          "publisher": "Mirage News",
+          "publishedAt": "2026-12-04T11:58:00.000Z",
+          "rssDescription": "UK Statement on Women, Peace and Security at OSCE Council Mirage News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnV2bGdPY3dCdWs5T0VLRlBlMTBwMWFoQTJaemZRYmtCQzFJTDJmVVJfbHotWExDRlNYblNJWEVNbTRjZzVkNHpta2FRUEhoM2hUaGJLdGFLTWVzR3NtWVh6WW0zZVVrMk42SkNTLVczVDg5aXQzeVFQZlVPUEd2WlFOemNyUQ?oc=5",
+          "googleArticleId": "CBMihgFBVV95cUxNRnV2bGdPY3dCdWs5T0VLRlBlMTBwMWFoQTJaemZRYmtCQzFJTDJmVVJfbHotWExDRlNYblNJWEVNbTRjZzVkNHpta2FRUEhoM2hUaGJLdGFLTWVzR3NtWVh6WW0zZVVrMk42SkNTLVczVDg5aXQzeVFQZlVPUEd2WlFOemNyUQ",
+          "publisherUrl": "https://www.miragenews.com/uk-statement-on-women-peace-and-security-at-1788803/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:28.469Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "wps"
+          ]
+        },
+        {
+          "title": "UIndy Model UN Team Awarded at 2026 Security Council Conference - UIndy 360",
+          "publisher": "UIndy 360",
+          "publishedAt": "2026-12-03T22:40:05.000Z",
+          "rssDescription": "UIndy Model UN Team Awarded at 2026 Security Council Conference UIndy 360",
+          "rssUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3paaWZPbXZUVzZ6WVRjNm5OaUw1WWRydkp2QnBJOTl2NUVYU056SDRQTUgxU3lUNnp4MHV5dVpGbmI1djc1dHp0NmNvbDJnQm41TDNQRlA1MjFiUlhObERERTZDckw2aTcxYklnRkUzSVYtSkNfYkgtc3dEcW5PUUtlV0hJaklxTmNDdkc1SjRWMnYwZE9tMmNZNTl2M2c?oc=5",
+          "googleArticleId": "CBMinwFBVV95cUxQR3paaWZPbXZUVzZ6WVRjNm5OaUw1WWRydkp2QnBJOTl2NUVYU056SDRQTUgxU3lUNnp4MHV5dVpGbmI1djc1dHp0NmNvbDJnQm41TDNQRlA1MjFiUlhObERERTZDckw2aTcxYklnRkUzSVYtSkNfYkgtc3dEcW5PUUtlV0hJaklxTmNDdkc1SjRWMnYwZE9tMmNZNTl2M2c",
+          "publisherUrl": "https://news.uindy.edu/2026/12/03/uindy-model-un-team-awarded-at-2026-security-council-conference/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:02.933Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "wps"
+          ]
+        },
+        {
+          "title": "UN Women’s 2022-2025 Global Reach: Powering change for all women and girls - ReliefWeb",
+          "publisher": "ReliefWeb",
+          "publishedAt": "2026-12-03T21:33:10.000Z",
+          "rssDescription": "UN Women’s 2022-2025 Global Reach: Powering change for all women and girls ReliefWeb",
+          "rssUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVdONDVqNWJMbVFrRlp1Ni1QanBuazZWRnhPWjJuOFoyUm1renBSLTFtMHhhdDdHc3VlRjZiRUFlX0pIX1NhM1FUaFRzMkpmMllQaUZyV2gwdEpxaGQ3ay1YSG1lbElTZ21DanRyZHF2SjNjMDRtNU9BLWZ6aDNXM0lrUzJjWlg5MHB1TUZ6ZXpuQ1plVFBhUzBPVmVIX0ozUnY3TnZn?oc=5",
+          "googleArticleId": "CBMipgFBVV95cUxOUVdONDVqNWJMbVFrRlp1Ni1QanBuazZWRnhPWjJuOFoyUm1renBSLTFtMHhhdDdHc3VlRjZiRUFlX0pIX1NhM1FUaFRzMkpmMllQaUZyV2gwdEpxaGQ3ay1YSG1lbElTZ21DanRyZHF2SjNjMDRtNU9BLWZ6aDNXM0lrUzJjWlg5MHB1TUZ6ZXpuQ1plVFBhUzBPVmVIX0ozUnY3TnZn",
+          "publisherUrl": "https://reliefweb.int/report/world/un-womens-2022-2025-global-reach-powering-change-all-women-and-girls",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:35.000Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "wps"
+          ]
+        },
+        {
+          "title": "Women have told us the truth about violence. Justice means acting on it - The Strategist | ASPI's analysis and commentary site",
+          "publisher": "The Strategist | ASPI's analysis and commentary site",
+          "publishedAt": "2026-12-04T04:03:20.000Z",
+          "rssDescription": "Women have told us the truth about violence. Justice means acting on it The Strategist | ASPI's analysis and commentary site",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDJIVHN1b01JSm43UC13MHliTzBxMGItckNjNUhSUU9nVXRZbzZDU2ZJQk9fbkJyZ2pIc2wtZ2pTQzlUSDFHMFlrZkFtdmVaTGxPTV8tWjJEZFVoSEgweG5PYWhUUWlhcWlxeE5KSkNjZ0F1amlxTElVaVhfUG9kRkxoS3pBYkVpNExldjRRbU1mUGlVYVRic082bnlJQ3FUZnlyUDd3OGQ?oc=5",
+          "googleArticleId": "CBMiqAFBVV95cUxPUDJIVHN1b01JSm43UC13MHliTzBxMGItckNjNUhSUU9nVXRZbzZDU2ZJQk9fbkJyZ2pIc2wtZ2pTQzlUSDFHMFlrZkFtdmVaTGxPTV8tWjJEZFVoSEgweG5PYWhUUWlhcWlxeE5KSkNjZ0F1amlxTElVaVhfUG9kRkxoS3pBYkVpNExldjRRbU1mUGlVYVRic082bnlJQ3FUZnlyUDd3OGQ",
+          "publisherUrl": "https://www.aspistrategist.org.au/women-have-told-us-the-truth-about-violence-justice-means-acting-on-it/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:04.602Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "wps"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "haiti",
+      "query": "(Haiti gangs OR Haiti security OR Haiti UN OR Haiti mission OR Haiti police) when:1d",
+      "label": "Haiti",
+      "queryRevision": 3,
+      "configHash": "ccf1247fbf34d5748bda18afc6684048088b8554e3b2c55f5810307abf3a0bc7",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:05.011Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 9,
+        "resolved": 6,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Beyond Haiti’s Gang Chaos, a Booming Port City Draws Cash and Even Tourists - Bloomberg.com",
+          "publisher": "Bloomberg.com",
+          "publishedAt": "2026-12-04T12:00:14.000Z",
+          "rssDescription": "Beyond Haiti’s Gang Chaos, a Booming Port City Draws Cash and Even Tourists Bloomberg.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXBLcDFhTUl2eHRiUWJQZW9hOEJjbFpaU3ZRaV9vR1BwaTNkcG55YjYzUGxpeENrNl9pX1V3QlVRdC1qbllnVkpkTUxUUWwxdGgzb3NlUmtxZnd0TGFTbUhNbWhPcllSMjVxeWxFZjlkbkZsU1JpZTk2eDVfZU9VaERHd0Q5SUJWblhfSG02U0FqM0N5ZlFHSTFtQ0tSWVJGNHlodlBNLTRyVzZXOWhraEgtejM?oc=5",
+          "googleArticleId": "CBMitAFBVV95cUxQWXBLcDFhTUl2eHRiUWJQZW9hOEJjbFpaU3ZRaV9vR1BwaTNkcG55YjYzUGxpeENrNl9pX1V3QlVRdC1qbllnVkpkTUxUUWwxdGgzb3NlUmtxZnd0TGFTbUhNbWhPcllSMjVxeWxFZjlkbkZsU1JpZTk2eDVfZU9VaERHd0Q5SUJWblhfSG02U0FqM0N5ZlFHSTFtQ0tSWVJGNHlodlBNLTRyVzZXOWhraEgtejM",
+          "publisherUrl": "https://www.bloomberg.com/news/features/2026-12-04/cap-haitien-is-booming-beyond-the-grip-of-haiti-s-gang-violence",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:30.934Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-04T02:28:05.000Z",
+          "rssDescription": "Salvadoran troops in Haiti seize critical infrastructure from gangs Al Jazeera",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWRZenVEcmtINGNJLUpMM1VNbVRzbDNwTjIwZ2RYT0gxVmx4QnlvUHB5LU82VlFVYXJnbnlCNmFnT19mV0NrYUd0eHhGWVJ2QkVlSmR5SzdNWml0WFEzVDJva0NrcENpU19JcXZOMUFTU1VKaVloYkJ1LXpyVFhEOUFGT3E3QkxVeUhDWFJBSk5CQ3hLSmdJbXU0WVJxaUJvZ3pCQkdPUEpWM2500gGyAUFVX3lxTFBRSEo2ZEpkd2FBbVRuTHYwTGNCTVhfZWlaWGRMRGREdVNVc1I3TWdfMUtaUWpsSFZwYjA0WGZrckl5dGNRMWdZV19yVlFGZDV2Q0VIUVk5U3JGMGwtY2t0ZlVPaVQ0eUlia29tWTQ3NUJOWFloRU95ZHp6TFd0NUthVVhxMHVJRDB6MmQtaXJmU2hUYTRhYTZ2eE5Ld25hS0YwWmpDaVM1QTFfeTFZb3pFS0E?oc=5",
+          "googleArticleId": "CBMirAFBVV95cUxPQWRZenVEcmtINGNJLUpMM1VNbVRzbDNwTjIwZ2RYT0gxVmx4QnlvUHB5LU82VlFVYXJnbnlCNmFnT19mV0NrYUd0eHhGWVJ2QkVlSmR5SzdNWml0WFEzVDJva0NrcENpU19JcXZOMUFTU1VKaVloYkJ1LXpyVFhEOUFGT3E3QkxVeUhDWFJBSk5CQ3hLSmdJbXU0WVJxaUJvZ3pCQkdPUEpWM2500gGyAUFVX3lxTFBRSEo2ZEpkd2FBbVRuTHYwTGNCTVhfZWlaWGRMRGREdVNVc1I3TWdfMUtaUWpsSFZwYjA0WGZrckl5dGNRMWdZV19yVlFGZDV2Q0VIUVk5U3JGMGwtY2t0ZlVPaVQ0eUlia29tWTQ3NUJOWFloRU95ZHp6TFd0NUthVVhxMHVJRDB6MmQtaXJmU2hUYTRhYTZ2eE5Ld25hS0YwWmpDaVM1QTFfeTFZb3pFS0E",
+          "publisherUrl": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:05.408Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs - Reuters",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-04T04:47:38.000Z",
+          "rssDescription": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs Reuters",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWtHMmZuMXFFM29tNFJ6b1RPRjBNdzU5U1ZBTnd4cllTVC1RWmlNWW80LS1PTmtDMV9mUms1ZGRsZEttOU1GSTNwZEw0WlA4ZXhNSnlzbUtfMVcxOHc5c1Nwd1IxendSVlZaQ3dyUWMwMS1WVm96QTNTVUloNXFONjRqTEIyRTU2YmZBd0pBRkI0VkNMLXR4WUtCSzBKU3lTbW9ldFRVVmE5VFBB?oc=5",
+          "googleArticleId": "CBMirAFBVV95cUxNbWtHMmZuMXFFM29tNFJ6b1RPRjBNdzU5U1ZBTnd4cllTVC1RWmlNWW80LS1PTmtDMV9mUms1ZGRsZEttOU1GSTNwZEw0WlA4ZXhNSnlzbUtfMVcxOHc5c1Nwd1IxendSVlZaQ3dyUWMwMS1WVm96QTNTVUloNXFONjRqTEIyRTU2YmZBd0pBRkI0VkNMLXR4WUtCSzBKU3lTbW9ldFRVVmE5VFBB",
+          "publisherUrl": "https://www.reuters.com/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:37.464Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "El Salvador Says Its Troops Helped Seize Haiti Power Plant From Gangs - The Defense Post",
+          "publisher": "The Defense Post",
+          "publishedAt": "2026-12-04T10:17:46.000Z",
+          "rssDescription": "El Salvador Says Its Troops Helped Seize Haiti Power Plant From Gangs The Defense Post",
+          "rssUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4ybDg0eWJPZkRWMFJQdWhCN3RxSnRCUlRwN1h4RG0xbmRzOGd1aTg5R0dXU1hHMUNtVk9ocWtYYTFSZkhLZ3gxOENOd1RZZDNNZDh3TGYySDIxZFMyd0IzZldiTEdSNFNzcVpMaV9iYk16WlZ0NEZvZkxxUy3SAXxBVV95cUxOMmw4NHliT2ZEVjBSUHVoQjd0cUp0QlJUcDdYeERtMW5kczhndWk4OUdHV1NYRzFDbVZPaHFrWGExUmZIS2d4MThDTndUWWQzTWQ4d0xmMkgyMWRTMndCM2ZXYkxHUjRTc3FaTGlfYmJNelpWdDRGb2ZMcVMt?oc=5",
+          "googleArticleId": "CBMifEFVX3lxTE4ybDg0eWJPZkRWMFJQdWhCN3RxSnRCUlRwN1h4RG0xbmRzOGd1aTg5R0dXU1hHMUNtVk9ocWtYYTFSZkhLZ3gxOENOd1RZZDNNZDh3TGYySDIxZFMyd0IzZldiTEdSNFNzcVpMaV9iYk16WlZ0NEZvZkxxUy3SAXxBVV95cUxOMmw4NHliT2ZEVjBSUHVoQjd0cUp0QlJUcDdYeERtMW5kczhndWk4OUdHV1NYRzFDbVZPaHFrWGExUmZIS2d4MThDTndUWWQzTWQ4d0xmMkgyMWRTMndCM2ZXYkxHUjRTc3FaTGlfYmJNelpWdDRGb2ZMcVMt",
+          "publisherUrl": "https://thedefensepost.com/2026/12/04/el-salvador-haiti-power-plant/amp/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:07.088Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Forces snatch critical territory back from Haitian gangs as many celebrate - AP News",
+          "publisher": "AP News",
+          "publishedAt": "2026-12-03T17:23:00.000Z",
+          "rssDescription": "Forces snatch critical territory back from Haitian gangs as many celebrate AP News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaW85czliRDR4UFN1aFVaM0twUGo2V2Y2MzRLYWxRdUlqbVVQOENGc2xDQnRiVE0yeXM2N3YxSmFCbldzejFFMDlGZnZVMUpNM1BodGcxWHEtT0dxeUk3RW5zWVMyTDlpeW80VUNDYzhCLUVzZWN2T29uaVhCcTN2dDFBaDJMUnZKQmt2bjJpVjRUdw?oc=5",
+          "googleArticleId": "CBMikgFBVV95cUxNaW85czliRDR4UFN1aFVaM0twUGo2V2Y2MzRLYWxRdUlqbVVQOENGc2xDQnRiVE0yeXM2N3YxSmFCbldzejFFMDlGZnZVMUpNM1BodGcxWHEtT0dxeUk3RW5zWVMyTDlpeW80VUNDYzhCLUVzZWN2T29uaVhCcTN2dDFBaDJMUnZKQmt2bjJpVjRUdw",
+          "publisherUrl": "https://apnews.com/article/haiti-carrefour-gangs-bukele-7d4647ddcf91ad5b21fff99c6585379b",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:34.209Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground? - France 24",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-03T18:46:17.000Z",
+          "rssDescription": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground? France 24",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1VoR0pwWjdtQk9sTVVXemNSU1FfWUtzTi1xRndPUFNtNmxEamdKRERtT1kxVUMyelhNbWJFYXViZkNxLXpqcjQyMkkxQjQ2MGphdjY1eVQtVmhNWkNQMWZ1ZFNqRjA5b1BzdDZkQ1pkZlBzRWVBYm1vU3ZEQ1VVN0xaVUNYTW1SbllSb1N1cGlTZk96S1lnVVNsaDI1dlBKZWxxX2JsTEFMaGlfRVNiblQ4bVplMUpjYUdReXBNVzNfOE9zYjdmRA?oc=5",
+          "googleArticleId": "CBMiyAFBVV95cUxNb1VoR0pwWjdtQk9sTVVXemNSU1FfWUtzTi1xRndPUFNtNmxEamdKRERtT1kxVUMyelhNbWJFYXViZkNxLXpqcjQyMkkxQjQ2MGphdjY1eVQtVmhNWkNQMWZ1ZFNqRjA5b1BzdDZkQ1pkZlBzRWVBYm1vU3ZEQ1VVN0xaVUNYTW1SbllSb1N1cGlTZk96S1lnVVNsaDI1dlBKZWxxX2JsTEFMaGlfRVNiblQ4bVplMUpjYUdReXBNVzNfOE9zYjdmRA",
+          "publisherUrl": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:58.938Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Salvadoran forces in Haiti secure critical infrastructure from gangs - Africanews",
+          "publisher": "Africanews",
+          "publishedAt": "2026-12-04T07:42:38.000Z",
+          "rssDescription": "Salvadoran forces in Haiti secure critical infrastructure from gangs Africanews",
+          "rssUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYW9Va2hqdjFIXzV5Rnh5Y2xGSlYwa1dVSjBwQTdYclJ5VGpIY2JRc3hPUkt4aURxM0tEZk4zNFAzY2xXVVhXdzl2OEpCWEZfT2phWW9EMm9Ka3BoU1lVZE1FSjk0YTdtMTV4NzJPeEN5OGhpcmNqTFAtdVM3bFJLSEVxSERzWlI2T2RYaGE5WnBrRlYwa0RwSmlzdERpTldvRGplVjJTRnpqYTU2Y2xHbdIBsAFBVV95cUxQYW9Va2hqdjFIXzV5Rnh5Y2xGSlYwa1dVSjBwQTdYclJ5VGpIY2JRc3hPUkt4aURxM0tEZk4zNFAzY2xXVVhXdzl2OEpCWEZfT2phWW9EMm9Ka3BoU1lVZE1FSjk0YTdtMTV4NzJPeEN5OGhpcmNqTFAtdVM3bFJLSEVxSERzWlI2T2RYaGE5WnBrRlYwa0RwSmlzdERpTldvRGplVjJTRnpqYTU2Y2xHbQ?oc=5",
+          "googleArticleId": "CBMisAFBVV95cUxQYW9Va2hqdjFIXzV5Rnh5Y2xGSlYwa1dVSjBwQTdYclJ5VGpIY2JRc3hPUkt4aURxM0tEZk4zNFAzY2xXVVhXdzl2OEpCWEZfT2phWW9EMm9Ka3BoU1lVZE1FSjk0YTdtMTV4NzJPeEN5OGhpcmNqTFAtdVM3bFJLSEVxSERzWlI2T2RYaGE5WnBrRlYwa0RwSmlzdERpTldvRGplVjJTRnpqYTU2Y2xHbdIBsAFBVV95cUxQYW9Va2hqdjFIXzV5Rnh5Y2xGSlYwa1dVSjBwQTdYclJ5VGpIY2JRc3hPUkt4aURxM0tEZk4zNFAzY2xXVVhXdzl2OEpCWEZfT2phWW9EMm9Ka3BoU1lVZE1FSjk0YTdtMTV4NzJPeEN5OGhpcmNqTFAtdVM3bFJLSEVxSERzWlI2T2RYaGE5WnBrRlYwa0RwSmlzdERpTldvRGplVjJTRnpqYTU2Y2xHbQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Boats, choppers and robot dog: forces in Haiti breach gang stronghold near capital - South China Morning Post",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2026-12-04T03:10:43.000Z",
+          "rssDescription": "Boats, choppers and robot dog: forces in Haiti breach gang stronghold near capital South China Morning Post",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObF9PdnBPTnQwX0U2V29ITHJrUVAtcnJHWTIwVGw2QzJSNkhncUs0Smk1NlM1dGZCZUhkdF8zdlE4clB1Y2tqWFB6ZExiVzFFUVRmWUcwdDdLX2ZNdmtqT1ZYUk9icjd3U3pBaktySXpkd2VYeTNMSmFMNVl5bTJNcWREQkdkZDFYaG1FSENJR25ocWlMM04xR216X0otME5feEdudTZoYm1aREZsWGVwd0kyMUEzWjRzT2JCODJrRzhXUdIBwgFBVV95cUxOYjdTUW0tZlloa0ItOVhsTmJITWt2V005T05LV1RTOHNjaEFvb2hHVi15LU1tZ3NpRXR4UmpXTVVWU3pxYndJaXR6QWVrTEgwdy1mR0hFYlA4UTAxQXVmbElCUTI2dkRVWlA0OVRMTFZKWE9EM19LYjFNYlFoTjRTYldMTHRjWlFMbkhnbVMzVDl4T2JHWFJyVzJQVmVJZzFjVHVuSHZkTERqSlJxZVk3cl8xMGhiYVc1MUNxTE0xQXNGUQ?oc=5",
+          "googleArticleId": "CBMiwgFBVV95cUxObF9PdnBPTnQwX0U2V29ITHJrUVAtcnJHWTIwVGw2QzJSNkhncUs0Smk1NlM1dGZCZUhkdF8zdlE4clB1Y2tqWFB6ZExiVzFFUVRmWUcwdDdLX2ZNdmtqT1ZYUk9icjd3U3pBaktySXpkd2VYeTNMSmFMNVl5bTJNcWREQkdkZDFYaG1FSENJR25ocWlMM04xR216X0otME5feEdudTZoYm1aREZsWGVwd0kyMUEzWjRzT2JCODJrRzhXUdIBwgFBVV95cUxOYjdTUW0tZlloa0ItOVhsTmJITWt2V005T05LV1RTOHNjaEFvb2hHVi15LU1tZ3NpRXR4UmpXTVVWU3pxYndJaXR6QWVrTEgwdy1mR0hFYlA4UTAxQXVmbElCUTI2dkRVWlA0OVRMTFZKWE9EM19LYjFNYlFoTjRTYldMTHRjWlFMbkhnbVMzVDl4T2JHWFJyVzJQVmVJZzFjVHVuSHZkTERqSlJxZVk3cl8xMGhiYVc1MUNxTE0xQXNGUQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        },
+        {
+          "title": "Haiti retakes strategic facilities in offensive against gangs - upi",
+          "publisher": "upi",
+          "publishedAt": "2026-12-03T15:17:35.000Z",
+          "rssDescription": "Haiti retakes strategic facilities in offensive against gangs upi",
+          "rssUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMW9UZGVWMHg5QU1lc3RnTjdkdUxuVlFUT2FZbmxjYTN1cUZPeVdGVEV5cTNWci1RWmxjQzY5Uy1hbEo0OFAxWnRvOWNoS2xXY1J3SVpLVVRBbmpWb0pZYUVnZEdSenA4d3RSdWFON0hTaXBfQ21HYjdPSlRuR05sVlpsa3p3REdGR3hNTEpENU9zU0Z2S0hPZFFJT19FNzFYczNFOVBEb9IBrAFBVV95cUxNTmNnbmFPOU43aVRITzgzekowbkptcXJCdll3OFk1WGRpbl9YU3MwWm5nZ1E5VkxNMnJvRzYxWDdwaC15d0JyMFdzRVdFMkxVN2JQZHRxYm9nTEFDYmhkVXFycUpTcUg4MDRXbGFIYUVkUFpGV2F1V1J3WUY0dEJfTE5ac3ZOcE5SdjZ2dE5vd19qZjk4dDZMVmtKSzFEbUNoekZodGFaSXJqV1dx?oc=5",
+          "googleArticleId": "CBMipwFBVV95cUxPMW9UZGVWMHg5QU1lc3RnTjdkdUxuVlFUT2FZbmxjYTN1cUZPeVdGVEV5cTNWci1RWmxjQzY5Uy1hbEo0OFAxWnRvOWNoS2xXY1J3SVpLVVRBbmpWb0pZYUVnZEdSenA4d3RSdWFON0hTaXBfQ21HYjdPSlRuR05sVlpsa3p3REdGR3hNTEpENU9zU0Z2S0hPZFFJT19FNzFYczNFOVBEb9IBrAFBVV95cUxNTmNnbmFPOU43aVRITzgzekowbkptcXJCdll3OFk1WGRpbl9YU3MwWm5nZ1E5VkxNMnJvRzYxWDdwaC15d0JyMFdzRVdFMkxVN2JQZHRxYm9nTEFDYmhkVXFycUpTcUg4MDRXbGFIYUVkUFpGV2F1V1J3WUY0dEJfTE5ac3ZOcE5SdjZ2dE5vd19qZjk4dDZMVmtKSzFEbUNoekZodGFaSXJqV1dx",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "haiti"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "unifil",
+      "query": "(UNIFIL OR \"south Lebanon\" OR \"southern Lebanon\" OR \"Lebanon ceasefire\" OR Hezbollah OR FINUL OR \"Liban sud\" OR \"sud du Liban\") when:1d",
+      "label": "UNIFIL / Lebanon",
+      "queryRevision": 6,
+      "configHash": "39d451c8cc295da118c66b8124c4e6e0c2b113fd2defaeb87b8084c2605a3b09",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:06.664Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 9,
+        "resolved": 6,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "A child's death lays bare mine dangers in southern Lebanon - Al-Monitor",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2026-12-04T11:46:36.000Z",
+          "rssDescription": "A child's death lays bare mine dangers in southern Lebanon Al-Monitor",
+          "rssUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaHE0bllUdGNEMGYzWGgxSV9aVW9sT3dWOGZVVjkwN1Ffang0Qk5qVTNMWk5kVEhMaXRvVHJETUdmNGJDLTI2Q0JnSWhWX1hIb05FUnI1WGtvZ05BQ3hrNGE0amhKUWZzeS1RVmNTSTNXc1pSYzNsV0Z5LXI1eUxaWDBiNDNfZVpUUWdVX3RuMmJaaGgtTEhzX0NmaHpsUQ?oc=5",
+          "googleArticleId": "CBMingFBVV95cUxQaHE0bllUdGNEMGYzWGgxSV9aVW9sT3dWOGZVVjkwN1Ffang0Qk5qVTNMWk5kVEhMaXRvVHJETUdmNGJDLTI2Q0JnSWhWX1hIb05FUnI1WGtvZ05BQ3hrNGE0amhKUWZzeS1RVmNTSTNXc1pSYzNsV0Z5LXI1eUxaWDBiNDNfZVpUUWdVX3RuMmJaaGgtTEhzX0NmaHpsUQ",
+          "publisherUrl": "https://www.al-monitor.com/originals/2026/12/childs-death-lays-bare-mine-dangers-southern-lebanon",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:33.402Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "UNIFIL in action on the ground: operational commitment, monitoring and reporting in support of peace and stability in southern Lebanon - unmissions.org",
+          "publisher": "unmissions.org",
+          "publishedAt": "2026-12-04T08:02:17.000Z",
+          "rssDescription": "UNIFIL in action on the ground: operational commitment, monitoring and reporting in support of peace and stability in southern Lebanon unmissions.org",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWjUyRjJTc0ZKSkRWS0N0cldfc2tCU0ZnU0xyS0VfM3BXZ0RNODdveGZWTldRNUJwVS1Za2o0dGxPbndFY0RvaWdrYlBuUE9PY2VUTGdHWkZ6Nmw4VTktVnM1SjRndUtWM2Vwd0RpdzdMSlJUYzFfZEgwbmxHX1pxNDA5c0ZkdTQxaHhhck1vTjBuMGF4YlhscklkWXZvZXdnbHBTR0ZJT2FPdDJzbEdhQzM3TXg3bEFySTh2UE9lZGhuNEU1d3Y1bGZBZ2dqVmJlX1dzbFppbWw1aGxVZnJha2ZMdzJUS0hwUjVvbDk0LXc1eHJSeWg5Y2FOMjIwN2s?oc=5",
+          "googleArticleId": "CBMi_wFBVV95cUxPWjUyRjJTc0ZKSkRWS0N0cldfc2tCU0ZnU0xyS0VfM3BXZ0RNODdveGZWTldRNUJwVS1Za2o0dGxPbndFY0RvaWdrYlBuUE9PY2VUTGdHWkZ6Nmw4VTktVnM1SjRndUtWM2Vwd0RpdzdMSlJUYzFfZEgwbmxHX1pxNDA5c0ZkdTQxaHhhck1vTjBuMGF4YlhscklkWXZvZXdnbHBTR0ZJT2FPdDJzbEdhQzM3TXg3bEFySTh2UE9lZGhuNEU1d3Y1bGZBZ2dqVmJlX1dzbFppbWw1aGxVZnJha2ZMdzJUS0hwUjVvbDk0LXc1eHJSeWg5Y2FOMjIwN2s",
+          "publisherUrl": "https://unifil.unmissions.org/en/news/unifil-in-action-on-the-ground-operational-commitment-monitoring-and-reporting-in-support-of-peace-and-stability-in-southern-lebanon",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:07.873Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure - Reuters",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-04T11:52:30.000Z",
+          "rssDescription": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure Reuters",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDc1R1VxM0hHd3IybHRiaVN1MTZQVHVIdnZvTjFaUE1HN2YyZWFkdjUwYmE0eERPWFRBek5WLXl6TnNybldiLXRZYzlXbWtNLXpDNDh6aUJhQzhpS1dmdk1hckFQb3o5ZlN4MU9tQXAxaDBSSVRjNnBUWVBnWGt3dmt3WVNZRFNpekVLUVgzbm5fd1VBRnc0bVVkMXJpVC1VR3g4OG84dUVJTktUcWRXVjQ1b0hjTURwbWRFYg?oc=5",
+          "googleArticleId": "CBMivAFBVV95cUxNWDc1R1VxM0hHd3IybHRiaVN1MTZQVHVIdnZvTjFaUE1HN2YyZWFkdjUwYmE0eERPWFRBek5WLXl6TnNybldiLXRZYzlXbWtNLXpDNDh6aUJhQzhpS1dmdk1hckFQb3o5ZlN4MU9tQXAxaDBSSVRjNnBUWVBnWGt3dmt3WVNZRFNpekVLUVgzbm5fd1VBRnc0bVVkMXJpVC1VR3g4OG84dUVJTktUcWRXVjQ1b0hjTURwbWRFYg",
+          "publisherUrl": "https://www.reuters.com/world/middle-east/top-ally-distances-himself-lebanons-hezbollah-us-saudi-up-pressure-2026-12-04/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:39.915Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "Hezbollah’s Position is Eroding - Carnegie Endowment for International Peace",
+          "publisher": "Carnegie Endowment for International Peace",
+          "publishedAt": "2026-12-03T22:26:28.000Z",
+          "rssDescription": "Hezbollah’s Position is Eroding Carnegie Endowment for International Peace",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV09oVHlVWU9ELVlrX2p2a2NZX3hpTl9oM1RSVWdsUHJJNW1ldE5xLWhES2tfNDJuZnFXdS10QU5EMWpSUGh0dG1la1Z6ZzVzZ2lNdFdDTzBuUGxyOW51UDRQMkRveHBvczM0bkN2QXBadWxySDNKZ3FMRnZKenJRMlZTNHYyaVJTZWJuRFVEeDlycnJVaVhiVmpKNUljMTVBYUZJ?oc=5",
+          "googleArticleId": "CBMiowFBVV95cUxQV09oVHlVWU9ELVlrX2p2a2NZX3hpTl9oM1RSVWdsUHJJNW1ldE5xLWhES2tfNDJuZnFXdS10QU5EMWpSUGh0dG1la1Z6ZzVzZ2lNdFdDTzBuUGxyOW51UDRQMkRveHBvczM0bkN2QXBadWxySDNKZ3FMRnZKenJRMlZTNHYyaVJTZWJuRFVEeDlycnJVaVhiVmpKNUljMTVBYUZJ",
+          "publisherUrl": "https://carnegieendowment.org/middle-east/diwan/2026/12/hezbollahs-position-is-increasingly-untenable",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:09.551Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment - The Guardian",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-03T21:11:00.000Z",
+          "rssDescription": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment The Guardian",
+          "rssUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXQzcjdUR2I1dE9NQlROYkNESkdVSWN5RTBGZzg1dUR1VTNaVUN6eXU1Z19qSEFFUXR5WWxxZVFIWmZwTEJHckdCVFdsNUFpa2I4UlEwTnlPVnZ1bkwxc2t1V1BUT1BZT29pNzlLRmZSUlQ0RkIzdkwwT0NxTE8xMkY4a1B6T2xCaFNsamxhb3gzYTZTOUxiXzI0R2dPTF83aUx4cjFn?oc=5",
+          "googleArticleId": "CBMipgFBVV95cUxQcXQzcjdUR2I1dE9NQlROYkNESkdVSWN5RTBGZzg1dUR1VTNaVUN6eXU1Z19qSEFFUXR5WWxxZVFIWmZwTEJHckdCVFdsNUFpa2I4UlEwTnlPVnZ1bkwxc2t1V1BUT1BZT29pNzlLRmZSUlQ0RkIzdkwwT0NxTE8xMkY4a1B6T2xCaFNsamxhb3gzYTZTOUxiXzI0R2dPTF83aUx4cjFn",
+          "publisherUrl": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:36.668Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government - WSJ",
+          "publisher": "WSJ",
+          "publishedAt": "2026-12-03T14:58:00.000Z",
+          "rssDescription": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government WSJ",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVBDSUYwZ0Joci1vdC04Z2VST3dDMUNWTDh3SDVVdTBoZGxoZGZ4OFFiVHh2cVVaa19jSGF0Ym5DZkg3cEJ6cUtnUUtHNjNxbFktbEd0YXRocnNyNWktSkZ6eExLMUZyM2lEUkFqdVV5cjhiSDhyQy1MZThvQnlJN0Q1cUVmOUpQVEJ4Mmx5WGNUU3RIZEtTOF9lUG9xbXdOSy1PNGVsVU4?oc=5",
+          "googleArticleId": "CBMiqAFBVV95cUxPUVBDSUYwZ0Joci1vdC04Z2VST3dDMUNWTDh3SDVVdTBoZGxoZGZ4OFFiVHh2cVVaa19jSGF0Ym5DZkg3cEJ6cUtnUUtHNjNxbFktbEd0YXRocnNyNWktSkZ6eExLMUZyM2lEUkFqdVV5cjhiSDhyQy1MZThvQnlJN0Q1cUVmOUpQVEJ4Mmx5WGNUU3RIZEtTOF9lUG9xbXdOSy1PNGVsVU4",
+          "publisherUrl": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:31:01.438Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "Iran Launches 'urgent Rescue Mission' For Hezbollah Amid Lebanon Explosives Case - i24NEWS",
+          "publisher": "i24NEWS",
+          "publishedAt": "2026-12-03T23:19:36.000Z",
+          "rssDescription": "Iran Launches 'urgent Rescue Mission' For Hezbollah Amid Lebanon Explosives Case i24NEWS",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQU53YWIzZmwzaWNNLWhOX2NrU3ZKMWhWT2xLaS11emtiV3o3Z2k4SG02UEF2ZWFlV0tVSGNTYVVTX3NreFZrRE5tZmJjdGJCc0xPUXJ5SFkzRFpWR1c4UnppUG5tVGdVbDZsZmxSYjk2dEdpT09xcHNjTVB1T1NncXdLeHYzcUVxdnBOSUE2NGFXMk1EdTctOVRiWXlzTzJaTTJDd3hBX2lYT3ZLcXAxdG51bDlzQ3JOMlkyRERhclFieVQ5YUV5VVNGeTQ2TGdqYnNORWxZZw?oc=5",
+          "googleArticleId": "CBMi1wFBVV95cUxPQU53YWIzZmwzaWNNLWhOX2NrU3ZKMWhWT2xLaS11emtiV3o3Z2k4SG02UEF2ZWFlV0tVSGNTYVVTX3NreFZrRE5tZmJjdGJCc0xPUXJ5SFkzRFpWR1c4UnppUG5tVGdVbDZsZmxSYjk2dEdpT09xcHNjTVB1T1NncXdLeHYzcUVxdnBOSUE2NGFXMk1EdTctOVRiWXlzTzJaTTJDd3hBX2lYT3ZLcXAxdG51bDlzQ3JOMlkyRERhclFieVQ5YUV5VVNGeTQ2TGdqYnNORWxZZw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "3 Lebanese soldiers injured in attack near Beirut airport amid Hezbollah protests - Anadolu Ajansı",
+          "publisher": "Anadolu Ajansı",
+          "publishedAt": "2026-12-04T08:19:35.000Z",
+          "rssDescription": "3 Lebanese soldiers injured in attack near Beirut airport amid Hezbollah protests Anadolu Ajansı",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzRCd29nTHJhVjYwbGFfdldMWElvN2xYMnM0Qm9JZFFsNFloRU1qZ01BUUFDclQ1elFrWk41bXVta0JfN29GNVppQlczWk0xenphUHRHa2lMdnQ1UkRvMXhoWDdpZ1BacEExdWJtN181RlViRzFkc2xUb25oUnJvbldSUDI0elRfWTNCVW5UUUxveDd0WkdjSnh1bTEwMEJZQXFNNFZ4WjBIbXQ5Z29UR2ZOb2sxQVVSZXJTZA?oc=5",
+          "googleArticleId": "CBMivAFBVV95cUxPZzRCd29nTHJhVjYwbGFfdldMWElvN2xYMnM0Qm9JZFFsNFloRU1qZ01BUUFDclQ1elFrWk41bXVta0JfN29GNVppQlczWk0xenphUHRHa2lMdnQ1UkRvMXhoWDdpZ1BacEExdWJtN181RlViRzFkc2xUb25oUnJvbldSUDI0elRfWTNCVW5UUUxveDd0WkdjSnh1bTEwMEJZQXFNNFZ4WjBIbXQ5Z29UR2ZOb2sxQVVSZXJTZA",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        },
+        {
+          "title": "Fireworks and burning tires: Hezbollah supporters protest on streets of Beirut - CNN",
+          "publisher": "CNN",
+          "publishedAt": "2026-12-04T11:36:00.000Z",
+          "rssDescription": "Fireworks and burning tires: Hezbollah supporters protest on streets of Beirut CNN",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTERxSm5pVHhXLTFERnNGazREdDBGQWF5OFJvQW5fb3R0TEpfSnVoTFJ3NG5qSVZYTFFwbVNHN3BqaW9jN3hPRDRUa1gzRXZqbFNHb0hQUDd5SUlZN0lNRzdZekZOeVAyZjVBNjVsVUIzem8tSExvc2FQTi1QLVdLYVB2QV94TkxsX3VlYkVZOTZGQmpGTW9QS3VWdTFuWnlyVWhXYjR6MENpMENCRlE?oc=5",
+          "googleArticleId": "CBMirgFBVV95cUxNTERxSm5pVHhXLTFERnNGazREdDBGQWF5OFJvQW5fb3R0TEpfSnVoTFJ3NG5qSVZYTFFwbVNHN3BqaW9jN3hPRDRUa1gzRXZqbFNHb0hQUDd5SUlZN0lNRzdZekZOeVAyZjVBNjVsVUIzem8tSExvc2FQTi1QLVdLYVB2QV94TkxsX3VlYkVZOTZGQmpGTW9QS3VWdTFuWnlyVWhXYjR6MENpMENCRlE",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unifil"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "undof",
+      "query": "(UNDOF OR \"Golan Heights\" OR Quneitra OR \"occupied Syrian territory\") when:1d",
+      "label": "UNDOF / Syria / Golan",
+      "queryRevision": 5,
+      "configHash": "c88438ea0db8b1e7cbc863ce6549b16d241d2e3180d50e1929186153f6529085",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:08.050Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 8,
+        "resolved": 6,
+        "unresolved": 2,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "IDF scrambles attack helicopters as armed suspects approach security zone in southern Syria - Ynetnews",
+          "publisher": "Ynetnews",
+          "publishedAt": "2026-12-04T12:16:46.000Z",
+          "rssDescription": "IDF scrambles attack helicopters as armed suspects approach security zone in southern Syria Ynetnews",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sTVVkYjRfNklac24tQzBKMXp1WnBuaFYtOURfN0FlV2tOZ1U1dDdyQlZvZVVjQ1ZvVll6MFZTTnl3cnRtbksweUt1Mkw0cHROWktjZll3?oc=5",
+          "googleArticleId": "CBMiVkFVX3lxTE5sTVVkYjRfNklac24tQzBKMXp1WnBuaFYtOURfN0FlV2tOZ1U1dDdyQlZvZVVjQ1ZvVll6MFZTTnl3cnRtbksweUt1Mkw0cHROWktjZll3",
+          "publisherUrl": "https://www.ynetnews.com/article/s1x4axxxqg",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:35.854Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "Israeli forces enter village in Quneitra Countryside - ANHA",
+          "publisher": "ANHA",
+          "publishedAt": "2026-12-03T18:52:51.000Z",
+          "rssDescription": "Israeli forces enter village in Quneitra Countryside ANHA",
+          "rssUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaEs1MVU0Q1U2cW5ySGROR21JcTVwU2l2cFVzV1RnYjIwQWlrWjVaaWFVMlZlaWVhVVllZTVWcDVXVVN4RXV2WXJrTkQxZ3hPenN6SHVZVm44SVlQX2czOWpqVlF6Z1l3bXZJcnhWRUV0akNKT0I1WDBHOG1TQWZTMXJGUQ?oc=5",
+          "googleArticleId": "CBMigwFBVV95cUxQaEs1MVU0Q1U2cW5ySGROR21JcTVwU2l2cFVzV1RnYjIwQWlrWjVaaWFVMlZlaWVhVVllZTVWcDVXVVN4RXV2WXJrTkQxZ3hPenN6SHVZVm44SVlQX2czOWpqVlF6Z1l3bXZJcnhWRUV0akNKT0I1WDBHOG1TQWZTMXJGUQ",
+          "publisherUrl": "https://hawarnews.com/en/israeli-forces-enter-village-in-quneitra-countryside",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:10.344Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "Shafaq News..Israel increases military excavation activity in southern Syria - شفق نيوز",
+          "publisher": "شفق نيوز",
+          "publishedAt": "2026-12-03T17:41:05.000Z",
+          "rssDescription": "Shafaq News..Israel increases military excavation activity in southern Syria شفق نيوز",
+          "rssUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHloazhGN0h1d1FpeHRfNnFGWEFrNUNJd3pGNXpDOFVZWFp2ZWhYRVJlNnNBcU9IR054dXh2ZU00T3RuMm5KUmVOczUwbUNES0tOUWxpaW45UlMwbi1MdkpLdml2NWhjT1V1alc5RjZwcGFVUmNseWVEZHdWWUhlS0VNQ3I4R1lxU08tMjRqVENMRFJLTkE?oc=5",
+          "googleArticleId": "CBMilgFBVV95cUxQUHloazhGN0h1d1FpeHRfNnFGWEFrNUNJd3pGNXpDOFVZWFp2ZWhYRVJlNnNBcU9IR054dXh2ZU00T3RuMm5KUmVOczUwbUNES0tOUWxpaW45UlMwbi1MdkpLdml2NWhjT1V1alc5RjZwcGFVUmNseWVEZHdWWUhlS0VNQ3I4R1lxU08tMjRqVENMRFJLTkE",
+          "publisherUrl": "https://shafaq.com/en/Syria/Israel-increases-military-excavation-activity-in-southern-Syria",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:42.395Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "HRW demands justice over Israel's killing of disabled Syrian man - The New Arab",
+          "publisher": "The New Arab",
+          "publishedAt": "2026-12-03T17:52:37.000Z",
+          "rssDescription": "HRW demands justice over Israel's killing of disabled Syrian man The New Arab",
+          "rssUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWxEQUxNbHpGYTExb2FUSk5NNFF5ZlJYdk9RRnZTN3NVNF9Vemd4ZnUxTlQwb3RTZ3lDa0JIc1YwbUo2LUN5VVI4MlRzNlZJdlNkU091U0FtLXFXLVdzMld2NmI3a0JZbWpHZUlBcl91OUo2YlJ1RFk0cUExbXFETC1HR3pzQzRja2R2Ykt3cmg0eHlqSXBRONIBmAFBVV95cUxOUWxEQUxNbHpGYTExb2FUSk5NNFF5ZlJYdk9RRnZTN3NVNF9Vemd4ZnUxTlQwb3RTZ3lDa0JIc1YwbUo2LUN5VVI4MlRzNlZJdlNkU091U0FtLXFXLVdzMld2NmI3a0JZbWpHZUlBcl91OUo2YlJ1RFk0cUExbXFETC1HR3pzQzRja2R2Ykt3cmg0eHlqSXBROA?oc=5",
+          "googleArticleId": "CBMimAFBVV95cUxOUWxEQUxNbHpGYTExb2FUSk5NNFF5ZlJYdk9RRnZTN3NVNF9Vemd4ZnUxTlQwb3RTZ3lDa0JIc1YwbUo2LUN5VVI4MlRzNlZJdlNkU091U0FtLXFXLVdzMld2NmI3a0JZbWpHZUlBcl91OUo2YlJ1RFk0cUExbXFETC1HR3pzQzRja2R2Ykt3cmg0eHlqSXBRONIBmAFBVV95cUxOUWxEQUxNbHpGYTExb2FUSk5NNFF5ZlJYdk9RRnZTN3NVNF9Vemd4ZnUxTlQwb3RTZ3lDa0JIc1YwbUo2LUN5VVI4MlRzNlZJdlNkU091U0FtLXFXLVdzMld2NmI3a0JZbWpHZUlBcl91OUo2YlJ1RFk0cUExbXFETC1HR3pzQzRja2R2Ykt3cmg0eHlqSXBROA",
+          "publisherUrl": "https://www.newarab.com/news/hrw-demands-justice-over-israels-killing-disabled-syrian-man?amp",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:12.026Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "Rujm el-Hiri: Ministry of Tourism - gov.il",
+          "publisher": "gov.il",
+          "publishedAt": "2026-12-04T00:16:50.000Z",
+          "rssDescription": "Rujm el-Hiri: Ministry of Tourism gov.il",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhbFBjSE5Xa0t2dy1FaHl3Z3I3VE1zUE1fRXZwTEExSlI0UnBRdWREVGhWb3dHUEZfV2FnS0ZrS0VndzJ3TUd6MV9BeE4zanRaWUE?oc=5",
+          "googleArticleId": "CBMiUkFVX3lxTFBhbFBjSE5Xa0t2dy1FaHl3Z3I3VE1zUE1fRXZwTEExSlI0UnBRdWREVGhWb3dHUEZfV2FnS0ZrS0VndzJ3TUd6MV9BeE4zanRaWUE",
+          "publisherUrl": "https://www.gov.il/en/pages/rujm-el-hiri",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:39.130Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "From Al-Mantara to Yarmouk: Why’s Israel Seizing Syria Water Resources? - اسلام تايمز",
+          "publisher": "اسلام تايمز",
+          "publishedAt": "2026-12-04T00:00:03.000Z",
+          "rssDescription": "From Al-Mantara to Yarmouk: Why’s Israel Seizing Syria Water Resources? اسلام تايمز",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmZaZjFmV3dnNkJmd09fOVYzenF3UVEyV2EtQWttUkxINmpRWXEyT1BnMTJPWkthWnpoMGxMb05kVjhZQjFQSW9rX3pQRDFibUFqOE9sYVJWNmM5eHB2cVlzb3VJQ0VKTW1XNVZ2WEdZWjdfUzNFaUlCOXJlUk82QTBNYWhxVEhFZHVRNVdRY1hBOXcyU0ZrdGFkWnNrZWdWSVZMSkQ1OXJfY0t4RE5qZ3hGN2hkUQ?oc=5",
+          "googleArticleId": "CBMitgFBVV95cUxQNmZaZjFmV3dnNkJmd09fOVYzenF3UVEyV2EtQWttUkxINmpRWXEyT1BnMTJPWkthWnpoMGxMb05kVjhZQjFQSW9rX3pQRDFibUFqOE9sYVJWNmM5eHB2cVlzb3VJQ0VKTW1XNVZ2WEdZWjdfUzNFaUlCOXJlUk82QTBNYWhxVEhFZHVRNVdRY1hBOXcyU0ZrdGFkWnNrZWdWSVZMSkQ1OXJfY0t4RE5qZ3hGN2hkUQ",
+          "publisherUrl": "https://www.islamtimes.com/en/article/1315552/from-al-mantara-to-yarmouk-why-s-israel-seizing-syria-water-resources",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:31:03.902Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "Israel’s bulldozers in Syria raze olive groves and protected forests - The News Line",
+          "publisher": "The News Line",
+          "publishedAt": "2026-12-04T00:00:00.000Z",
+          "rssDescription": "Israel’s bulldozers in Syria raze olive groves and protected forests The News Line",
+          "rssUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjdyeWE3dHJTal9nM3BoX185ci1LVy13b3UzVXJjNkRUYWFrNzc4bk1ZM2NfeTNJaVk1YkpBTXlySUF3M0pqRC03bzFVYXdZQ1hoUXFUaEY3VVFUVjZEQ0lsWkFGMzlsbFd1NE9BSUtQYTEtb09oV2x4M1NHeTVBN1d6TVAtcjMtNGV6QUI2enBJZ0FfMzdsd0J0bHXSAaIBQVVfeXFMTWN1MFhmblk4MHZxSjhyLTNMS3JGRC1rUVRGSXROa0hxblUzMGN1a2Q1YUVuMzE3Wk1xS1BpZjlRZ0FJU3BsckMxZTBKd0ZXZExYaE9GTHI4bGEwMFRDSjNtcUhOODlYc05kT0NobDlxUWc1d0JUWWExcGpORXZ6ZjV3aks5eUlrRHNEekoxODRGRGk1anRHOC1hbUpaUXNfblN3?oc=5",
+          "googleArticleId": "CBMinAFBVV95cUxNQjdyeWE3dHJTal9nM3BoX185ci1LVy13b3UzVXJjNkRUYWFrNzc4bk1ZM2NfeTNJaVk1YkpBTXlySUF3M0pqRC03bzFVYXdZQ1hoUXFUaEY3VVFUVjZEQ0lsWkFGMzlsbFd1NE9BSUtQYTEtb09oV2x4M1NHeTVBN1d6TVAtcjMtNGV6QUI2enBJZ0FfMzdsd0J0bHXSAaIBQVVfeXFMTWN1MFhmblk4MHZxSjhyLTNMS3JGRC1rUVRGSXROa0hxblUzMGN1a2Q1YUVuMzE3Wk1xS1BpZjlRZ0FJU3BsckMxZTBKd0ZXZExYaE9GTHI4bGEwMFRDSjNtcUhOODlYc05kT0NobDlxUWc1d0JUWWExcGpORXZ6ZjV3aks5eUlrRHNEekoxODRGRGk1anRHOC1hbUpaUXNfblN3",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        },
+        {
+          "title": "Quds News Network - Man With Down Syndrome Shot Dead by Israeli Soldiers in Syria - Howl.Link",
+          "publisher": "Howl.Link",
+          "publishedAt": "2026-12-04T08:24:17.000Z",
+          "rssDescription": "Quds News Network - Man With Down Syndrome Shot Dead by Israeli Soldiers in Syria Howl.Link",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WcExmLXpSQnRfUmwxbDRCa2xkMTNGOVhFaW9FRXQzQlNSNVJ4ZkdWVzdFQTlFNGN3Yi1r?oc=5",
+          "googleArticleId": "CBMiO0FVX3lxTE1WcExmLXpSQnRfUmwxbDRCa2xkMTNGOVhFaW9FRXQzQlNSNVJ4ZkdWVzdFQTlFNGN3Yi1r",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "undof"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "untso",
+      "query": "(UNTSO OR \"UN Truce Supervision\" OR \"UN military observers\") when:1d",
+      "label": "UNTSO / Middle East",
+      "queryRevision": 5,
+      "configHash": "26d22c3339dcbde0e1fa919bb9c129d78c0fad35a664ec380b0806f7509782f3",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:09.400Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "empty",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "monusco",
+      "query": "(MONUSCO OR \"DR Congo\" OR \"eastern Congo\" OR \"M23 rebels\" OR \"North Kivu\" OR \"South Kivu\" OR RDC OR \"Nord-Kivu\" OR \"Sud-Kivu\" OR Goma) when:1d",
+      "label": "MONUSCO / DRC",
+      "queryRevision": 6,
+      "configHash": "70365f5ca320c071958eb85b162f9ee958073e638f17a37ca1d6a123405f0cf8",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:10.932Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 9,
+        "resolved": 5,
+        "unresolved": 4,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Exclusive / US-backed DR Congo refinery project seeks state fund guarantee - Semafor",
+          "publisher": "Semafor",
+          "publishedAt": "2026-12-04T12:13:00.000Z",
+          "rssDescription": "Exclusive / US-backed DR Congo refinery project seeks state fund guarantee Semafor",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDN1WGFrekZLc3dHeS1kb2xfeWVVV2k3aTFoMEhmUDlfOTNydFEwMzJVRFhfY0dWNWZrYUp6dllHVlppZC1xM3lIQko4MC1US1oyU3V6QmVyMW5DNEtDbVNUSGtuQW11azBHeVV3TWJIc1U1OEV3TDctRzVxSWg0dkM0VldYVndaS1Itcldzb3NoZXhEbDZpdE9pRW1xLVByRkF0RDlaRU0?oc=5",
+          "googleArticleId": "CBMiqAFBVV95cUxOeDN1WGFrekZLc3dHeS1kb2xfeWVVV2k3aTFoMEhmUDlfOTNydFEwMzJVRFhfY0dWNWZrYUp6dllHVlppZC1xM3lIQko4MC1US1oyU3V6QmVyMW5DNEtDbVNUSGtuQW11azBHeVV3TWJIc1U1OEV3TDctRzVxSWg0dkM0VldYVndaS1Itcldzb3NoZXhEbDZpdE9pRW1xLVByRkF0RDlaRU0",
+          "publisherUrl": "https://www.semafor.com/article/12/03/2026/us-backed-dr-congo-refinery-project-seeks-state-fund-guarantee",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:38.310Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "DR Congo: Will things ever get better? - DW.com",
+          "publisher": "DW.com",
+          "publishedAt": "2026-12-03T20:37:30.000Z",
+          "rssDescription": "DR Congo: Will things ever get better? DW.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12cjYxNllBWl85X1dNdVJhazIteEd5VW8xa0hfLUNLaHNmYzB0dzZJR2szellYVWhaa19pVEZqYWIxMV9lcmUwdmlJV3ZVZ0VFdS1SVmlrWWcxdEFYQURQSG9YWVpJSEJjdG9fU1pLVmwxT2hEYkdvTjF1ZWJzZw?oc=5",
+          "googleArticleId": "CBMifkFVX3lxTE12cjYxNllBWl85X1dNdVJhazIteEd5VW8xa0hfLUNLaHNmYzB0dzZJR2szellYVWhaa19pVEZqYWIxMV9lcmUwdmlJV3ZVZ0VFdS1SVmlrWWcxdEFYQURQSG9YWVpJSEJjdG9fU1pLVmwxT2hEYkdvTjF1ZWJzZw",
+          "publisherUrl": "https://www.dw.com/en/dr-congo-will-things-ever-get-better/video-80135970",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:12.835Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "République démocratique du Congo - Nord-Kivu: calendrier des réunions Goma(décembre 2026) - ReliefWeb",
+          "publisher": "ReliefWeb",
+          "publishedAt": "2026-12-03T18:53:43.000Z",
+          "rssDescription": "République démocratique du Congo - Nord-Kivu: calendrier des réunions Goma(décembre 2026) ReliefWeb",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT0U5Zm5kcTBWZUhPampKM0RQemlsTzkwMWVMUlNHbVNTWUxUUXd6ZnZKVU5qbm5MdHh1Zmd1Vlp5OWJad0NfWWd1dXpuLXk1QWNLM0pJRVpzWTVMa2ZmYk9YT0JpRnVMd3JNWkpUMV9tbUVVMG9yRlVrNW51bUFOVFJKZFZOZnZlOEZfeTN3OTBlakhrUV8tT1VYeEgzcDZWTGxST1d6QjZRcGY0SXBES0dXQnZOeExwWUZJSmIybXFpR0Rid3dTa2owT1IwVk5lNkhHQVlR?oc=5",
+          "googleArticleId": "CBMi1gFBVV95cUxQT0U5Zm5kcTBWZUhPampKM0RQemlsTzkwMWVMUlNHbVNTWUxUUXd6ZnZKVU5qbm5MdHh1Zmd1Vlp5OWJad0NfWWd1dXpuLXk1QWNLM0pJRVpzWTVMa2ZmYk9YT0JpRnVMd3JNWkpUMV9tbUVVMG9yRlVrNW51bUFOVFJKZFZOZnZlOEZfeTN3OTBlakhrUV8tT1VYeEgzcDZWTGxST1d6QjZRcGY0SXBES0dXQnZOeExwWUZJSmIybXFpR0Rid3dTa2owT1IwVk5lNkhHQVlR",
+          "publisherUrl": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-calendrier-des-reunions-gomadecembre-2026",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:44.863Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "Geography, violence, distrust hitting DR Congo Ebola fight: Handicap International - AFP.com",
+          "publisher": "AFP.com",
+          "publishedAt": "2026-12-04T08:22:37.000Z",
+          "rssDescription": "Geography, violence, distrust hitting DR Congo Ebola fight: Handicap International AFP.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5abXFaNmdLMzB6UU51VmhBZ3h5aE9pWE9GREpwNGxWNDF2bGIzNTVfOHdfME1QZm4taUdJREM0LUpMYW1Cb1B2UERDNDVtRmRrdDI0cVI0bmJnWlFLTjdjcg?oc=5",
+          "googleArticleId": "CBMiYEFVX3lxTE5abXFaNmdLMzB6UU51VmhBZ3h5aE9pWE9GREpwNGxWNDF2bGIzNTVfOHdfME1QZm4taUdJREM0LUpMYW1Cb1B2UERDNDVtRmRrdDI0cVI0bmJnWlFLTjdjcg",
+          "publisherUrl": "https://www.afp.com/fr/node/3854204?ref=fomoera.com",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:14.483Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "Washington accords: DR Congo says Rwanda broke 2025 deal - DNE Africa",
+          "publisher": "DNE Africa",
+          "publishedAt": "2026-12-04T10:22:30.000Z",
+          "rssDescription": "Washington accords: DR Congo says Rwanda broke 2025 deal DNE Africa",
+          "rssUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1MXZkSWpodThxVDR4OUtCY0s5UHBublM0WWxWSDZKeXVhWGpwTzc1RTluak1sTUxTR3FvOFdXd2ZGWkRaMV92b25wV3hvb3lSaEszaHZJeUF1NDI1UWNlX3JnbW9PRzAxVnJMUTBxX0hIQQ?oc=5",
+          "googleArticleId": "CBMickFVX3lxTFA1MXZkSWpodThxVDR4OUtCY0s5UHBublM0WWxWSDZKeXVhWGpwTzc1RTluak1sTUxTR3FvOFdXd2ZGWkRaMV92b25wV3hvb3lSaEszaHZJeUF1NDI1UWNlX3JnbW9PRzAxVnJMUTBxX0hIQQ",
+          "publisherUrl": "https://africa.dailynewsegypt.com/drc-rwanda-washington-accords/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:41.588Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "Ebola outbreak update as of December 1 - Outbreak News Today",
+          "publisher": "Outbreak News Today",
+          "publishedAt": "2026-12-03T23:33:39.000Z",
+          "rssDescription": "Ebola outbreak update as of December 1 Outbreak News Today",
+          "rssUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
+          "googleArticleId": "CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA",
+          "publisherUrl": null,
+          "resolvedAt": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "RateLimited",
+          "resolutionHttpStatus": 429,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "U.S. and DR Congo Commemorate One Year of Washington Accords With Commitments Met and Investment Rising | Corporate - EQS News",
+          "publisher": "EQS News",
+          "publishedAt": "2026-12-04T11:06:52.000Z",
+          "rssDescription": "U.S. and DR Congo Commemorate One Year of Washington Accords With Commitments Met and Investment Rising | Corporate EQS News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTkNXbURNazFEQTVtTkNhRXVSZDM4QjVNdjdMMTEzcDg3SXNzeTZVTWs5dWpzbFdoUll5ZHJidmJyanBpYU9JNHlrS0xMTmN6RHZrN3VKa2NzcEQ0NW1uZUlsUkRMQk5lT3JzRW5DdDlzM0x5eTd4NXBPN3FvUmdBcUVHaFBGaUNSSzVmNGU5cWhiUVlMcU51a3ZkZzgyNHQyOXY0dE1LVXdkcU8wakE0SUItQk9EYWJoLUhLRFB2Vl9lZWFPckZ3SGNPNmtHWE01VXViWnFIbTFIazk2TzdqUnl3YkhUOHFtUjBERF9LaUtqQUtjc08xeE5OMElIMXpST0RwQ2tva3N5cERaNVNJ?oc=5",
+          "googleArticleId": "CBMijwJBVV95cUxPTkNXbURNazFEQTVtTkNhRXVSZDM4QjVNdjdMMTEzcDg3SXNzeTZVTWs5dWpzbFdoUll5ZHJidmJyanBpYU9JNHlrS0xMTmN6RHZrN3VKa2NzcEQ0NW1uZUlsUkRMQk5lT3JzRW5DdDlzM0x5eTd4NXBPN3FvUmdBcUVHaFBGaUNSSzVmNGU5cWhiUVlMcU51a3ZkZzgyNHQyOXY0dE1LVXdkcU8wakE0SUItQk9EYWJoLUhLRFB2Vl9lZWFPckZ3SGNPNmtHWE01VXViWnFIbTFIazk2TzdqUnl3YkhUOHFtUjBERF9LaUtqQUtjc08xeE5OMElIMXpST0RwQ2tva3N5cERaNVNJ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "Drone attacks overwhelm hospital as fighting intensifies in eastern DR Congo - Africanews",
+          "publisher": "Africanews",
+          "publishedAt": "2026-12-03T18:52:12.000Z",
+          "rssDescription": "Drone attacks overwhelm hospital as fighting intensifies in eastern DR Congo Africanews",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmR1NUgtcFptQThzbVpfOThtM3RJMUNsMXdNeVhUSEhWU2JfemlXeUlfWG1VR3B6QXRocGdGZzIweFNqbDNKdUpMbXdnSnA2REV1M0NmMFcxMjFvY1lwSFJ4b2wxWmdsMklBLUxETl82clpNZHAzX0t0TjZqem10TllzeTBmV2hUcjJpVFRFeGhqcDFmcGZrWVV6TDZrOUptVW45TmM0MDFHOVNCR1l3RmdCX2RDeHBuLXZN0gG7AUFVX3lxTE1SZHU1SC1wWm1BOHNtWl85OG0zdEkxQ2wxd015WFRISFZTYl96aVd5SV9YbVVHcHpBdGhwZ0ZnMjB4U2psM0p1Skxtd2dKcDZERXUzQ2YwVzEyMW9jWXBIUnhvbDFaZ2wySUEtTEROXzZyWk1kcDNfS3RONmp6bXROWXN5MGZXaFRyMmlUVEV4aGpwMWZwZmtZVXpMNms5Sm1VbjlOYzQwMUc5U0JHWXdGZ0JfZEN4cG4tdk0?oc=5",
+          "googleArticleId": "CBMiuwFBVV95cUxNUmR1NUgtcFptQThzbVpfOThtM3RJMUNsMXdNeVhUSEhWU2JfemlXeUlfWG1VR3B6QXRocGdGZzIweFNqbDNKdUpMbXdnSnA2REV1M0NmMFcxMjFvY1lwSFJ4b2wxWmdsMklBLUxETl82clpNZHAzX0t0TjZqem10TllzeTBmV2hUcjJpVFRFeGhqcDFmcGZrWVV6TDZrOUptVW45TmM0MDFHOVNCR1l3RmdCX2RDeHBuLXZN0gG7AUFVX3lxTE1SZHU1SC1wWm1BOHNtWl85OG0zdEkxQ2wxd015WFRISFZTYl96aVd5SV9YbVVHcHpBdGhwZ0ZnMjB4U2psM0p1Skxtd2dKcDZERXUzQ2YwVzEyMW9jWXBIUnhvbDFaZ2wySUEtTEROXzZyWk1kcDNfS3RONmp6bXROWXN5MGZXaFRyMmlUVEV4aGpwMWZwZmtZVXpMNms5Sm1VbjlOYzQwMUc5U0JHWXdGZ0JfZEN4cG4tdk0",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        },
+        {
+          "title": "Thousands Flee as Ex-President Kabila’s Rebels Advance in Eastern DR Congo - https://globalpost.com/",
+          "publisher": "https://globalpost.com/",
+          "publishedAt": "2026-12-03T15:39:21.000Z",
+          "rssDescription": "Thousands Flee as Ex-President Kabila’s Rebels Advance in Eastern DR Congo https://globalpost.com/",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRml5Yzh6Q2I0czRVakE5a2NCTkx1dlc2MkFVOFhjVXozb0dCX09QajdpcE0wUXg4MkVnSEpvMGpvSW9YcHU1V1NadVR5RjNXUkRpQXdGNlBHX2NHVkYwclBMaUpqeTdvdERraDFiVTlUY3dNRUJibW8ybnJyMkhHa1lvRTdjM3NxODdxNmdXMnRkLXJHc2dQTU5lMXVtVW50X3hyYkZ5X1c?oc=5",
+          "googleArticleId": "CBMiqAFBVV95cUxQRml5Yzh6Q2I0czRVakE5a2NCTkx1dlc2MkFVOFhjVXozb0dCX09QajdpcE0wUXg4MkVnSEpvMGpvSW9YcHU1V1NadVR5RjNXUkRpQXdGNlBHX2NHVkYwclBMaUpqeTdvdERraDFiVTlUY3dNRUJibW8ybnJyMkhHa1lvRTdjM3NxODdxNmdXMnRkLXJHc2dQTU5lMXVtVW50X3hyYkZ5X1c",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "monusco"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "minusca",
+      "query": "(MINUSCA OR \"Central African Republic\" OR Bangui OR Centrafrique OR \"République centrafricaine\") when:1d",
+      "label": "MINUSCA / CAR",
+      "queryRevision": 6,
+      "configHash": "70fc35081a3f31254e972854017c64471e9dc11bb34315c54a39adab70da6b8f",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:12.461Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 9,
+        "resolved": 6,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Central African Republic: Situation Report No. 96, as of 1 December 2026 - ReliefWeb",
+          "publisher": "ReliefWeb",
+          "publishedAt": "2026-12-04T09:49:37.000Z",
+          "rssDescription": "Central African Republic: Situation Report No. 96, as of 1 December 2026 ReliefWeb",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXlkdFhITUJMa09lYnROZTdGbjRGSUpRYjNfN3JneGpjOURfSmNZSUJtVEFNaE9DbkFSXzU4OGFKRnBYTF9IbkxkT3M3QnRxdm5sNkxTdm5qYVluYkZDbWMzeGR3TktBdHNhSjFlWlVaUHUzbzMydUxoSE9NZ3RldlZrQ1Y0bmgwZVdzb0tVQnlkTWJ4MGhyNEhYQk1nT1gxSF9nTndTVE1qQzgtWjNtU01jcFRVYm5J?oc=5",
+          "googleArticleId": "CBMiuAFBVV95cUxQOXlkdFhITUJMa09lYnROZTdGbjRGSUpRYjNfN3JneGpjOURfSmNZSUJtVEFNaE9DbkFSXzU4OGFKRnBYTF9IbkxkT3M3QnRxdm5sNkxTdm5qYVluYkZDbWMzeGR3TktBdHNhSjFlWlVaUHUzbzMydUxoSE9NZ3RldlZrQ1Y0bmgwZVdzb0tVQnlkTWJ4MGhyNEhYQk1nT1gxSF9nTndTVE1qQzgtWjNtU01jcFRVYm5J",
+          "publisherUrl": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-96-1-december-2026",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:40.779Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "New Head of MINUSCA: “I am fully aware of the responsibility entrusted to me” - MINUSCA",
+          "publisher": "MINUSCA",
+          "publishedAt": "2026-12-03T19:24:40.000Z",
+          "rssDescription": "New Head of MINUSCA: “I am fully aware of the responsibility entrusted to me” MINUSCA",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUVsRjltVUNyZHFPODlWZ2pfTGVwUXlkT2FNdVJIQnNxdkFtb29RSjM2ZkUxek03V3dZVEVTSEFjc0oxUGtwZmwyY0RpQ2dkU3UtTHI5bjNPSlIzQU1EODAwdGVVWXpFQ0tFeTdCUVc2aXUySXdONUJibVhzT0gtTjZFSllveHRyMWdZd2NKS281V0lvUmItUWFzako5LWl3Q1FiM0J4aWJjUW5CMUNDS3NGQQ?oc=5",
+          "googleArticleId": "CBMiswFBVV95cUxQWUVsRjltVUNyZHFPODlWZ2pfTGVwUXlkT2FNdVJIQnNxdkFtb29RSjM2ZkUxek03V3dZVEVTSEFjc0oxUGtwZmwyY0RpQ2dkU3UtTHI5bjNPSlIzQU1EODAwdGVVWXpFQ0tFeTdCUVc2aXUySXdONUJibVhzT0gtTjZFSllveHRyMWdZd2NKS281V0lvUmItUWFzako5LWl3Q1FiM0J4aWJjUW5CMUNDS3NGQQ",
+          "publisherUrl": "https://minusca.unmissions.org/en/news/new-head-of-minusca-i-am-fully-aware-of-the-responsibility-entrusted-to-me",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:15.293Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "A fire injures at least 7 migrants deported from the US to the Central African Republic - NewsNation",
+          "publisher": "NewsNation",
+          "publishedAt": "2026-12-04T06:41:33.000Z",
+          "rssDescription": "A fire injures at least 7 migrants deported from the US to the Central African Republic NewsNation",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNDlvSUYyUFJib2I3aExBbC1jS21jTnlnNWVjOGRHd1ZEWTdLdHlCdHlOZFBWNE5LNWtOcDJZUHRNOEpldFpfV0lMOG1Bend3TkFVVmlVdjdzRFVOVUdKTW5JLVZpcnpPVm80bEdra0FHU1R3ZTRMRGswcUVrWFdUcVhJOC1mcHN1b3pGNFF3NDM5blVCbWdYcWFYem9JZFVvT29oWmZTOGItRFhSdG9ReUNhN01FWHJNWW1sSFhsc3U0TnFJV1Vua0lhbFE2N3hRMmFROTFVR09JSlVBMkl4YdIB5gFBVV95cUxNaTV5T3htYTZHajJvSzlWblI2S29GV01QNTh1SUZiWHdSZURNa0xTVmpCTTAzWXp4amdmWVh2c3R4WklEYTJOYlZGRE52dWdLLU1vR051cURMMXR5bXFKMEdlYk85a2hndVdIZXNPV2VKVnNuV19nbmZNc3RTT2FtMTVsRENHR24zNUdwZmx6RloySm0yNWstaFI0ZjE4U2N2SzU3YzMxMkV5ZC1uSkt0XzZoZFhZWHhoVWJpMU1xcmdXR2lXNGJCZEE0b1NUWmFXTGc2dWdTXzNXTEtrTmVZc0tnSXpRdw?oc=5",
+          "googleArticleId": "CBMi4AFBVV95cUxNNDlvSUYyUFJib2I3aExBbC1jS21jTnlnNWVjOGRHd1ZEWTdLdHlCdHlOZFBWNE5LNWtOcDJZUHRNOEpldFpfV0lMOG1Bend3TkFVVmlVdjdzRFVOVUdKTW5JLVZpcnpPVm80bEdra0FHU1R3ZTRMRGswcUVrWFdUcVhJOC1mcHN1b3pGNFF3NDM5blVCbWdYcWFYem9JZFVvT29oWmZTOGItRFhSdG9ReUNhN01FWHJNWW1sSFhsc3U0TnFJV1Vua0lhbFE2N3hRMmFROTFVR09JSlVBMkl4YdIB5gFBVV95cUxNaTV5T3htYTZHajJvSzlWblI2S29GV01QNTh1SUZiWHdSZURNa0xTVmpCTTAzWXp4amdmWVh2c3R4WklEYTJOYlZGRE52dWdLLU1vR051cURMMXR5bXFKMEdlYk85a2hndVdIZXNPV2VKVnNuV19nbmZNc3RTT2FtMTVsRENHR24zNUdwZmx6RloySm0yNWstaFI0ZjE4U2N2SzU3YzMxMkV5ZC1uSkt0XzZoZFhZWHhoVWJpMU1xcmdXR2lXNGJCZEE0b1NUWmFXTGc2dWdTXzNXTEtrTmVZc0tnSXpRdw",
+          "publisherUrl": "https://www.newsnationnow.com/world/international-headlines/ap-a-fire-injures-at-least-7-migrants-deported-from-the-us-to-central-african-republic/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:47.340Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "Central African Republic: Seven migrants expelled from the US injured in a fire in Bangui - Agenzia Nova",
+          "publisher": "Agenzia Nova",
+          "publishedAt": "2026-12-04T08:55:28.000Z",
+          "rssDescription": "Central African Republic: Seven migrants expelled from the US injured in a fire in Bangui Agenzia Nova",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQlRvbkNYOC1CQ01CdXFFWjVHQjRueGk2c29YTmRPNmNKcm5mY2VIQWFFM1VrZnpibWwtTnFRQU90RENwaW12aHNwT1ZWMHg2MVJQSHk2MUE3cXcyc3NzLTRaUE8yOHlNbXVwVTJjdUdtV09jeklXS1VTV0hWYkdQTHJBQlVVY1Q1Yk51eXpuUXlmbnUzRlNnQndFSm9iUkYxaTZlQVlYWWc2TW5GY2pjN25Lc2ZtalJhbEJoR0VvcnIyQ2Nrc0txSTB2S3NKdWo5RlVCYjNR?oc=5",
+          "googleArticleId": "CBMi1gFBVV95cUxQQlRvbkNYOC1CQ01CdXFFWjVHQjRueGk2c29YTmRPNmNKcm5mY2VIQWFFM1VrZnpibWwtTnFRQU90RENwaW12aHNwT1ZWMHg2MVJQSHk2MUE3cXcyc3NzLTRaUE8yOHlNbXVwVTJjdUdtV09jeklXS1VTV0hWYkdQTHJBQlVVY1Q1Yk51eXpuUXlmbnUzRlNnQndFSm9iUkYxaTZlQVlYWWc2TW5GY2pjN25Lc2ZtalJhbEJoR0VvcnIyQ2Nrc0txSTB2S3NKdWo5RlVCYjNR",
+          "publisherUrl": "https://www.agenzianova.com/en/news/Central-African-Republic%3A-Seven-migrants-expelled-from-the-United-States-injured-in-a-fire-in-Bangui/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:16.958Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "Rwandan peacekeepers provide free medical care to 450 people in Central African Republic - Umunota.com",
+          "publisher": "Umunota.com",
+          "publishedAt": "2026-12-04T07:15:51.000Z",
+          "rssDescription": "Rwandan peacekeepers provide free medical care to 450 people in Central African Republic Umunota.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUp2TlNGeDNIUVlXejZoVGR0bDFqVTByYXpCd01rTjJWM0ZvNUJVazB6Um91YWhKWHdLX0hrU1IwVEpfc2ZjV1N1UURKWnNMNnR5dG5za3BIdlhaQS1lV2JoMlRFVUpfVEdUSm1wVnFVZEQwSmdQTzM0UHNJSEc4WlduWDZhSGc0cnpLV0h1dnNFOXVJS2owMFNKaWJoQ2hRUXdNUmJGZzVKTFBQUzVWNXhB?oc=5",
+          "googleArticleId": "CBMisgFBVV95cUxPTUp2TlNGeDNIUVlXejZoVGR0bDFqVTByYXpCd01rTjJWM0ZvNUJVazB6Um91YWhKWHdLX0hrU1IwVEpfc2ZjV1N1UURKWnNMNnR5dG5za3BIdlhaQS1lV2JoMlRFVUpfVEdUSm1wVnFVZEQwSmdQTzM0UHNJSEc4WlduWDZhSGc0cnpLV0h1dnNFOXVJS2owMFNKaWJoQ2hRUXdNUmJGZzVKTFBQUzVWNXhB",
+          "publisherUrl": "https://umunota.com/en/rwandan-peacekeepers-provide-free-medical-care-to-450-people-in-central-african-republic/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:44.048Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping",
+            "minusca"
+          ]
+        },
+        {
+          "title": "Fire hurts seven US deportees at Central African Republic building - DNE Africa",
+          "publisher": "DNE Africa",
+          "publishedAt": "2026-12-03T17:02:00.000Z",
+          "rssDescription": "Fire hurts seven US deportees at Central African Republic building DNE Africa",
+          "rssUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04a2lMQU9PREtQN3dCUXRuODI0OWVhN1daYVpaeThwanJlcEx5XzNFMFpJczhvR21Uc1hiT1VaUy1Pd0xfRkFBQVJ4YjBEeFBlN1NKeVNWUjdRR0RFTXN4eGhuS1ZJbk40VTF3?oc=5",
+          "googleArticleId": "CBMia0FVX3lxTE04a2lMQU9PREtQN3dCUXRuODI0OWVhN1daYVpaeThwanJlcEx5XzNFMFpJczhvR21Uc1hiT1VaUy1Pd0xfRkFBQVJ4YjBEeFBlN1NKeVNWUjdRR0RFTXN4eGhuS1ZJbk40VTF3",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "EU extends dual missions in Central African Republic amid security reform push - The Brussels Times",
+          "publisher": "The Brussels Times",
+          "publishedAt": "2026-12-03T20:01:54.000Z",
+          "rssDescription": "EU extends dual missions in Central African Republic amid security reform push The Brussels Times",
+          "rssUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUkFhRDFXbjc4Wjk5dFFZeXhUWGI3Q2sxdXlFWTh0cThMWmpISHdlUTlpTjYycDJYQTlpcmY5SjBDcXNxcmVwUkwyb2plQjdnOXFtRlB5cDBELW9uVkRaNnJZbUdCRm41Q1pwN1dfdnJyd05US3Y5a1RTeWpxbHprdHowZ1VWbkJMSzJlTmVJRlhtNWU0VDFJbFRFNkROSmQ5aEktRU83dWpZVElSVGs1eGpranUtcFBmYzg0TFBkRFdTQW1JSkE?oc=5",
+          "googleArticleId": "CBMixgFBVV95cUxPUkFhRDFXbjc4Wjk5dFFZeXhUWGI3Q2sxdXlFWTh0cThMWmpISHdlUTlpTjYycDJYQTlpcmY5SjBDcXNxcmVwUkwyb2plQjdnOXFtRlB5cDBELW9uVkRaNnJZbUdCRm41Q1pwN1dfdnJyd05US3Y5a1RTeWpxbHprdHowZ1VWbkJMSzJlTmVJRlhtNWU0VDFJbFRFNkROSmQ5aEktRU83dWpZVElSVGs1eGpranUtcFBmYzg0TFBkRFdTQW1JSkE",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "Fire traps U.S.-deported migrants in Central African Republic - Peoples Gazette Nigeria",
+          "publisher": "Peoples Gazette Nigeria",
+          "publishedAt": "2026-12-03T17:38:23.000Z",
+          "rssDescription": "Fire traps U.S.-deported migrants in Central African Republic Peoples Gazette Nigeria",
+          "rssUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm1jSGNveW5yelFNcW1ReTRsNk9MWkRsNVl3MWtYeW0zOXdra3dfTkgtd3NXY045U2t1TDk1bEZGLWZXWEhUd0g4UDR2a1pKSlU0RzFDT05GQjZlZWZvUHA2SEZhalNmd1pqM2pjc1RpaTI0bkM0RV9EVS01dm1paW1UMEZ5cHRtU3VTSw?oc=5",
+          "googleArticleId": "CBMijAFBVV95cUxOSm1jSGNveW5yelFNcW1ReTRsNk9MWkRsNVl3MWtYeW0zOXdra3dfTkgtd3NXY045U2t1TDk1bEZGLWZXWEhUd0g4UDR2a1pKSlU0RzFDT05GQjZlZWZvUHA2SEZhalNmd1pqM2pjc1RpaTI0bkM0RV9EVS01dm1paW1UMEZ5cHRtU3VTSw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca"
+          ]
+        },
+        {
+          "title": "Ventures Africa: U.S. watchdog sounds alarm on mismanaged mining sector in South Sudan - https://thesentry.org/",
+          "publisher": "https://thesentry.org/",
+          "publishedAt": "2026-12-04T03:03:42.000Z",
+          "rssDescription": "Ventures Africa: U.S. watchdog sounds alarm on mismanaged mining sector in South Sudan https://thesentry.org/",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0pDcEZrX2NzLXBMdFk1UHVEX1JKcTE3cDVyMjlvTHZuVTdoVmEtaDA4MUdJbmlFT05tWURUVm8tWEF3Y2lnLUFTTlg0LWtVOHpTQU81SXNCWmVNLTktTHNtWVNTd3dUZUxpTzU5Y0JtTVY5QVVGV1ZrRUFJc1QzMFhsdm44WWNsc05fSnU5UmZEVC1FV1hneUNuSXdJME5YS3dxT3N3NDNjQQ?oc=5",
+          "googleArticleId": "CBMiqgFBVV95cUxOd0pDcEZrX2NzLXBMdFk1UHVEX1JKcTE3cDVyMjlvTHZuVTdoVmEtaDA4MUdJbmlFT05tWURUVm8tWEF3Y2lnLUFTTlg0LWtVOHpTQU81SXNCWmVNLTktTHNtWVNTd3dUZUxpTzU5Y0JtTVY5QVVGV1ZrRUFJc1QzMFhsdm44WWNsc05fSnU5UmZEVC1FV1hneUNuSXdJME5YS3dxT3N3NDNjQQ",
+          "publisherUrl": "https://thesentry.org/news/ventures-africa-u-s-watchdog-sounds-alarm-mismanaged-mining-sector-south-sudan/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:46.504Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca",
+            "unmiss"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "unmiss",
+      "query": "(UNMISS OR \"South Sudan\") when:1d",
+      "label": "UNMISS / South Sudan",
+      "queryRevision": 5,
+      "configHash": "c54d46954a9b353276e54f287e572c3ab964abe5403d89c6af801f295e477272",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:13.909Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 9,
+        "resolved": 5,
+        "unresolved": 4,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "EU provides €94 million in humanitarian aid for South Sudan in 2026 - European Civil Protection and Humanitarian Aid Operations",
+          "publisher": "European Civil Protection and Humanitarian Aid Operations",
+          "publishedAt": "2026-12-04T10:50:56.000Z",
+          "rssDescription": "EU provides €94 million in humanitarian aid for South Sudan in 2026 European Civil Protection and Humanitarian Aid Operations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSFNuZWg4Z2tiSC1SWlM4NDUyTGlKQ2dEQjhNWXNwTXFtc0JVSFpPVjV6NWxwdVlxMlRlQXozUWthQWRLd0FzUHB5OTgxVGdFMGxGUFlpcTVWWXkyYjFINVdmS2tpTlhBZVlodkZ1dTVBWDdWSXpJS01xcVZfd3cxMXlqLUhwRHNxNXZXQnVVT19saFB4azNBM3U2MF81WG9PR3NoOTVfQ1d2VUR5VkhJVklZOWR4VzlQVjZPVTRfVXZLazlwX1FtbnFxcEE4UmpWR1dkNklKOXBnMGM2Q1lB?oc=5",
+          "googleArticleId": "CBMi3wFBVV95cUxOSFNuZWg4Z2tiSC1SWlM4NDUyTGlKQ2dEQjhNWXNwTXFtc0JVSFpPVjV6NWxwdVlxMlRlQXozUWthQWRLd0FzUHB5OTgxVGdFMGxGUFlpcTVWWXkyYjFINVdmS2tpTlhBZVlodkZ1dTVBWDdWSXpJS01xcVZfd3cxMXlqLUhwRHNxNXZXQnVVT19saFB4azNBM3U2MF81WG9PR3NoOTVfQ1d2VUR5VkhJVklZOWR4VzlQVjZPVTRfVXZLazlwX1FtbnFxcEE4UmpWR1dkNklKOXBnMGM2Q1lB",
+          "publisherUrl": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:43.250Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "South Sudan: Nearly $40 million from the African Development Fund to expand electricity access - African Development Bank Group",
+          "publisher": "African Development Bank Group",
+          "publishedAt": "2026-12-04T11:39:05.000Z",
+          "rssDescription": "South Sudan: Nearly $40 million from the African Development Fund to expand electricity access African Development Bank Group",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSktObzFoVXQyblRoWFJfaHo0SVR2TzhEVmh2clVjVi1rcnVBRG0xTzNUblNwWjdyM2ZNQ05nZ1lUOHQyMjltOW5zMFRVbmxCMmZEZUl4SkljUjBGVm9TQ254U3RGNGxJSzk5bWlIMWJkbDV1Y09lNUR2R3NDVVRFbzJLcXZyZ2QtdTVYSk52bU9mNlkySGxuTjhIdnU4dWhaQ29pc2o0eFY0YVZ2aG5R?oc=5",
+          "googleArticleId": "CBMirwFBVV95cUxPSktObzFoVXQyblRoWFJfaHo0SVR2TzhEVmh2clVjVi1rcnVBRG0xTzNUblNwWjdyM2ZNQ05nZ1lUOHQyMjltOW5zMFRVbmxCMmZEZUl4SkljUjBGVm9TQ254U3RGNGxJSzk5bWlIMWJkbDV1Y09lNUR2R3NDVVRFbzJLcXZyZ2QtdTVYSk52bU9mNlkySGxuTjhIdnU4dWhaQ29pc2o0eFY0YVZ2aG5R",
+          "publisherUrl": "https://www.afdb.org/en/news-and-events/press-releases/south-sudan-nearly-40-million-african-development-99160",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:17.762Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "Towards Inclusive Governance: Advancing Women’s Leadership and Electoral Participation in South Sudan - IGAD",
+          "publisher": "IGAD",
+          "publishedAt": "2026-12-04T12:19:10.000Z",
+          "rssDescription": "Towards Inclusive Governance: Advancing Women’s Leadership and Electoral Participation in South Sudan IGAD",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMUHVmMU04N3JXSFJDdVFETWNFMXQzcEc0Wkw0YnM0VG1KM0FWNW9FOEE1SjliT0EwRXktakNQUko5TWlnVEVaMkxuLWRNalRJelkyM3lrZ3U3SWpVZ3loRjlXRmVfb28yV01fYUc1SFZJQ1FPY3dBZjlHbWE2U3VYMzZrekdNSHJRNnZEZU5XWUpfOWc3SXg0UGg5UnA0TUlIaVNrVS1UOTRVWld5eVVNVmRtYUFB?oc=5",
+          "googleArticleId": "CBMiuAFBVV95cUxPUjNMUHVmMU04N3JXSFJDdVFETWNFMXQzcEc0Wkw0YnM0VG1KM0FWNW9FOEE1SjliT0EwRXktakNQUko5TWlnVEVaMkxuLWRNalRJelkyM3lrZ3U3SWpVZ3loRjlXRmVfb28yV01fYUc1SFZJQ1FPY3dBZjlHbWE2U3VYMzZrekdNSHJRNnZEZU5XWUpfOWc3SXg0UGg5UnA0TUlIaVNrVS1UOTRVWld5eVVNVmRtYUFB",
+          "publisherUrl": "https://igad.int/towards-inclusive-governance-advancing-womens-leadership-and-electoral-participation-in-south-sudan/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:49.802Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "South Sudan sets February 2027 as new date for elections initially scheduled for December 2026 - TRT Afrika",
+          "publisher": "TRT Afrika",
+          "publishedAt": "2026-12-04T08:40:57.000Z",
+          "rssDescription": "South Sudan sets February 2027 as new date for elections initially scheduled for December 2026 TRT Afrika",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5",
+          "googleArticleId": "CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw",
+          "publisherUrl": "https://www.trtafrika.com/article/9a47fa648fa5",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:19.416Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "Ventures Africa: U.S. watchdog sounds alarm on mismanaged mining sector in South Sudan - https://thesentry.org/",
+          "publisher": "https://thesentry.org/",
+          "publishedAt": "2026-12-04T03:03:42.000Z",
+          "rssDescription": "Ventures Africa: U.S. watchdog sounds alarm on mismanaged mining sector in South Sudan https://thesentry.org/",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0pDcEZrX2NzLXBMdFk1UHVEX1JKcTE3cDVyMjlvTHZuVTdoVmEtaDA4MUdJbmlFT05tWURUVm8tWEF3Y2lnLUFTTlg0LWtVOHpTQU81SXNCWmVNLTktTHNtWVNTd3dUZUxpTzU5Y0JtTVY5QVVGV1ZrRUFJc1QzMFhsdm44WWNsc05fSnU5UmZEVC1FV1hneUNuSXdJME5YS3dxT3N3NDNjQQ?oc=5",
+          "googleArticleId": "CBMiqgFBVV95cUxOd0pDcEZrX2NzLXBMdFk1UHVEX1JKcTE3cDVyMjlvTHZuVTdoVmEtaDA4MUdJbmlFT05tWURUVm8tWEF3Y2lnLUFTTlg0LWtVOHpTQU81SXNCWmVNLTktTHNtWVNTd3dUZUxpTzU5Y0JtTVY5QVVGV1ZrRUFJc1QzMFhsdm44WWNsc05fSnU5UmZEVC1FV1hneUNuSXdJME5YS3dxT3N3NDNjQQ",
+          "publisherUrl": "https://thesentry.org/news/ventures-africa-u-s-watchdog-sounds-alarm-mismanaged-mining-sector-south-sudan/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:46.504Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minusca",
+            "unmiss"
+          ]
+        },
+        {
+          "title": "UN warns Conflict and drought leave thousands in acute food insecurity in South Sudan - AP News",
+          "publisher": "AP News",
+          "publishedAt": "2026-12-04T03:09:00.000Z",
+          "rssDescription": "UN warns Conflict and drought leave thousands in acute food insecurity in South Sudan AP News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMW5qdlY0aUtYNTV6ZXlSZ0FnRVpDQ1RvZWZpRHVob1hSdGd4MFFMWTNRMVlZc0l6UkEtQmVld3I4UEs5clZ5a1hIeDJ4UDJNeEtEQVFUYklILTNrbmZlQWxEeHhMOXBlZ1p2VGRxNVNpdnFmYXpEYjZQNWZ5bjducmwzTFVtNDZZRnJPRVViekxHNmdMVkd4N0xfWFdoSzhRbHhNUlVWbWxlNmRQMmRmMk4ySjFwVDdELWpsalRHTHhjdUVOR2RuRlpXSWVwbnhtQTZtWGo5aVdDNzQ?oc=5",
+          "googleArticleId": "CBMi2wFBVV95cUxOMW5qdlY0aUtYNTV6ZXlSZ0FnRVpDQ1RvZWZpRHVob1hSdGd4MFFMWTNRMVlZc0l6UkEtQmVld3I4UEs5clZ5a1hIeDJ4UDJNeEtEQVFUYklILTNrbmZlQWxEeHhMOXBlZ1p2VGRxNVNpdnFmYXpEYjZQNWZ5bjducmwzTFVtNDZZRnJPRVViekxHNmdMVkd4N0xfWFdoSzhRbHhNUlVWbWxlNmRQMmRmMk4ySjFwVDdELWpsalRHTHhjdUVOR2RuRlpXSWVwbnhtQTZtWGo5aVdDNzQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "Watch Angola vs South Sudan - TOD",
+          "publisher": "TOD",
+          "publishedAt": "2026-12-04T08:59:46.000Z",
+          "rssDescription": "Watch Angola vs South Sudan TOD",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObkpNY2lUQkZBWElJNUk4T0ZtRVExMVZKSTJQbFBzUUZrWnQxSFhzT0JSclBlZEg3QzVQWkFPdFg5dzBnOE1fTk8tejIwM3FWbmQ1N3FwUDBFZDlleG9kcUE1TkNBTlE3MjlCNjB3NVcteUlqT25wRGo0RG5FMzNnRHEtM082TlBzcHN5U2g0cEpodFpRNWFfcWllRWtEbWZvcE5KU0p3SEJNblhyX1RCd1NOQ3Ezdw?oc=5",
+          "googleArticleId": "CBMitgFBVV95cUxObkpNY2lUQkZBWElJNUk4T0ZtRVExMVZKSTJQbFBzUUZrWnQxSFhzT0JSclBlZEg3QzVQWkFPdFg5dzBnOE1fTk8tejIwM3FWbmQ1N3FwUDBFZDlleG9kcUE1TkNBTlE3MjlCNjB3NVcteUlqT25wRGo0RG5FMzNnRHEtM082TlBzcHN5U2g0cEpodFpRNWFfcWllRWtEbWZvcE5KU0p3SEJNblhyX1RCd1NOQ3Ezdw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "South Sudan: Nasir residents hope peace is here to stay - Africa.com",
+          "publisher": "Africa.com",
+          "publishedAt": "2026-12-04T11:43:25.000Z",
+          "rssDescription": "South Sudan: Nasir residents hope peace is here to stay Africa.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3kzRVRuQW5FRkhrWGlpa19paTFBcU9JaVkwMGRBRXVjdVUtWVhmV3R4RlNIVl8wS2ZobHNac3lPY0JUNDlfODRBaXI1SXRuY014MjlGb1lFdkhNV2Y1NUhXSkpmZEFmdS1CMVBnVjkzMlZhb1Zsclc0a0hGZWV6TktKOA?oc=5",
+          "googleArticleId": "CBMigwFBVV95cUxQT3kzRVRuQW5FRkhrWGlpa19paTFBcU9JaVkwMGRBRXVjdVUtWVhmV3R4RlNIVl8wS2ZobHNac3lPY0JUNDlfODRBaXI1SXRuY014MjlGb1lFdkhNV2Y1NUhXSkpmZEFmdS1CMVBnVjkzMlZhb1Zsclc0a0hGZWV6TktKOA",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmiss"
+          ]
+        },
+        {
+          "title": "532 Rwandan peacekeepers serving in South Sudan awarded UN medals - Umunota.com",
+          "publisher": "Umunota.com",
+          "publishedAt": "2026-12-04T06:44:11.000Z",
+          "rssDescription": "532 Rwandan peacekeepers serving in South Sudan awarded UN medals Umunota.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNFlTeWxSejNQUWR2Wm9zWGx3dHVxZWd4THk3Vk5MaGJyRUo0M0ZvMkRRQXplVkd6WVo4QTdjOUs0SWUwaVJnX1RBSG8tV0p3enp1cm5VY21YZE5STHY3azBKV0NzamFCYUE4aDloeEpuSk5rNjB2ZlU1LVhZRzh4QkJsNkVSbE1tUldycTFEZEtPT1E?oc=5",
+          "googleArticleId": "CBMikwFBVV95cUxPNFlTeWxSejNQUWR2Wm9zWGx3dHVxZWd4THk3Vk5MaGJyRUo0M0ZvMkRRQXplVkd6WVo4QTdjOUs0SWUwaVJnX1RBSG8tV0p3enp1cm5VY21YZE5STHY3azBKV0NzamFCYUE4aDloeEpuSk5rNjB2ZlU1LVhZRzh4QkJsNkVSbE1tUldycTFEZEtPT1E",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "peacekeeping",
+            "unmiss"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "unisfa",
+      "query": "(UNISFA OR Abyei) when:1d",
+      "label": "UNISFA / Abyei",
+      "queryRevision": 5,
+      "configHash": "d3d815de887dce27b47997634fcb7c2f82db66f6bca00b76b8b607d67b3897e0",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:15.228Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "empty",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "minurso",
+      "query": "(MINURSO OR \"Western Sahara\" OR Polisario OR Tindouf OR Laayoune OR \"Sahara occidental\") when:1d",
+      "label": "MINURSO / Western Sahara",
+      "queryRevision": 6,
+      "configHash": "fb21e0c83d004cc6db0e810fa21e25889384bb79359c3d32738c0595353b56f3",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:16.670Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 8,
+        "resolved": 5,
+        "unresolved": 3,
+        "cacheHits": 1
+      },
+      "articles": [
+        {
+          "title": "Western Sahara: Implications of MINURSO’s Withdrawal - IPI Global Observatory",
+          "publisher": "IPI Global Observatory",
+          "publishedAt": "2026-12-03T15:56:34.000Z",
+          "rssDescription": "Western Sahara: Implications of MINURSO’s Withdrawal IPI Global Observatory",
+          "rssUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdlc0OXcxX0tmOXVpR0prQkxRVkphS1NVaGNPMjJFdG5rWEVzMTFzOUJmZVQzRzdsV1J5WVdlSjVsbHVaLW5lWHQ0NDBBeFpadTZaZ0thUllISlBocFlBc1hWaGRMc3lXT1lDaG1PekRqdXM4dHIyVjB6X21tVjhlaA?oc=5",
+          "googleArticleId": "CBMigAFBVV95cUxQdlc0OXcxX0tmOXVpR0prQkxRVkphS1NVaGNPMjJFdG5rWEVzMTFzOUJmZVQzRzdsV1J5WVdlSjVsbHVaLW5lWHQ0NDBBeFpadTZaZ0thUllISlBocFlBc1hWaGRMc3lXT1lDaG1PekRqdXM4dHIyVjB6X21tVjhlaA",
+          "publisherUrl": "https://theglobalobservatory.org/2026/12/minurso-withdrawal-western-sahara/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:45.712Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "Africa: Without UN Observers, Western Sahara Risks Military Escalation - allAfrica.com",
+          "publisher": "allAfrica.com",
+          "publishedAt": "2026-12-04T04:52:10.000Z",
+          "rssDescription": "Africa: Without UN Observers, Western Sahara Risks Military Escalation allAfrica.com",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PNlpYbmw3T09EaHdueGUzTkdxVHZRYkZmOTVvRG9GSGN2ZllLbmNLb2VNNFlteHBmT0RjWDZjMTBBTkFPanFwUEVzLVNFdExxSm1COTByWGRyZXc?oc=5",
+          "googleArticleId": "CBMiW0FVX3lxTE9PNlpYbmw3T09EaHdueGUzTkdxVHZRYkZmOTVvRG9GSGN2ZllLbmNLb2VNNFlteHBmT0RjWDZjMTBBTkFPanFwUEVzLVNFdExxSm1COTByWGRyZXc",
+          "publisherUrl": "https://allafrica.com/stories/202612040004.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:20.213Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "Algeria and the desert labyrinth: Post-MINURSO diplomacy - Middle East Online",
+          "publisher": "Middle East Online",
+          "publishedAt": "2026-12-04T10:02:51.000Z",
+          "rssDescription": "Algeria and the desert labyrinth: Post-MINURSO diplomacy Middle East Online",
+          "rssUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXNTY2pNMTZVOTZXcktLYXVnOW5MNWxXRE5fLTluWWVfMjF6OXl4cnlNZWpQYVFIRDhWbDkxMFdYcHhNbFNaUWZYOEc4TXlMempOeENTcFNQejhNOHNUWGRJdHRWSV9NbGxieXJaSy1KTFllS2VqZEZBZDlZNVpLNHM1MGtIV2NCbUpzR0tn?oc=5",
+          "googleArticleId": "CBMijgFBVV95cUxQdXNTY2pNMTZVOTZXcktLYXVnOW5MNWxXRE5fLTluWWVfMjF6OXl4cnlNZWpQYVFIRDhWbDkxMFdYcHhNbFNaUWZYOEc4TXlMempOeENTcFNQejhNOHNUWGRJdHRWSV9NbGxieXJaSy1KTFllS2VqZEZBZDlZNVpLNHM1MGtIV2NCbUpzR0tn",
+          "publisherUrl": "https://middle-east-online.com/en/algeria-and-desert-labyrinth-post-minurso-diplomacy",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:52.272Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "Following MINURSO’s withdrawal from east of the wall… - Atalayar",
+          "publisher": "Atalayar",
+          "publishedAt": "2026-12-03T17:16:18.000Z",
+          "rssDescription": "Following MINURSO’s withdrawal from east of the wall… Atalayar",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHpLMk42M0p3VWhYS2VLdmI1VjFBU1l3NjA5Q1FSaDUwTktxajAtLUk0QXlHd0YzOU5FUDlPWE9Sa2ppbUZtcElUYXJhbWZaUV9VdU1UUUxBNWJaZVNJeno3SjdLV2kxWE5ldy1MT0Z2N0x2UlRhWTdUY192dDRkMnd3TUllakxMRHBaUENYMVZaWHJkZ015U0FpY2ktSnNHSGJHMVdnSFBGSHpqZkloT3M4VURnQQ?oc=5",
+          "googleArticleId": "CBMitgFBVV95cUxNdHpLMk42M0p3VWhYS2VLdmI1VjFBU1l3NjA5Q1FSaDUwTktxajAtLUk0QXlHd0YzOU5FUDlPWE9Sa2ppbUZtcElUYXJhbWZaUV9VdU1UUUxBNWJaZVNJeno3SjdLV2kxWE5ldy1MT0Z2N0x2UlRhWTdUY192dDRkMnd3TUllakxMRHBaUENYMVZaWHJkZ015U0FpY2ktSnNHSGJHMVdnSFBGSHpqZkloT3M4VURnQQ",
+          "publisherUrl": "https://www.atalayar.com/en/politics/following-minurso-s-withdrawal-from-east-of-the-wall/20261203181618231001.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:21.881Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "After Russia vetoes US plan for Western Sahara, Trump pushes to end a 50-year conflict over an African territory dividing global powers - Business Insider Africa",
+          "publisher": "Business Insider Africa",
+          "publishedAt": "2026-12-03T13:25:54.000Z",
+          "rssDescription": "After Russia vetoes US plan for Western Sahara, Trump pushes to end a 50-year conflict over an African territory dividing global powers Business Insider Africa",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1BlUlhDeXROeTlhVUwxc0FOSml1b184TXhVemlPbG1FOTktZmJvd3BtY0tUdUdHX0dqT2dhdlhUd0tPRzdUbklqU2ZEQWxEUFg5YVFMYk5FRE1sWjNyMmFzaS02eXV5TzdVeDFUc1phT2Fyc0FLNWU4ZzR1SXlsc1JEc2lOWERKY0l4MnUxb3d6UlBoZmQ0MEpuSTk5VGxJRmt3RHo5WHJ6WUdYX1NDcXZydFppSXJzekxHWTlCQTl4amN3MTVqekhyd2VLMnhuUVZMbG9nNmVvZw?oc=5",
+          "googleArticleId": "CBMi2gFBVV95cUxPU1BlUlhDeXROeTlhVUwxc0FOSml1b184TXhVemlPbG1FOTktZmJvd3BtY0tUdUdHX0dqT2dhdlhUd0tPRzdUbklqU2ZEQWxEUFg5YVFMYk5FRE1sWjNyMmFzaS02eXV5TzdVeDFUc1phT2Fyc0FLNWU4ZzR1SXlsc1JEc2lOWERKY0l4MnUxb3d6UlBoZmQ0MEpuSTk5VGxJRmt3RHo5WHJ6WUdYX1NDcXZydFppSXJzekxHWTlCQTl4amN3MTVqekhyd2VLMnhuUVZMbG9nNmVvZw",
+          "publisherUrl": "https://africa.businessinsider.com/local/markets/after-russia-vetoes-us-plan-for-western-sahara-trump-pushes-to-end-a-50-year-conflict/dv2vj8p",
+          "method": "rpc",
+          "resolvedAt": "2026-12-03T13:34:55.825Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": true,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "Sahara: MINURSO Completes Withdrawal from East of Buffer Zone, UN Confirms - The North Africa Post",
+          "publisher": "The North Africa Post",
+          "publishedAt": "2026-12-03T17:59:47.000Z",
+          "rssDescription": "Sahara: MINURSO Completes Withdrawal from East of Buffer Zone, UN Confirms The North Africa Post",
+          "rssUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVU5EZFYtV1dYMWN0bmZPZDVyUzY0b1hybWMxUWFvZ0xrSXp3LWFKQ3ZXeU5tT3F4cXNEUTk1cmVNdmduZkMzanZLOEcwMXFxUjVlOXVmS0RNX1ZnZ2RMdVVFbWJBNmRqekZvS2dmT09HejJKZkRCRVBmaHl3ZHh1ak1LQ3NKcmlXS2NZa0ZpUFo1OHBKLWZaSHZyeUFXQXIxaGhTZnVDSlRUTnVuZ1l0R0pR?oc=5",
+          "googleArticleId": "CBMisgFBVV95cUxPVU5EZFYtV1dYMWN0bmZPZDVyUzY0b1hybWMxUWFvZ0xrSXp3LWFKQ3ZXeU5tT3F4cXNEUTk1cmVNdmduZkMzanZLOEcwMXFxUjVlOXVmS0RNX1ZnZ2RMdVVFbWJBNmRqekZvS2dmT09HejJKZkRCRVBmaHl3ZHh1ak1LQ3NKcmlXS2NZa0ZpUFo1OHBKLWZaSHZyeUFXQXIxaGhTZnVDSlRUTnVuZ1l0R0pR",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "Subcommittee on reviewing experience and basic law presents its work to preparatory committee for 17th Polisario Congress - وكالة الأنباء الصحراوية",
+          "publisher": "وكالة الأنباء الصحراوية",
+          "publishedAt": "2026-12-03T20:33:30.000Z",
+          "rssDescription": "Subcommittee on reviewing experience and basic law presents its work to preparatory committee for 17th Polisario Congress وكالة الأنباء الصحراوية",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwZUhCa0Y5VEN4dHI0ZDEzbmtjNmZQN0dENTJxc1Z0QkNnT1VkX0JDZG03NlVOSm9OdmlJTTVEMWpYTE5YVTBkZmhPTVBGOWtSOUJUVXdSbE9mMzVVc2c?oc=5",
+          "googleArticleId": "CBMiXkFVX3lxTFBwZUhCa0Y5VEN4dHI0ZDEzbmtjNmZQN0dENTJxc1Z0QkNnT1VkX0JDZG03NlVOSm9OdmlJTTVEMWpYTE5YVTBkZmhPTVBGOWtSOUJUVXdSbE9mMzVVc2c",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        },
+        {
+          "title": "MINURSO ends field presence east of Morocco’s berm as UN Mission’s liquidation continues - HESPRESS English - Morocco News",
+          "publisher": "HESPRESS English - Morocco News",
+          "publishedAt": "2026-12-03T19:41:49.000Z",
+          "rssDescription": "MINURSO ends field presence east of Morocco’s berm as UN Mission’s liquidation continues HESPRESS English - Morocco News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRm1TbEZWNHNIUVVVRkUwLXJnVVJLVG5qclBnWHU3U21Pc3pPaC1HdV9Kb0FUbU9zQVBVdlVpaExwLVBWN3F6eHJpeFNqN3JPdDRhTk5uLVFkeklDVnRqZEtGSGJRYTFlT2hnYzZYQXNMZXJPZmU5MUNZcEVlMGlDdTRLWTE1NGY1RTFIUUNjVjZsbkNOWnpwanJnamlkaUplQk1Qd0dULWhiSlduSGFXaFYxTHNka3ZRc1QtUjF5cw?oc=5",
+          "googleArticleId": "CBMivwFBVV95cUxPRm1TbEZWNHNIUVVVRkUwLXJnVVJLVG5qclBnWHU3U21Pc3pPaC1HdV9Kb0FUbU9zQVBVdlVpaExwLVBWN3F6eHJpeFNqN3JPdDRhTk5uLVFkeklDVnRqZEtGSGJRYTFlT2hnYzZYQXNMZXJPZmU5MUNZcEVlMGlDdTRLWTE1NGY1RTFIUUNjVjZsbkNOWnpwanJnamlkaUplQk1Qd0dULWhiSlduSGFXaFYxTHNka3ZRc1QtUjF5cw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "minurso"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "unmik",
+      "query": "(UNMIK OR Kosovo OR Pristina OR Mitrovica) when:1d",
+      "label": "UNMIK / Kosovo",
+      "queryRevision": 5,
+      "configHash": "364de26766286a7e9b8241f5c8462e0a65812c69428e9b11c436a2ba3c4fb01a",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:18.274Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 8,
+        "resolved": 5,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "UN expresses concern as Kosovo expels two of its officials over security claims - The Seattle Times",
+          "publisher": "The Seattle Times",
+          "publishedAt": "2026-12-04T10:06:04.000Z",
+          "rssDescription": "UN expresses concern as Kosovo expels two of its officials over security claims The Seattle Times",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFhUY2xLNTFfOU9MVW5fc2E4cmpoZ3VDeEhqS0VuMDg0bENsN241RGhuVHpZOFZTMGVNSC1IWXUzVmJ3YnhHNjU4WkZlbkFwMERMM0E2bzA2UlJpNjZCQV94ZGU1Q1lBZzh4Y1c4d2luQU90RjA0SHBtaVZvd1ZuLXFaV1hhVHFhQ2JVVERja0QzU2J6LU5MYkdIWlZyclB3eDJ1RG5HekduQ1dRZHRaSXg0dWIwamxJOWhNTDhiNmNKcU8zeGhSRA?oc=5",
+          "googleArticleId": "CBMiyAFBVV95cUxPNFhUY2xLNTFfOU9MVW5fc2E4cmpoZ3VDeEhqS0VuMDg0bENsN241RGhuVHpZOFZTMGVNSC1IWXUzVmJ3YnhHNjU4WkZlbkFwMERMM0E2bzA2UlJpNjZCQV94ZGU1Q1lBZzh4Y1c4d2luQU90RjA0SHBtaVZvd1ZuLXFaV1hhVHFhQ2JVVERja0QzU2J6LU5MYkdIWlZyclB3eDJ1RG5HekduQ1dRZHRaSXg0dWIwamxJOWhNTDhiNmNKcU8zeGhSRA",
+          "publisherUrl": "https://www.seattletimes.com/nation-world/nation/un-expresses-concern-as-kosovo-expels-two-of-its-officials-over-security-claims/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:48.176Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "UN expresses concern as Kosovo expels two of its officials over security claims - The Washington Post",
+          "publisher": "The Washington Post",
+          "publishedAt": "2026-12-04T10:15:22.000Z",
+          "rssDescription": "UN expresses concern as Kosovo expels two of its officials over security claims The Washington Post",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHRRWW1YVE9MU21TdlBSdzBBQVd0M1A2X1JfT3RwV0pSQkxJYVhHYXZ4dVIwV3VuQjctS192djhrUzc0OWlzNmtZeGd1UXg0bzhGR1J5UzhRWkFjSElxSGJlcnNLN2s5UGhUQXdsMHdxUnBJSDZKblFkRFltUVAxYXdMZm53cUNvZ0M3dG11bFVvRzlhaE1sejJWYlloYkdOQVdBMi1PTGVFNmZ4WU9kQzYtVDlNekctTlphZ1ZXWXpEdkNncVQ5c1dfMGtXQUQ5VXVRME5LREp5QlU?oc=5",
+          "googleArticleId": "CBMi2wFBVV95cUxOWHRRWW1YVE9MU21TdlBSdzBBQVd0M1A2X1JfT3RwV0pSQkxJYVhHYXZ4dVIwV3VuQjctS192djhrUzc0OWlzNmtZeGd1UXg0bzhGR1J5UzhRWkFjSElxSGJlcnNLN2s5UGhUQXdsMHdxUnBJSDZKblFkRFltUVAxYXdMZm53cUNvZ0M3dG11bFVvRzlhaE1sejJWYlloYkdOQVdBMi1PTGVFNmZ4WU9kQzYtVDlNekctTlphZ1ZXWXpEdkNncVQ5c1dfMGtXQUQ5VXVRME5LREp5QlU",
+          "publisherUrl": "https://www.washingtonpost.com/world/2026/12/04/kosovo-united-nations-russia-officials-expelled/63ae95a0-efca-11f1-9a60-dca748881cec_story.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:22.673Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "UN expresses concern as Kosovo expels two of its officials over security claims - The Daily Item",
+          "publisher": "The Daily Item",
+          "publishedAt": "2026-12-04T10:05:46.000Z",
+          "rssDescription": "UN expresses concern as Kosovo expels two of its officials over security claims The Daily Item",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRW9Ld1dvOHlmVTBidDFCNUJXSDMzdXMwWGlXTUxPaUs0Y2R5bUN0QUpQUV9uX3l1THcxU1JJVFZLN3JmcXhxZWk3ajhPaEw0eWVLN0dTRXZWRGJLWUFfS3JFM1A1eFhJbXV1ZWZCUmlHdG1sNG5fRjJhanZlTVRaVUt3WC13TWdqai1XYU54Tk5RMjRCeXh6Qll6VnpxR09RVm1XT2lNWGV6VGNLY3UxSlNYdkRBb1ZfaFdsRDlOdTgxNzk1c1hJaDVFXzQ1Wnp1ZEp5TmJQUzQ0WllTZjI5bFRVOGdqZ0RIeFZ5ODdIU0xVZw?oc=5",
+          "googleArticleId": "CBMi8gFBVV95cUxNRW9Ld1dvOHlmVTBidDFCNUJXSDMzdXMwWGlXTUxPaUs0Y2R5bUN0QUpQUV9uX3l1THcxU1JJVFZLN3JmcXhxZWk3ajhPaEw0eWVLN0dTRXZWRGJLWUFfS3JFM1A1eFhJbXV1ZWZCUmlHdG1sNG5fRjJhanZlTVRaVUt3WC13TWdqai1XYU54Tk5RMjRCeXh6Qll6VnpxR09RVm1XT2lNWGV6VGNLY3UxSlNYdkRBb1ZfaFdsRDlOdTgxNzk1c1hJaDVFXzQ1Wnp1ZEp5TmJQUzQ0WllTZjI5bFRVOGdqZ0RIeFZ5ODdIU0xVZw",
+          "publisherUrl": "https://www.dailyitem.com/wire/un-expresses-concern-as-kosovo-expels-two-of-its-officials-over-security-claims/article_1a413bdc-344b-59f0-b7fc-7bddc3fdd22a.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:54.739Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "Kosovo UN Expulsions - Goshen News",
+          "publisher": "Goshen News",
+          "publishedAt": "2026-12-04T09:34:37.000Z",
+          "rssDescription": "Kosovo UN Expulsions Goshen News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjVGRUQ1emgxWmdlS0dTNnMySzUxWTRWcG5YcmptaWxWbUFyUVBGZFppMzJzaldIcGV5LThZNHFwNTBEWHQ4N2VLQzZRMlhlZ0xCYWw0QlpTcEhON2JlZzVHakpJdFdHYzNXc3lRMG9lSFl5MkxtUmhnQ2RqWExmVlExejd6VXd6Q19XMUFlZHpIY3VPc0dvdlFUOWdaUEgzMW5VZTBIZXdrWFhIVWhHLWRKU0o?oc=5",
+          "googleArticleId": "CBMitAFBVV95cUxNWjVGRUQ1emgxWmdlS0dTNnMySzUxWTRWcG5YcmptaWxWbUFyUVBGZFppMzJzaldIcGV5LThZNHFwNTBEWHQ4N2VLQzZRMlhlZ0xCYWw0QlpTcEhON2JlZzVHakpJdFdHYzNXc3lRMG9lSFl5MkxtUmhnQ2RqWExmVlExejd6VXd6Q19XMUFlZHpIY3VPc0dvdlFUOWdaUEgzMW5VZTBIZXdrWFhIVWhHLWRKU0o",
+          "publisherUrl": "https://www.goshennews.com/news/national_news/kosovo-un-expulsions/image_f363325c-0192-5576-a5b2-af28502df8f5.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:24.343Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "Kosovo Liberation Army Ex-Member Arrested, Sent to The Hague - Balkan Insight",
+          "publisher": "Balkan Insight",
+          "publishedAt": "2026-12-03T16:41:34.000Z",
+          "rssDescription": "Kosovo Liberation Army Ex-Member Arrested, Sent to The Hague Balkan Insight",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTJoaTRVTVNGUU1TcWpPb254bHdCTTFzZXhyaWhtWUVkTE54Tk1yRHZVS2tReTdjYU5vVTl3Y051a1lYb0JRRFJ5d3U3eUZ5M25Xd2JfOU8wVlRaLXpGdElVQTNDY0cyOEZ3cHpBQkpHQUVsYThHM0lGR2MxWDJlTEZ0Q0hfYzhDVmh4YzM1MVJZYXFhaGVxS19xejJiQ1hjYmRR?oc=5",
+          "googleArticleId": "CBMiowFBVV95cUxPZTJoaTRVTVNGUU1TcWpPb254bHdCTTFzZXhyaWhtWUVkTE54Tk1yRHZVS2tReTdjYU5vVTl3Y051a1lYb0JRRFJ5d3U3eUZ5M25Xd2JfOU8wVlRaLXpGdElVQTNDY0cyOEZ3cHpBQkpHQUVsYThHM0lGR2MxWDJlTEZ0Q0hfYzhDVmh4YzM1MVJZYXFhaGVxS19xejJiQ1hjYmRR",
+          "publisherUrl": "https://balkaninsight.com/2026/12/03/kosovo-liberation-army-ex-member-arrested-sent-to-the-hague/btj/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:48.969Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "UN 'deeply concerned' by Kosovo's move to declare 2 UN mission staff 'personae non gratae' - Anadolu Ajansı",
+          "publisher": "Anadolu Ajansı",
+          "publishedAt": "2026-12-03T16:09:19.000Z",
+          "rssDescription": "UN 'deeply concerned' by Kosovo's move to declare 2 UN mission staff 'personae non gratae' Anadolu Ajansı",
+          "rssUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODMyWkJHR3NQb3NOV0hUR2szN2pvX3FWajd5aGd3Y0xiVGJnNURKd0Q0OGtVNUlDblUwNk11UTNJU2Q3N2ExeUNHWW5tMTRzTnJSY2txRnY1OWZrYVNYSkpWUmMzSTlIQkFpTXlXSXNaVjhhejM2bDZUaVNzX3hLVlBYbzlBY3ZqejhOb0FpeDd3NG5GOFpIRkNhVm85UHAwOFdsNUxpa0dpTFR2WlhwSkhmSGo3TVpGeGtaakV5MC03N0E5OGc?oc=5",
+          "googleArticleId": "CBMixgFBVV95cUxOODMyWkJHR3NQb3NOV0hUR2szN2pvX3FWajd5aGd3Y0xiVGJnNURKd0Q0OGtVNUlDblUwNk11UTNJU2Q3N2ExeUNHWW5tMTRzTnJSY2txRnY1OWZrYVNYSkpWUmMzSTlIQkFpTXlXSXNaVjhhejM2bDZUaVNzX3hLVlBYbzlBY3ZqejhOb0FpeDd3NG5GOFpIRkNhVm85UHAwOFdsNUxpa0dpTFR2WlhwSkhmSGo3TVpGeGtaakV5MC03N0E5OGc",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "Kosovo UN Expulsions - WV News",
+          "publisher": "WV News",
+          "publishedAt": "2026-12-04T09:34:37.000Z",
+          "rssDescription": "Kosovo UN Expulsions WV News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVBNMExwV0xwZnI1dG5oTXgzZXUxNUhlclVmN2llb2FBYm93TlN3SDA2bUlVampkWkY4LTEwOVE4NUlIWXJkeW96ZVlDREotdEw4X0o1S3gzZWxYOVplS3BHdFFiZjd2WGtUQXhJNTB4cDdGLWtSRU9vN0FaczVXSjR1REV6UjY0X1k0cTlXSnBfbnlVWUdGSFg0REViRi1PTzZVSDdPbmVFQQ?oc=5",
+          "googleArticleId": "CBMiqgFBVV95cUxNNVBNMExwV0xwZnI1dG5oTXgzZXUxNUhlclVmN2llb2FBYm93TlN3SDA2bUlVampkWkY4LTEwOVE4NUlIWXJkeW96ZVlDREotdEw4X0o1S3gzZWxYOVplS3BHdFFiZjd2WGtUQXhJNTB4cDdGLWtSRU9vN0FaczVXSjR1REV6UjY0X1k0cTlXSnBfbnlVWUdGSFg0REViRi1PTzZVSDdPbmVFQQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        },
+        {
+          "title": "Kosovo Convicts Serbian Ex-Policeman in Absentia for Wartime Rape - Prishtina Insight",
+          "publisher": "Prishtina Insight",
+          "publishedAt": "2026-12-04T11:50:08.000Z",
+          "rssDescription": "Kosovo Convicts Serbian Ex-Policeman in Absentia for Wartime Rape Prishtina Insight",
+          "rssUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTktVelJCbUtxNjhwZnJ3QmttcUhQZUEtM2tNRjktYWMzRmw2eXdpRmRNekF0aEQyOTZrNUthNVEyQW9Bd0pUalhxSzJ5V3dXRzI5aVppRWxLU3loRlMxX0c2VnJTNnRpaWVpV2dvdEpUb3RWM3RWNHdPaUhYcDA4SmtZMFFOUDl5cTVPMTZtMnlFSXI0MHJmMV9xMA?oc=5",
+          "googleArticleId": "CBMimwFBVV95cUxOTktVelJCbUtxNjhwZnJ3QmttcUhQZUEtM2tNRjktYWMzRmw2eXdpRmRNekF0aEQyOTZrNUthNVEyQW9Bd0pUalhxSzJ5V3dXRzI5aVppRWxLU3loRlMxX0c2VnJTNnRpaWVpV2dvdEpUb3RWM3RWNHdPaUhYcDA4SmtZMFFOUDl5cTVPMTZtMnlFSXI0MHJmMV9xMA",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmik"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "unficyp",
+      "query": "(UNFICYP OR \"Cyprus buffer zone\" OR \"Cyprus talks\" OR \"Cyprus settlement\") when:1d",
+      "label": "UNFICYP / Cyprus",
+      "queryRevision": 5,
+      "configHash": "a925e4967c4dc1d340318e7e20bc2cc876ee8d9a6ca2beddaa4e5ea48686a94c",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:19.645Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "completed",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 2,
+        "resolved": 2,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "UN finishes Cyprus talks record, but may not share it yet - Philenews",
+          "publisher": "Philenews",
+          "publishedAt": "2026-12-04T08:05:42.000Z",
+          "rssDescription": "UN finishes Cyprus talks record, but may not share it yet Philenews",
+          "rssUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1drX25jNFpYRl9TY3FuYmhBZ3dxZU1OcHhJMGh6dGszUEl1RE9kcUFsS2EydWdaSFQ1Q3FudzVKMjFUbERQUEhycDVKVno5YmZQaml1RDN3YWFFUWRrbHRIOWc0ZG9MaDZGdHVBWUpsOU9GcHhZdUNwYl9xdnVicjRpb0UzczdBdXZOZzJhREN4YUlM?oc=5",
+          "googleArticleId": "CBMilAFBVV95cUxPb1drX25jNFpYRl9TY3FuYmhBZ3dxZU1OcHhJMGh6dGszUEl1RE9kcUFsS2EydWdaSFQ1Q3FudzVKMjFUbERQUEhycDVKVno5YmZQaml1RDN3YWFFUWRrbHRIOWc0ZG9MaDZGdHVBWUpsOU9GcHhZdUNwYl9xdnVicjRpb0UzczdBdXZOZzJhREN4YUlM",
+          "publisherUrl": "https://en.philenews.com/politics/un-cyprus-convergences-record-guterres-new-york-meeting/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:50.642Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unficyp"
+          ]
+        },
+        {
+          "title": "Cyprus Seeks Next Step Towards Renewed Talks, Menelaou Says - POLITIS - To the point",
+          "publisher": "POLITIS - To the point",
+          "publishedAt": "2026-12-04T10:35:06.000Z",
+          "rssDescription": "Cyprus Seeks Next Step Towards Renewed Talks, Menelaou Says POLITIS - To the point",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQy1UOXg2emVDSHJMZjc4Q0NYQkZNd25SdUxyYWpDcl9aWURrU1VPSElKZ3dBaW1qTmZENlI3Mm80NHh0T3lZTnh5YXF5aHJZTDdWTEtlemc1NWpGSGE5T3ZNUFYzeUlFNWdPQl9kbXlDV3RldndVMWQzQ0xIanFZU0p4VjhQQVNfNFVrME5qdzNaYzJsT2dQcE5yYV9ya3dnSnBFQkE5TkVmQUo3UVdaQTJrRmY?oc=5",
+          "googleArticleId": "CBMitAFBVV95cUxQQy1UOXg2emVDSHJMZjc4Q0NYQkZNd25SdUxyYWpDcl9aWURrU1VPSElKZ3dBaW1qTmZENlI3Mm80NHh0T3lZTnh5YXF5aHJZTDdWTEtlemc1NWpGSGE5T3ZNUFYzeUlFNWdPQl9kbXlDV3RldndVMWQzQ0xIanFZU0p4VjhQQVNfNFVrME5qdzNaYzJsT2dQcE5yYV9ya3dnSnBFQkE5TkVmQUo3UVdaQTJrRmY",
+          "publisherUrl": "https://en.politis.com.cy/in-depth/cyprus-issue/1079130/cyprus-seeks-next-step-towards-renewed-talks-menelaou-says",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:25.130Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unficyp"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "unmogip",
+      "query": "(UNMOGIP OR \"Line of Control\" OR Kashmir \"United Nations\") when:1d",
+      "label": "UNMOGIP / Kashmir",
+      "queryRevision": 5,
+      "configHash": "3a22dca6c543fa18a0377ef3a3094d63922f43b49f4baf578b8651f649dc3fa8",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-04T12:27:58.704Z",
+      "feedFetchedAt": "2026-12-04T12:28:21.073Z",
+      "generatedAt": "2026-12-04T12:31:05.422Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 8,
+        "resolved": 5,
+        "unresolved": 3,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Dec 31 Deadline Nears, UN Yet to Pick Next Chief - Kashmir Observer",
+          "publisher": "Kashmir Observer",
+          "publishedAt": "2026-12-04T11:07:54.000Z",
+          "rssDescription": "Dec 31 Deadline Nears, UN Yet to Pick Next Chief Kashmir Observer",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1NVQk9aQTlOZG1Ca0JkbHcySGpDeERBclczNGRWZGFHVUMwRzJTb3NRNlVnajRtVFNlbUxSdjJJN0IzdU5jMFlfV2J2SVloWUNka0wzbHR1VURkSGh5RWJMMnNZUXljeEd2NFFfYU05Z29pXy1XYXhYSW52ZWJ2NWcxX0pFcmFtUTc3OVkzMnM?oc=5",
+          "googleArticleId": "CBMikAFBVV95cUxNN1NVQk9aQTlOZG1Ca0JkbHcySGpDeERBclczNGRWZGFHVUMwRzJTb3NRNlVnajRtVFNlbUxSdjJJN0IzdU5jMFlfV2J2SVloWUNka0wzbHR1VURkSGh5RWJMMnNZUXljeEd2NFFfYU05Z29pXy1XYXhYSW52ZWJ2NWcxX0pFcmFtUTc3OVkzMnM",
+          "publisherUrl": "https://kashmirobserver.net/2026/12/04/dec-31-deadline-nears-un-yet-to-pick-next-chief/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:28:53.105Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "Rahul Slams Shah Over ‘Kathmulla’ Remark - Kashmir Observer",
+          "publisher": "Kashmir Observer",
+          "publishedAt": "2026-12-04T11:02:46.000Z",
+          "rssDescription": "Rahul Slams Shah Over ‘Kathmulla’ Remark Kashmir Observer",
+          "rssUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlBkcDRLWUhoQ3VpNzhab0pjMWM1QzliS2p4QkthMmZ5RjQwb1N5cW0zdmRidkFJNEp1WlFpSzBXeTZxaHJOMTMzYUYxYjVrV3piRHdxckJWR1NtdXZmbW41X1ZVelNDLXprMlVyeEM0QnJPemVITFpCZC1fYXdrcXVINlc?oc=5",
+          "googleArticleId": "CBMihAFBVV95cUxNSlBkcDRLWUhoQ3VpNzhab0pjMWM1QzliS2p4QkthMmZ5RjQwb1N5cW0zdmRidkFJNEp1WlFpSzBXeTZxaHJOMTMzYUYxYjVrV3piRHdxckJWR1NtdXZmbW41X1ZVelNDLXprMlVyeEM0QnJPemVITFpCZC1fYXdrcXVINlc",
+          "publisherUrl": "https://kashmirobserver.net/2026/12/04/rahul-slams-shah-over-kathmulla-remark/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:27.604Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "Sardar Masood Khan meets Raja Fahim Kayani and Altaf Ahmed Bhat; calls for a stronger, coordinated int’l campaign on Kashmir - sabahnews.net",
+          "publisher": "sabahnews.net",
+          "publishedAt": "2026-12-03T16:26:56.000Z",
+          "rssDescription": "Sardar Masood Khan meets Raja Fahim Kayani and Altaf Ahmed Bhat; calls for a stronger, coordinated int’l campaign on Kashmir sabahnews.net",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONTc0SFBpbkJFT3YxZWd5RmtHSVk2N2tUWGt2WWQtVlluSC1VcXBoN2Jpd2VsZ1B4bDhLRVhrZkNmdVpHSGtxcEcxTHE1RUdTdk42WjdaY3dpcUMxQmRQU0VpU2ltTU52YThxaTQ4bThGZGdwMnVPTXB5UTJST3ZYc0c4dms4bkFuYUpFbmt2VWdUa1dMRl83bmNZQUZ3MXhSVXR3aFZvdHdtVTdxdk1fZHlDaXpoWFVYdWxEN3FGV1NJNUpBemxLeEg2TzhqUFRLTEhHWVNmNWM5RFNvek9ScjhoejRWU1NyTFJSc2ZR?oc=5",
+          "googleArticleId": "CBMi7gFBVV95cUxONTc0SFBpbkJFT3YxZWd5RmtHSVk2N2tUWGt2WWQtVlluSC1VcXBoN2Jpd2VsZ1B4bDhLRVhrZkNmdVpHSGtxcEcxTHE1RUdTdk42WjdaY3dpcUMxQmRQU0VpU2ltTU52YThxaTQ4bThGZGdwMnVPTXB5UTJST3ZYc0c4dms4bkFuYUpFbmt2VWdUa1dMRl83bmNZQUZ3MXhSVXR3aFZvdHdtVTdxdk1fZHlDaXpoWFVYdWxEN3FGV1NJNUpBemxLeEg2TzhqUFRLTEhHWVNmNWM5RFNvek9ScjhoejRWU1NyTFJSc2ZR",
+          "publisherUrl": "https://sabahnews.net/english/news/sardar-masood-khan-meets-raja-fahim-kayani-and-altaf-ahmed-bhat-calls-for-a-stronger-coordinated-intl-campaign-on-kashmir/",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:29:57.214Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "\"Please save my father Yasin Malik\", 14-year-old daughter’s cry to world - Kashmir Media Service",
+          "publisher": "Kashmir Media Service",
+          "publishedAt": "2026-12-04T07:08:44.000Z",
+          "rssDescription": "\"Please save my father Yasin Malik\", 14-year-old daughter’s cry to world Kashmir Media Service",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEVrd1BvVVBZYnpRMUE3Y2VEZFQyX195cUVkaUU5dXJMZUVwYlVpNGkwSTRwQjJUbk91bEFQQ0tBRF8tdURyYjI4bmhHb29MRkRJRGp6WTRtdm12LTNpb3p5WlJfRWRYSlFVb3pySEdmSGVkRGJ0U2ozNGhCem9hMkJ5VWZkQXVKckdFZGhseExqelhHWndzNllweHpwZ0dSZ0xyUzRmV0ZRZi1y?oc=5",
+          "googleArticleId": "CBMirAFBVV95cUxPSEVrd1BvVVBZYnpRMUE3Y2VEZFQyX195cUVkaUU5dXJMZUVwYlVpNGkwSTRwQjJUbk91bEFQQ0tBRF8tdURyYjI4bmhHb29MRkRJRGp6WTRtdm12LTNpb3p5WlJfRWRYSlFVb3pySEdmSGVkRGJ0U2ozNGhCem9hMkJ5VWZkQXVKckdFZGhseExqelhHWndzNllweHpwZ0dSZ0xyUzRmV0ZRZi1y",
+          "publisherUrl": "https://kmsnews.org/kms/2026/12/04/please-save-my-father-yasin-malik-14-year-old-daughters-cry-to-world.html",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:26.795Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "ISI hunts for Burhan Wani successor as India's 'no poster boys' policy hits J&K terror recruitment - The Hawk",
+          "publisher": "The Hawk",
+          "publishedAt": "2026-12-04T08:12:04.000Z",
+          "rssDescription": "ISI hunts for Burhan Wani successor as India's 'no poster boys' policy hits J&K terror recruitment The Hawk",
+          "rssUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNG9aSXI0Ym5XVTM2ZmlIcmtpdTZQZWsxMXAtS3hxbk41ZDl0RW83dHA3SnA1QldDeFVXdjVialJJQ3ZSa3JlSmNyNktvMElISVJEUzZ5bHkwMndZY2FyNWxXemNsQmFtUHNya3JsRkZUYzRFN1Uyd3BIQWQ3NFdnUzJUZElHdUR5cngxcW9mV1BfVGppQklvMUF5V29lVHJ6MEFzOEdnNUk0dG5FMERHTGZySnhqckpZU0tvVUxXNU0zeDRNY0Rj?oc=5",
+          "googleArticleId": "CBMixwFBVV95cUxPNG9aSXI0Ym5XVTM2ZmlIcmtpdTZQZWsxMXAtS3hxbk41ZDl0RW83dHA3SnA1QldDeFVXdjVialJJQ3ZSa3JlSmNyNktvMElISVJEUzZ5bHkwMndZY2FyNWxXemNsQmFtUHNya3JsRkZUYzRFN1Uyd3BIQWQ3NFdnUzJUZElHdUR5cngxcW9mV1BfVGppQklvMUF5V29lVHJ6MEFzOEdnNUk0dG5FMERHTGZySnhqckpZU0tvVUxXNU0zeDRNY0Rj",
+          "publisherUrl": "https://www.thehawk.in/news/world/isi-hunts-for-burhan-wani-successor-as-indias-no-poster-boys-policy-hits-jk-terror-recruitment",
+          "method": "rpc",
+          "resolvedAt": "2026-12-04T12:30:51.432Z",
+          "resolutionStatus": "resolved",
+          "resolutionErrorCode": null,
+          "resolutionHttpStatus": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "Thousands of Kashmiris in IIOJK permanently disabled due to - Kashmir Media Service",
+          "publisher": "Kashmir Media Service",
+          "publishedAt": "2026-12-03T13:23:36.000Z",
+          "rssDescription": "Thousands of Kashmiris in IIOJK permanently disabled due to Kashmir Media Service",
+          "rssUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdVlVZVlycXJEOTBWUExhUlRKLXZyYm5FMmlMNnlaWGpsMk5Vb1YwZXVmOXMwSmJCczQ5THFvODZ1dnVNdU9WLXhhQWZ3eHVac0VJQ2x2U3lwb2RQNkttNVgzWldROHJhbDBCS1RQOV84d2FzenVScEgwVHNOaVp1WXFMM3FGekhEN3pCVEp6cGZodXZRbWRDaElPQzVmSXRa?oc=5",
+          "googleArticleId": "CBMioAFBVV95cUxPdVlVZVlycXJEOTBWUExhUlRKLXZyYm5FMmlMNnlaWGpsMk5Vb1YwZXVmOXMwSmJCczQ5THFvODZ1dnVNdU9WLXhhQWZ3eHVac0VJQ2x2U3lwb2RQNkttNVgzWldROHJhbDBCS1RQOV84d2FzenVScEgwVHNOaVp1WXFMM3FGekhEN3pCVEp6cGZodXZRbWRDaElPQzVmSXRa",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "Krishnamoorthi demands Nvidia chief Huang 'resign immediately' after Senate testimony - The Hawk",
+          "publisher": "The Hawk",
+          "publishedAt": "2026-12-04T02:16:30.000Z",
+          "rssDescription": "Krishnamoorthi demands Nvidia chief Huang 'resign immediately' after Senate testimony The Hawk",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaVVnNjVSc0w1RUN3S2lqaFlHQlRJVE52MlFIdUFoWjZZN0U4ajk0QUFYUEYzbFVkRHQtRmxWMC1DNjVNZTB3VE5vdVlwTXVhTXh4SFk0RG1UTjV2N2Z4RFNTNkU5R2htTWhSdDhYN1Y4eWc4a2FaVU9JQWFuTDdPczdjdHBDVGVxNkVGdlZ3Y0hvVHBRRnFzbHlmQmZ3NVVTTUhoQ3VnR2N5S2o2aENtMnBuSmFQZXNsZjhCWVVGalYweFU?oc=5",
+          "googleArticleId": "CBMiwwFBVV95cUxQaVVnNjVSc0w1RUN3S2lqaFlHQlRJVE52MlFIdUFoWjZZN0U4ajk0QUFYUEYzbFVkRHQtRmxWMC1DNjVNZTB3VE5vdVlwTXVhTXh4SFk0RG1UTjV2N2Z4RFNTNkU5R2htTWhSdDhYN1Y4eWc4a2FaVU9JQWFuTDdPczdjdHBDVGVxNkVGdlZ3Y0hvVHBRRnFzbHlmQmZ3NVVTTUhoQ3VnR2N5S2o2aENtMnBuSmFQZXNsZjhCWVVGalYweFU",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        },
+        {
+          "title": "Yemen's Houthis warn against joining new Saudi-led military alliances - The Hawk",
+          "publisher": "The Hawk",
+          "publishedAt": "2026-12-04T01:01:30.000Z",
+          "rssDescription": "Yemen's Houthis warn against joining new Saudi-led military alliances The Hawk",
+          "rssUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVJac1Q2Y0o0cWVIUmZZYXNUN1RZMDZrb1RETGlTR00wR01wV2diMFl5eHZzdlJoUnZYZUxUT01OWlNZMnFhQmlXOC1lZkVfZmRacUJpQmk3TmEwSnFmMUVlTXREaFRZeWktaHN5YndOLS1pNFU2RXRPSk9BaHhZc3FiYXJSdUROLUdHaXh5Y3VHQmxYMFpSZE50bU1yLWduSE5BRElpX0I3N1dFT2RzNWV5X2w?oc=5",
+          "googleArticleId": "CBMitAFBVV95cUxQaVJac1Q2Y0o0cWVIUmZZYXNUN1RZMDZrb1RETGlTR00wR01wV2diMFl5eHZzdlJoUnZYZUxUT01OWlNZMnFhQmlXOC1lZkVfZmRacUJpQmk3TmEwSnFmMUVlTXREaFRZeWktaHN5YndOLS1pNFU2RXRPSk9BaHhZc3FiYXJSdUROLUdHaXh5Y3VHQmxYMFpSZE50bU1yLWduSE5BRElpX0I3N1dFT2RzNWV5X2w",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "unmogip"
+          ]
+        }
+      ]
+    }
+  ],
+  "runTimestamp": "20261204122758",
+  "githubRunId": "47334462014"
+}
