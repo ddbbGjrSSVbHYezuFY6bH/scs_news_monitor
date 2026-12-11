@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 3,
+  "requestId": "48713953737-1",
+  "mode": "active",
+  "status": "partial",
+  "startedAt": "2026-12-11T04:32:15.693Z",
+  "completedAt": "2026-12-11T04:32:19.345Z",
+  "lookbackHours": 24,
+  "uniqueArticles": 25,
+  "newResolutions": 0,
+  "httpRequests": 3,
+  "circuit": {
+    "code": "RateLimited",
+    "httpStatus": 429,
+    "retryAfter": null
+  },
+  "results": [
+    {
+      "queryId": "un",
+      "query": "(\"United Nations\" OR \"UN Security Council\" OR \"UN Secretary-General\" OR \"UN General Assembly\") when:1d",
+      "label": "UN",
+      "queryRevision": 3,
+      "configHash": "0ee07d0c81637cd60fb6875055c8830f848b587b0fc8423ecd0b7b9d6bb00550",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": "2026-12-11T04:32:16.382Z",
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "partial",
+      "error": null,
+      "truncated": true,
+      "counts": {
+        "selected": 25,
+        "resolved": 0,
+        "unresolved": 25,
+        "cacheHits": 0
+      },
+      "articles": [
+        {
+          "title": "Statements — Responsible AI: A Transformation That Belongs to All | General Assembly of the United Nations - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-10T20:57:53.000Z",
+          "rssDescription": "Statements — Responsible AI: A Transformation That Belongs to All | General Assembly of the United Nations Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3NWUV9LVnYtRUVqaEdxaG1yUTZ0UGQ0eVY3VG5lYzZRTlhrYnJXelNEejktaUVpak9WSUcxS0NraUJLcktZcE1oNFVPVHpJVERiMFNSNTU2bmV3Wmk2RmxsbmYybWFDUGxva1lKdFVpZ0pOVzVJUGxoOGtzQUxrTFFpbFU4eGtmTGw5ZkJ0cDNKd1U?oc=5",
+          "googleArticleId": "CBMikwFBVV95cUxPV3NWUV9LVnYtRUVqaEdxaG1yUTZ0UGQ0eVY3VG5lYzZRTlhrYnJXelNEejktaUVpak9WSUcxS0NraUJLcktZcE1oNFVPVHpJVERiMFNSNTU2bmV3Wmk2RmxsbmYybWFDUGxva1lKdFVpZ0pOVzVJUGxoOGtzQUxrTFFpbFU4eGtmTGw5ZkJ0cDNKd1U",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "What Children Want the Next UN Secretary-General to Know - Save the Children charity",
+          "publisher": "Save the Children charity",
+          "publishedAt": "2026-12-11T01:57:54.000Z",
+          "rssDescription": "What Children Want the Next UN Secretary-General to Know Save the Children charity",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNTB4RVpyUzF3WEhqZC1kTWxPYmRYZFdMLVZMUE5sUkFZVnRUZ1ZrM0FWNG5VbEVteXZ3dU5yV0pBVTFka0pNQWtjZTFLUloxOEFndFBsYkpDeGNZUTJBbUt2SUZacVdzVjF0SE1FQTJXZHRrRHk4OGpZMVBPTEJUMUdB?oc=5",
+          "googleArticleId": "CBMiggFBVV95cUxNNTB4RVpyUzF3WEhqZC1kTWxPYmRYZFdMLVZMUE5sUkFZVnRUZ1ZrM0FWNG5VbEVteXZ3dU5yV0pBVTFka0pNQWtjZTFLUloxOEFndFBsYkpDeGNZUTJBbUt2SUZacVdzVjF0SE1FQTJXZHRrRHk4OGpZMVBPTEJUMUdB",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "What happens if the UN is left without a leader? - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-10T18:19:58.000Z",
+          "rssDescription": "What happens if the UN is left without a leader? Al Jazeera",
+          "rssUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelItYjZqa2Y0c0JBamJIRVBwWHNhWVJ6Vy1DT2lyZjlxZGYwTXVNYVh1Wk41Yi0zY005STJubVY1MS1rSU1UNEJxU2RmWkhQRzRGeW01b2lnOWZzeVVDVlBnMC1VaVk4QzlfUWZjVy1ybUpGaThCckZNa3UwMDVlbUVxZUVsSzVqbE5yOEVXdGxDdXlSRzduU9IBngFBVV95cUxQcWJ0SDQzX3pmZy1OUFVmRzM0aFd0V3ZrSnBUcktfWkdQMnliaENiMlA4bHg5WHpQTVgzRjJnemdGU3dXV2MzQmRiUkVndHpuMlNseXpkV2YtR0hEUmgzSjF5LXFTTkM0S3lFSzJ0SEZxbnphLUw1U1NWcU5CZjZmWUJfVzlJWFZZQlIzUTc1ZkJZS1phUXpfbGVibUU4Zw?oc=5",
+          "googleArticleId": "CBMimAFBVV95cUxPelItYjZqa2Y0c0JBamJIRVBwWHNhWVJ6Vy1DT2lyZjlxZGYwTXVNYVh1Wk41Yi0zY005STJubVY1MS1rSU1UNEJxU2RmWkhQRzRGeW01b2lnOWZzeVVDVlBnMC1VaVk4QzlfUWZjVy1ybUpGaThCckZNa3UwMDVlbUVxZUVsSzVqbE5yOEVXdGxDdXlSRzduU9IBngFBVV95cUxQcWJ0SDQzX3pmZy1OUFVmRzM0aFd0V3ZrSnBUcktfWkdQMnliaENiMlA4bHg5WHpQTVgzRjJnemdGU3dXV2MzQmRiUkVndHpuMlNseXpkV2YtR0hEUmgzSjF5LXFTTkM0S3lFSzJ0SEZxbnphLUw1U1NWcU5CZjZmWUJfVzlJWFZZQlIzUTc1ZkJZS1phUXpfbGVibUU4Zw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "EGM: Enhanced Participation of Indigenous Peoples - Division for Inclusive Social Development",
+          "publisher": "Division for Inclusive Social Development",
+          "publishedAt": "2026-12-11T01:55:25.000Z",
+          "rssDescription": "EGM: Enhanced Participation of Indigenous Peoples Division for Inclusive Social Development",
+          "rssUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmRxQXZzV05zU1NpVlVMbGN6NHVpRl9ZU3ZkNjJNbzlhOWpKY01NRUpWQlVvUzVJd3lIX1A4OTRaS2ROclV6WGdJYVlTS2NtUWh3Q0lpZENIaFFyYU9jNzFGME1pOWFaN3NiSlV6bUE2SXpjV2pQNXdiVDRtOUVOUGpaeXZ3QUlGdXNaX3Q0NWZGal9rTHBUaUl3RXYtMUdGUkVXTDFMbHFjZkdB?oc=5",
+          "googleArticleId": "CBMirAFBVV95cUxOVmRxQXZzV05zU1NpVlVMbGN6NHVpRl9ZU3ZkNjJNbzlhOWpKY01NRUpWQlVvUzVJd3lIX1A4OTRaS2ROclV6WGdJYVlTS2NtUWh3Q0lpZENIaFFyYU9jNzFGME1pOWFaN3NiSlV6bUE2SXpjV2pQNXdiVDRtOUVOUGpaeXZ3QUlGdXNaX3Q0NWZGal9rTHBUaUl3RXYtMUdGUkVXTDFMbHFjZkdB",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say - Reuters",
+          "publisher": "Reuters",
+          "publishedAt": "2026-12-11T00:15:15.000Z",
+          "rssDescription": "Poll on next UN leader delayed as Britain holds firm against UAE, sources say Reuters",
+          "rssUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
+          "googleArticleId": "CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Why was Kosovo not immediately admitted to the United Nations after declaring independence? - Britannica",
+          "publisher": "Britannica",
+          "publishedAt": "2026-12-10T20:41:18.000Z",
+          "rssDescription": "Why was Kosovo not immediately admitted to the United Nations after declaring independence? Britannica",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZnFrNDVuZkFrLWRiTjE0UGJSYVJjNnlhMWxwZlFzNFlXTDF3ckNrWHVRWEJ6VDY5cFAwQUhJSnpVWHU2MnFIOXBJZUxnNlc1MVhSRTZZSV90UHUydEVseDFRQm5yaFFON0ZmTkVNVUNxN25iRWV2TTJQX1lYN0RpMlBaNDh1T1A2QUVjWGNTY0dxZUxRa0E0NzJ4X0kzMlNvc3BTVjI3akhqNE5LQkh3eUJXTzM2bHVFRFo4ajAyU04?oc=5",
+          "googleArticleId": "CBMiwAFBVV95cUxNZnFrNDVuZkFrLWRiTjE0UGJSYVJjNnlhMWxwZlFzNFlXTDF3ckNrWHVRWEJ6VDY5cFAwQUhJSnpVWHU2MnFIOXBJZUxnNlc1MVhSRTZZSV90UHUydEVseDFRQm5yaFFON0ZmTkVNVUNxN25iRWV2TTJQX1lYN0RpMlBaNDh1T1A2QUVjWGNTY0dxZUxRa0E0NzJ4X0kzMlNvc3BTVjI3akhqNE5LQkh3eUJXTzM2bHVFRFo4ajAyU04",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "An Open Letter On The Selection Of The Next United Nations Secretary-General – OpEd - Eurasia Review",
+          "publisher": "Eurasia Review",
+          "publishedAt": "2026-12-10T23:54:33.000Z",
+          "rssDescription": "An Open Letter On The Selection Of The Next United Nations Secretary-General – OpEd Eurasia Review",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRUw1MFJUSXRXTlAtZWU5Ni1BeGxRaml5RjlFNnBGNUJyMWRMR253RzB0TjRfQk5PcGk0c3gyV2lBMkstTzF3NWRaN1FtTVlhSWRSQXRkMG50ZERscGZTUGU4SjlVMjJXLWluRW5sM0RJa2UtTzBhX29UVU1HOEMtTmtROHhSRVF6dlpHTDRkQUtaRE9JeldFRXpkSjZ1amd0SU1sX29XRFNmRmxnVHc4VnFlZjd6ZmJVNGg1Nnhn?oc=5",
+          "googleArticleId": "CBMivgFBVV95cUxPRUw1MFJUSXRXTlAtZWU5Ni1BeGxRaml5RjlFNnBGNUJyMWRMR253RzB0TjRfQk5PcGk0c3gyV2lBMkstTzF3NWRaN1FtTVlhSWRSQXRkMG50ZERscGZTUGU4SjlVMjJXLWluRW5sM0RJa2UtTzBhX29UVU1HOEMtTmtROHhSRVF6dlpHTDRkQUtaRE9JeldFRXpkSjZ1amd0SU1sX29XRFNmRmxnVHc4VnFlZjd6ZmJVNGg1Nnhn",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "El Niño threatens more hunger in Sudan - United Nations Development Programme",
+          "publisher": "United Nations Development Programme",
+          "publishedAt": "2026-12-10T20:36:21.000Z",
+          "rssDescription": "El Niño threatens more hunger in Sudan United Nations Development Programme",
+          "rssUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fOFJPUFQ2WUZ1ZERoSXlZSWhtSTNMVlI2SHVteGc4RDZ4alM2dVlPeDVYSEVvTzVIY05rc3BxNVFUaUxBTlBaWVhhQ1FHZGRaQXJieF84a2N5Q0x6QldheDIzeWg4Y2J5ODk1bjRSaFBRQQ?oc=5",
+          "googleArticleId": "CBMickFVX3lxTE5fOFJPUFQ2WUZ1ZERoSXlZSWhtSTNMVlI2SHVteGc4RDZ4alM2dVlPeDVYSEVvTzVIY05rc3BxNVFUaUxBTlBaWVhhQ1FHZGRaQXJieF84a2N5Q0x6QldheDIzeWg4Y2J5ODk1bjRSaFBRQQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "UN Development Programme Opens Office in Bonn Today - United Nations Western Europe - unric",
+          "publisher": "unric",
+          "publishedAt": "2026-12-10T17:25:45.000Z",
+          "rssDescription": "UN Development Programme Opens Office in Bonn Today - United Nations Western Europe unric",
+          "rssUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LREIxN3NhUUFwYVN0TUZvVE5IUVl3cjJ1aTdXY040bmFkZUx1R1FaSTkyNmhHbm1laGFjQXBXc3JFVEV5MWdZRElVSVdVSWlNOXFBNU1XMEdudU91Tk1GOHVFTGdNVzVBUFdOZkNtTDgwZVlZN2c?oc=5",
+          "googleArticleId": "CBMidkFVX3lxTE9LREIxN3NhUUFwYVN0TUZvVE5IUVl3cjJ1aTdXY040bmFkZUx1R1FaSTkyNmhHbm1laGFjQXBXc3JFVEV5MWdZRElVSVdVSWlNOXFBNU1XMEdudU91Tk1GOHVFTGdNVzVBUFdOZkNtTDgwZVlZN2c",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Press Release | UN Water Conference delivers major outcomes for global water action - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-10T16:50:22.000Z",
+          "rssDescription": "Press Release | UN Water Conference delivers major outcomes for global water action Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWEZuY2tnenZUT20welNTdnVmc25Mb1BCOHdramVxZmhZUTdPUHhxVUtueFAzQVZqWnJ3SXZCNUhYRDNia0dyTTVwWHkxYmxCa0MwRXc4SnpXdVVXZFFmOA?oc=5",
+          "googleArticleId": "CBMiYEFVX3lxTE9NWEZuY2tnenZUT20welNTdnVmc25Mb1BCOHdramVxZmhZUTdPUHhxVUtueFAzQVZqWnJ3SXZCNUhYRDNia0dyTTVwWHkxYmxCa0MwRXc4SnpXdVVXZFFmOA",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "SDG Media Zone Conversations at the 2026 UN Water Conference Day 3 - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-10T13:58:06.000Z",
+          "rssDescription": "SDG Media Zone Conversations at the 2026 UN Water Conference Day 3 Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaTRRcmNVLVVxSkd4aW8yeDdzbG1HTkFkNkZfZ0MtUFFNVU5Ec0RpZE1ZTlRkZjlmNjRVWkhkQzZaYjJSSXpPMnRKdU04WER5cEg3MkI0aGx5MHJNbnFYdXR4VzJ6d250NzdxQjVaNUJBMWpacUxqMlJwRWFtYmItZE5ZSUhTRWFycGpwbXFPSUdfZVNCQlljbnE5NE9OYUJSNGxMN3RFR0RWSHBEbGpiazBSd2FSZnZjdW40b2Z2TQ?oc=5",
+          "googleArticleId": "CBMivwFBVV95cUxQaTRRcmNVLVVxSkd4aW8yeDdzbG1HTkFkNkZfZ0MtUFFNVU5Ec0RpZE1ZTlRkZjlmNjRVWkhkQzZaYjJSSXpPMnRKdU04WER5cEg3MkI0aGx5MHJNbnFYdXR4VzJ6d250NzdxQjVaNUJBMWpacUxqMlJwRWFtYmItZE5ZSUhTRWFycGpwbXFPSUdfZVNCQlljbnE5NE9OYUJSNGxMN3RFR0RWSHBEbGpiazBSd2FSZnZjdW40b2Z2TQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T22:02:20.000Z",
+          "rssDescription": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53OG9RN29Hbm12UEhSVzRMQWtUUWx5QXZYcEVrR0FzOTktMUppaXYyMndkWldJaUtWTnc2WGI3M09CbFdjSVFhczUtUE5tc3RYSXB2VVpCZw?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE53OG9RN29Hbm12UEhSVzRMQWtUUWx5QXZYcEVrR0FzOTktMUppaXYyMndkWldJaUtWTnc2WGI3M09CbFdjSVFhczUtUE5tc3RYSXB2VVpCZw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T20:36:38.000Z",
+          "rssDescription": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Z0FXZ0dENzlGX3VvZ0kzdDlFQVEwZ3JzeVAyUHRZbEpqMWdBZlEyWGVXTElleGN0MWxxUWNUbnZ0Y2ptaGJRLXJlR0IzTWpha0Z3cGFhSQ?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE04Z0FXZ0dENzlGX3VvZ0kzdDlFQVEwZ3JzeVAyUHRZbEpqMWdBZlEyWGVXTElleGN0MWxxUWNUbnZ0Y2ptaGJRLXJlR0IzTWpha0Z3cGFhSQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Security Council LIVE: Afghanistan in the spotlight - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T15:07:13.000Z",
+          "rssDescription": "Security Council LIVE: Afghanistan in the spotlight UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sdllvTm01eHhwLW0yYTVPQi1FYkMzdDl1cjV3RFVLYzhjTHlWZThwRF9DR0dOcGQ5YUN2SDhKOWNpRHRrZVJUUlEwVzBIOTdsRFh3WTI5bw?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE5sdllvTm01eHhwLW0yYTVPQi1FYkMzdDl1cjV3RFVLYzhjTHlWZThwRF9DR0dOcGQ5YUN2SDhKOWNpRHRrZVJUUlEwVzBIOTdsRFh3WTI5bw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "On Human Rights Day, UN Secretary-General urges united action to protect people around the world - United Nations in Ukraine",
+          "publisher": "United Nations in Ukraine",
+          "publishedAt": "2026-12-10T09:55:25.000Z",
+          "rssDescription": "On Human Rights Day, UN Secretary-General urges united action to protect people around the world United Nations in Ukraine",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHh0cUw0LXhFcDQweTJxbDRMVzh5d2Rka2pOVGlJQUxlMzFJNzV6V1Bwc0NUVWdhYlhscVpUanljamdQMUxNRlRyMVZNUVQwWDNfeFVNNW9zMDd2S0RVdjltcnQ3ZHJjcnk2aGt6VlY4b2NmWjRhRWhYTjRySV9XbDdPWmhFY1lRTTB3aExVeGxDdTJCcTBwQXlsalZFa3NuUkVDNm9lcHJGenA2d3NaVkoybHVodG5FV1E?oc=5",
+          "googleArticleId": "CBMiugFBVV95cUxOVHh0cUw0LXhFcDQweTJxbDRMVzh5d2Rka2pOVGlJQUxlMzFJNzV6V1Bwc0NUVWdhYlhscVpUanljamdQMUxNRlRyMVZNUVQwWDNfeFVNNW9zMDd2S0RVdjltcnQ3ZHJjcnk2aGt6VlY4b2NmWjRhRWhYTjRySV9XbDdPWmhFY1lRTTB3aExVeGxDdTJCcTBwQXlsalZFa3NuUkVDNm9lcHJGenA2d3NaVkoybHVodG5FV1E",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "SDG Media Zone Conversations at the 2026 UN Water Conference Day 2 - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-10T07:45:38.000Z",
+          "rssDescription": "SDG Media Zone Conversations at the 2026 UN Water Conference Day 2 Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmJDVFhnZm5QR2lLWDVZODBfZ3Rna1VjTjJMd3ZWLXdMNktRS2dUNEtmLUYzX0JrMko3UTRVWlRSMDV2T2pVM0o0OU54N1lHMmNFLU0tc3pybEgwNUJ4QmNNWE1rVDVDUnNMaGlfTnhXN2RmQnpvZDFFV2lkUjU3QXFSUWFnaHdkMHRTQmtjaE9pOHo0YzVkY1ZPY091N2JuejdfOUo3S01sdnJGbGdiQk1WSHJwSFY4WHo0UTVQNA?oc=5",
+          "googleArticleId": "CBMivwFBVV95cUxPcmJDVFhnZm5QR2lLWDVZODBfZ3Rna1VjTjJMd3ZWLXdMNktRS2dUNEtmLUYzX0JrMko3UTRVWlRSMDV2T2pVM0o0OU54N1lHMmNFLU0tc3pybEgwNUJ4QmNNWE1rVDVDUnNMaGlfTnhXN2RmQnpvZDFFV2lkUjU3QXFSUWFnaHdkMHRTQmtjaE9pOHo0YzVkY1ZPY091N2JuejdfOUo3S01sdnJGbGdiQk1WSHJwSFY4WHo0UTVQNA",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T20:26:22.000Z",
+          "rssDescription": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53YVFGVnc4T2ItaHk4LWpfaE9mNWIydHBsNG1CYi1hdlZ6M04wdDlvZWNseThCOFE4Ui12MG5zajJMSmkwemxFSElVM1lIZjY3aUhnTUpzbw?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE53YVFGVnc4T2ItaHk4LWpfaE9mNWIydHBsNG1CYi1hdlZ6M04wdDlvZWNseThCOFE4Ui12MG5zajJMSmkwemxFSElVM1lIZjY3aUhnTUpzbw",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T16:09:16.000Z",
+          "rssDescription": "‘A minister of water without water’: UN conference closes with call for action, not just talk UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUelhQX2dQUlE3YXJTSmtlTnhRYl9nMk1pazdiR041aTRtVzExaXR6QnZ3c0VtM01QR0tpQS1GOGNDeDloTC1JSWNDbmtjU1JVRFhCTTRjSQ?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTFBUelhQX2dQUlE3YXJTSmtlTnhRYl9nMk1pazdiR041aTRtVzExaXR6QnZ3c0VtM01QR0tpQS1GOGNDeDloTC1JSWNDbmtjU1JVRFhCTTRjSQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T17:28:24.000Z",
+          "rssDescription": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tWXZUS1BqM3diZmVvdUZrR0hUT000R3h3YUUwSmtnOGN1VzJtS1QweFlNNnViZm9mVkEyNWV5MkFWbU5fdTBVVGdSemRkSkFZV0NqZmlfRQ?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE8tWXZUS1BqM3diZmVvdUZrR0hUT000R3h3YUUwSmtnOGN1VzJtS1QweFlNNnViZm9mVkEyNWV5MkFWbU5fdTBVVGdSemRkSkFZV0NqZmlfRQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T13:16:54.000Z",
+          "rssDescription": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vTk9QNUlxRHlPTml4YlpKLWdnT1ZBMEJENTZvN0xSNy1vNVhzTUxBSndtb0x5bTZlY2FlYjQyWHVVWVpVMWQ2TW9pZG1EVk8wSEFhSEF2QQ?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE5vTk9QNUlxRHlPTml4YlpKLWdnT1ZBMEJENTZvN0xSNy1vNVhzTUxBSndtb0x5bTZlY2FlYjQyWHVVWVpVMWQ2TW9pZG1EVk8wSEFhSEF2QQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T09:57:53.000Z",
+          "rssDescription": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027 UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ODlpNXY0ak9SWXI3dHdwRm5tbDFKV3pWN1JaUzQtbWt6T2FTOFl0T0lvMG9GYzRBYjllMU9WZmtlWEhNLXhIWVUyZHpad1BrTnRrb29UVQ?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTE51ODlpNXY0ak9SWXI3dHdwRm5tbDFKV3pWN1JaUzQtbWt6T2FTOFl0T0lvMG9GYzRBYjllMU9WZmtlWEhNLXhIWVUyZHpad1BrTnRrb29UVQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan | Global development - The Guardian",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-11T02:30:00.000Z",
+          "rssDescription": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan | Global development The Guardian",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd01JQTRkdUxyU1VwV0VleDBvblY5bldURm1jZVJ3aDh2eVFKQlpZZXQyX1A4VDVSbjB0OE9PX3dwVDM2Tk53bGwwQllFLXE0WXQ2UWpDM0ZvZVZEQmJYRFFCalFIWnlpXzJFUXBEYThrTkVDcUFxejhmYVZYcWRZYW5rT1BjQTE1aUswcndNTk5GTjFFX1Q3eDNtQy1MekpYSjhZR205NDIzTjJ4Z2N5N1M0T2FDYzdVNExsVEdyNmNnWnhsU1lpX0hXRU1rTGxnU2wtRVFR?oc=5",
+          "googleArticleId": "CBMi1gFBVV95cUxOd01JQTRkdUxyU1VwV0VleDBvblY5bldURm1jZVJ3aDh2eVFKQlpZZXQyX1A4VDVSbjB0OE9PX3dwVDM2Tk53bGwwQllFLXE0WXQ2UWpDM0ZvZVZEQmJYRFFCalFIWnlpXzJFUXBEYThrTkVDcUFxejhmYVZYcWRZYW5rT1BjQTE1aUswcndNTk5GTjFFX1Q3eDNtQy1MekpYSjhZR205NDIzTjJ4Z2N5N1M0T2FDYzdVNExsVEdyNmNnWnhsU1lpX0hXRU1rTGxnU2wtRVFR",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Myanmar: ‘Opium farmers are not getting rich growing drugs’ - UN News",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-10T16:53:17.000Z",
+          "rssDescription": "Myanmar: ‘Opium farmers are not getting rich growing drugs’ UN News",
+          "rssUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3NVZiSmtIRlRUZURGRExrMXBPWmNkeFhQUzhDaDd5bHpQUm5GQkpSODVwNFlvalpGTWRPY0RyM2M1MHkwTTdSY01Vb1dfblpOSDdsTWhGRQ?oc=5",
+          "googleArticleId": "CBMiV0FVX3lxTFB3NVZiSmtIRlRUZURGRExrMXBPWmNkeFhQUzhDaDd5bHpQUm5GQkpSODVwNFlvalpGTWRPY0RyM2M1MHkwTTdSY01Vb1dfblpOSDdsTWhGRQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "Mike Lawler would make a fantastic US envoy to the United Nations - New York Post",
+          "publisher": "New York Post",
+          "publishedAt": "2026-12-10T23:10:00.000Z",
+          "rssDescription": "Mike Lawler would make a fantastic US envoy to the United Nations New York Post",
+          "rssUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkFUSHJoS25LRm5DYUZLcjM1bERXcEtTU0hhZ2tQaGxVcVotNEV6WnZCWEF6YnY0UFB6U2tDRm9oRzVHZGR3dUNLemc2eHJTMDk0UDhNb1VhRHNGcTZ6ZFdWdEpGNjU4MVhHX0w0Q3lEai05UWE4M0M3U2F1VTRXb2NUQUNhc3pXV21fVGxldzJOZHF4YXlvNU80VDdUeEFOa0k3Nkp3SQ?oc=5",
+          "googleArticleId": "CBMipwFBVV95cUxQUkFUSHJoS25LRm5DYUZLcjM1bERXcEtTU0hhZ2tQaGxVcVotNEV6WnZCWEF6YnY0UFB6U2tDRm9oRzVHZGR3dUNLemc2eHJTMDk0UDhNb1VhRHNGcTZ6ZFdWdEpGNjU4MVhHX0w0Q3lEai05UWE4M0M3U2F1VTRXb2NUQUNhc3pXV21fVGxldzJOZHF4YXlvNU80VDdUeEFOa0k3Nkp3SQ",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        },
+        {
+          "title": "UNTB and UN-OHRLLS Convene National Consultation Workshop in Lao PDR to Examine Digital Priorities for Sustainable Development - Welcome to the United Nations",
+          "publisher": "Welcome to the United Nations",
+          "publishedAt": "2026-12-10T09:13:10.000Z",
+          "rssDescription": "UNTB and UN-OHRLLS Convene National Consultation Workshop in Lao PDR to Examine Digital Priorities for Sustainable Development Welcome to the United Nations",
+          "rssUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcFNJOEZzSWZTMi0xYjlHckpzYWlhSmJNRWdwX0xURUNITEFyc0tyaEVZcklHOXNxMnZuT2tRanZTb3FQS1ZQeF9DZjQ2TzJFYU9oUHZsX29DUnA1aHhQX3VpVjBnYUF2MnhIYTZCSEJ1NmVhY1ZMdXMtLW9DbjBpbHFjNTMtUjJKb3p2d1FjZVN0ckdGcnJWc1VaVHQxTi1rZm5JQmQ4TUlOLWx3eV93RTN6aW1pNkk1YmotVzltSUdubFdsMEx5azVNU1A4TzRhNkE?oc=5",
+          "googleArticleId": "CBMi0gFBVV95cUxOcFNJOEZzSWZTMi0xYjlHckpzYWlhSmJNRWdwX0xURUNITEFyc0tyaEVZcklHOXNxMnZuT2tRanZTb3FQS1ZQeF9DZjQ2TzJFYU9oUHZsX29DUnA1aHhQX3VpVjBnYUF2MnhIYTZCSEJ1NmVhY1ZMdXMtLW9DbjBpbHFjNTMtUjJKb3p2d1FjZVN0ckdGcnJWc1VaVHQxTi1rZm5JQmQ4TUlOLWx3eV93RTN6aW1pNkk1YmotVzltSUdubFdsMEx5azVNU1A4TzRhNkE",
+          "publisherUrl": null,
+          "resolutionStatus": "unresolved",
+          "resolutionErrorCode": "CircuitOpen",
+          "resolutionHttpStatus": null,
+          "cause": "RateLimited",
+          "resolvedAt": null,
+          "cacheHit": false,
+          "matchedQueryIds": [
+            "un"
+          ]
+        }
+      ]
+    },
+    {
+      "queryId": "usg-dpo",
+      "query": "(\"Jean-Pierre Lacroix\" OR \"DPO USG\" OR \"United Nations Under-Secretary-General for Peace Operations\" OR \"USG for Peace Operations\" OR \"Under-Secretary-General for Peace Operations\") when:1d",
+      "label": "USG for DPO",
+      "queryRevision": 3,
+      "configHash": "e14602fe841eea9632ed6a782a49788534eb1ce505a49a13781a601a731b8d12",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": "2026-12-11T04:32:17.741Z",
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "empty",
+      "error": null,
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "peacekeeping",
+      "query": "(\"UN peacekeeping\" OR peacekeepers OR \"peace operations\" OR \"blue helmets\" OR \"maintien de la paix\" OR \"Casques bleus\" OR \"opérations de paix\") when:1d",
+      "label": "Peacekeeping",
+      "queryRevision": 5,
+      "configHash": "3209dd40818d08949d54081f3bfba72e62a86e1f2fc27347005b77c7e8af699e",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "RateLimited",
+        "httpStatus": 429,
+        "retryAfter": null
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "wps",
+      "query": "(\"women peace and security\" OR \"resolution 1325\" OR \"women in peacekeeping\") when:1d",
+      "label": "WPS",
+      "queryRevision": 3,
+      "configHash": "1975b9b6edb01bac4771dce86434b71a7479cde3085f51e4ba017b0fe7c87459",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "haiti",
+      "query": "(Haiti gangs OR Haiti security OR Haiti UN OR Haiti mission OR Haiti police) when:1d",
+      "label": "Haiti",
+      "queryRevision": 3,
+      "configHash": "ccf1247fbf34d5748bda18afc6684048088b8554e3b2c55f5810307abf3a0bc7",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "unifil",
+      "query": "(UNIFIL OR \"south Lebanon\" OR \"southern Lebanon\" OR \"Lebanon ceasefire\" OR Hezbollah OR FINUL OR \"Liban sud\" OR \"sud du Liban\") when:1d",
+      "label": "UNIFIL / Lebanon",
+      "queryRevision": 6,
+      "configHash": "39d451c8cc295da118c66b8124c4e6e0c2b113fd2defaeb87b8084c2605a3b09",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "undof",
+      "query": "(UNDOF OR \"Golan Heights\" OR Quneitra OR \"occupied Syrian territory\") when:1d",
+      "label": "UNDOF / Syria / Golan",
+      "queryRevision": 5,
+      "configHash": "c88438ea0db8b1e7cbc863ce6549b16d241d2e3180d50e1929186153f6529085",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "untso",
+      "query": "(UNTSO OR \"UN Truce Supervision\" OR \"UN military observers\") when:1d",
+      "label": "UNTSO / Middle East",
+      "queryRevision": 5,
+      "configHash": "26d22c3339dcbde0e1fa919bb9c129d78c0fad35a664ec380b0806f7509782f3",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "monusco",
+      "query": "(MONUSCO OR \"DR Congo\" OR \"eastern Congo\" OR \"M23 rebels\" OR \"North Kivu\" OR \"South Kivu\" OR RDC OR \"Nord-Kivu\" OR \"Sud-Kivu\" OR Goma) when:1d",
+      "label": "MONUSCO / DRC",
+      "queryRevision": 6,
+      "configHash": "70365f5ca320c071958eb85b162f9ee958073e638f17a37ca1d6a123405f0cf8",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "minusca",
+      "query": "(MINUSCA OR \"Central African Republic\" OR Bangui OR Centrafrique OR \"République centrafricaine\") when:1d",
+      "label": "MINUSCA / CAR",
+      "queryRevision": 6,
+      "configHash": "70fc35081a3f31254e972854017c64471e9dc11bb34315c54a39adab70da6b8f",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "unmiss",
+      "query": "(UNMISS OR \"South Sudan\") when:1d",
+      "label": "UNMISS / South Sudan",
+      "queryRevision": 5,
+      "configHash": "c54d46954a9b353276e54f287e572c3ab964abe5403d89c6af801f295e477272",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "unisfa",
+      "query": "(UNISFA OR Abyei) when:1d",
+      "label": "UNISFA / Abyei",
+      "queryRevision": 5,
+      "configHash": "d3d815de887dce27b47997634fcb7c2f82db66f6bca00b76b8b607d67b3897e0",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "minurso",
+      "query": "(MINURSO OR \"Western Sahara\" OR Polisario OR Tindouf OR Laayoune OR \"Sahara occidental\") when:1d",
+      "label": "MINURSO / Western Sahara",
+      "queryRevision": 6,
+      "configHash": "fb21e0c83d004cc6db0e810fa21e25889384bb79359c3d32738c0595353b56f3",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "unmik",
+      "query": "(UNMIK OR Kosovo OR Pristina OR Mitrovica) when:1d",
+      "label": "UNMIK / Kosovo",
+      "queryRevision": 5,
+      "configHash": "364de26766286a7e9b8241f5c8462e0a65812c69428e9b11c436a2ba3c4fb01a",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "unficyp",
+      "query": "(UNFICYP OR \"Cyprus buffer zone\" OR \"Cyprus talks\" OR \"Cyprus settlement\") when:1d",
+      "label": "UNFICYP / Cyprus",
+      "queryRevision": 5,
+      "configHash": "a925e4967c4dc1d340318e7e20bc2cc876ee8d9a6ca2beddaa4e5ea48686a94c",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    },
+    {
+      "queryId": "unmogip",
+      "query": "(UNMOGIP OR \"Line of Control\" OR Kashmir \"United Nations\") when:1d",
+      "label": "UNMOGIP / Kashmir",
+      "queryRevision": 5,
+      "configHash": "3a22dca6c543fa18a0377ef3a3094d63922f43b49f4baf578b8651f649dc3fa8",
+      "source": "standard",
+      "lookbackHours": 24,
+      "locale": {
+        "language": "en-US",
+        "country": "US",
+        "edition": "US:en"
+      },
+      "startedAt": "2026-12-11T04:32:15.693Z",
+      "feedFetchedAt": null,
+      "generatedAt": "2026-12-11T04:32:19.345Z",
+      "status": "failed",
+      "error": {
+        "code": "CircuitOpen",
+        "cause": "RateLimited"
+      },
+      "truncated": false,
+      "counts": {
+        "selected": 0,
+        "resolved": 0,
+        "unresolved": 0,
+        "cacheHits": 0
+      },
+      "articles": []
+    }
+  ],
+  "runTimestamp": "20261211043215",
+  "githubRunId": "48713953737"
+}
